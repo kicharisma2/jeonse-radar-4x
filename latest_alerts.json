@@ -2,6 +2,45 @@
   {
     "complexId": 136343,
     "complexName": "레이카운티",
+    "articleNo": "2666085448",
+    "tradeType": "전세",
+    "dong": "204동",
+    "floor": "고/35",
+    "pyeong": 46,
+    "priceText": "10억 5,000만원",
+    "agency": "국민부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666085448",
+    "discoveredAt": "8:15:31 AM"
+  },
+  {
+    "complexId": 146548,
+    "complexName": "래미안포레스티지",
+    "articleNo": "2666097406",
+    "tradeType": "전세",
+    "dong": "210동",
+    "floor": "13/25",
+    "pyeong": 35,
+    "priceText": "5억원",
+    "agency": "래미안포레공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666097406",
+    "discoveredAt": "8:15:33 AM"
+  },
+  {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666097407",
+    "tradeType": "전세",
+    "dong": "124동",
+    "floor": "19/25",
+    "pyeong": 49,
+    "priceText": "5억 3,000만원",
+    "agency": "태양부동산중개사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666097407",
+    "discoveredAt": "8:15:33 AM"
+  },
+  {
+    "complexId": 136343,
+    "complexName": "레이카운티",
     "articleNo": "2666095334",
     "tradeType": "전세",
     "dong": "402동",
@@ -609,44 +648,5 @@
     "agency": "강남부동산공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666072068",
     "discoveredAt": "6:15:30 PM"
-  },
-  {
-    "complexId": 146548,
-    "complexName": "래미안포레스티지",
-    "articleNo": "2666065862",
-    "tradeType": "전세",
-    "dong": "303동",
-    "floor": "고/33",
-    "pyeong": 27,
-    "priceText": "4억 2,000만원",
-    "agency": "래미안스타T552-0077부동산중개사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666065862",
-    "discoveredAt": "6:15:32 PM"
-  },
-  {
-    "complexId": 146548,
-    "complexName": "래미안포레스티지",
-    "articleNo": "2666064278",
-    "tradeType": "전세",
-    "dong": "106동",
-    "floor": "15/35",
-    "pyeong": 36,
-    "priceText": "5억원",
-    "agency": "래미안스타T552-0077부동산중개사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666064278",
-    "discoveredAt": "6:15:32 PM"
-  },
-  {
-    "complexId": 146548,
-    "complexName": "래미안포레스티지",
-    "articleNo": "2666072778",
-    "tradeType": "전세",
-    "dong": "209동",
-    "floor": "중/34",
-    "pyeong": 35,
-    "priceText": "5억원",
-    "agency": "온천명문공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666072778",
-    "discoveredAt": "6:15:32 PM"
   }
 ]
