@@ -2,6 +2,32 @@
   {
     "complexId": 136343,
     "complexName": "레이카운티",
+    "articleNo": "2663674659",
+    "tradeType": "전세",
+    "dong": "204동",
+    "floor": "고/35",
+    "pyeong": 46,
+    "priceText": "10억원",
+    "agency": "찐부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2663674659",
+    "discoveredAt": "9:15:30 PM"
+  },
+  {
+    "complexId": 136343,
+    "complexName": "레이카운티",
+    "articleNo": "2663663142",
+    "tradeType": "전세",
+    "dong": "204동",
+    "floor": "고/35",
+    "pyeong": 46,
+    "priceText": "10억원",
+    "agency": "행복한부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2663663142",
+    "discoveredAt": "9:15:30 PM"
+  },
+  {
+    "complexId": 136343,
+    "complexName": "레이카운티",
     "articleNo": "2666083942",
     "tradeType": "전세",
     "dong": "404동",
@@ -621,32 +647,6 @@
     "priceText": "5억 3,000만원",
     "agency": "킹덤부동산중개사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666027120",
-    "discoveredAt": "4:15:31 PM"
-  },
-  {
-    "complexId": 123223,
-    "complexName": "동래래미안아이파크",
-    "articleNo": "2666033973",
-    "tradeType": "매매",
-    "dong": "401동",
-    "floor": "중/12",
-    "pyeong": 31,
-    "priceText": "6억 9,500만원",
-    "agency": "@현대부동산중개153",
-    "directUrl": "https://fin.land.naver.com/articles/2666033973",
-    "discoveredAt": "4:15:31 PM"
-  },
-  {
-    "complexId": 136343,
-    "complexName": "레이카운티",
-    "articleNo": "2666028145",
-    "tradeType": "전세",
-    "dong": "402동",
-    "floor": "고/29",
-    "pyeong": 25,
-    "priceText": "4억원",
-    "agency": "금성공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666028145",
     "discoveredAt": "4:15:31 PM"
   }
 ]
