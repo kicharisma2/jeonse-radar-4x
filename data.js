@@ -1,15 +1,15 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-04 23:15 | 총 375개 단지, 26,672건 실매물
+// 최종 실시간 동기화: 2026-12-05 24:15 | 총 375개 단지, 26,671건 실매물
 
 const RADAR_SYNC_META = {
-  syncDate: "2026-12-04",
-  syncTime: "23:15",
-  shortDisplay: "12.04 23:15",
-  fullDisplay: "2026-12-04 23:15",
-  timestamp: 1796393741659,
-  iso: "2026-12-04T14:15:41.659Z",
+  syncDate: "2026-12-05",
+  syncTime: "24:15",
+  shortDisplay: "12.05 24:15",
+  fullDisplay: "2026-12-05 24:15",
+  timestamp: 1796397340773,
+  iso: "2026-12-04T15:15:40.773Z",
   complexCount: 375,
-  totalArticlesCount: 26672
+  totalArticlesCount: 26671
 };
 
 function formatKoreanPrice(val) {
@@ -294689,7 +294689,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2665959985",
@@ -294715,7 +294715,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2665878099",
@@ -294741,7 +294741,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2665842555",
@@ -294767,7 +294767,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2665595298",
@@ -295027,7 +295027,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2665844090",
@@ -295053,7 +295053,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2665735400",
@@ -295521,7 +295521,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2666017117",
@@ -295547,7 +295547,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2665942777",
@@ -295573,7 +295573,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2665921468",
@@ -295599,7 +295599,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2665774083",
@@ -295781,7 +295781,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-jeonse-2665792167",
@@ -296561,7 +296561,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665770457",
@@ -296899,7 +296899,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2662491055",
@@ -297263,7 +297263,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665590729",
@@ -297341,7 +297341,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665682911",
@@ -297523,7 +297523,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2664437540",
@@ -297601,7 +297601,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665916104",
@@ -297627,7 +297627,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665473302",
@@ -297939,7 +297939,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665993617",
@@ -297965,7 +297965,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665843635",
@@ -297991,7 +297991,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665842023",
@@ -298017,7 +298017,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665486011",
@@ -298332,32 +298332,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "17246-sale-2659644729",
-      "articleNo": "2659644729",
-      "tradeType": "sale",
-      "dong": "105동",
-      "floor": "중/25",
-      "price": 52000,
-      "priceText": "5억 2,000만원",
-      "pyeong": 32,
-      "supplyArea": 105,
-      "exclusiveArea": 84,
-      "type": "105㎡ (전용 84㎡)",
-      "direction": "동향",
-      "desc": "집상태양호,기본형,학군이좋음,동향집,기본,보일러인터폰교체,입주협의가능",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "사직하늘채리센티아매일부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261104",
-      "regDate": "2026-11-04",
-      "isNew": false
-    },
-    {
       "id": "17246-sale-2665585061",
       "articleNo": "2665585061",
       "tradeType": "sale",
@@ -298407,7 +298381,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665987558",
@@ -298433,7 +298407,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665887953",
@@ -298459,7 +298433,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665840420",
@@ -298485,7 +298459,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665792686",
@@ -298878,6 +298852,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-sale-2664085009",
+      "articleNo": "2664085009",
+      "tradeType": "sale",
+      "dong": "105동",
+      "floor": "12/25",
+      "price": 52500,
+      "priceText": "5억 2,500만원",
+      "pyeong": 32,
+      "supplyArea": 105,
+      "exclusiveArea": 84,
+      "type": "105㎡ (전용 84㎡)",
+      "direction": "동향",
+      "desc": "32.거실,방2칸확장형,에원초,사직여중 가까운동,개방감 굿,이사협의",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "방두개",
+        "화장실두개"
+      ],
+      "agency": "쌍용예가공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261125",
+      "regDate": "2026-11-25",
+      "isNew": false,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-sale-2665479429",
       "articleNo": "2665479429",
       "tradeType": "sale",
@@ -298979,7 +298980,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665840445",
@@ -299005,7 +299006,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665549315",
@@ -299109,7 +299110,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2665478257",
@@ -299863,7 +299864,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2664275451",
@@ -362407,7 +362408,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-jeonse-2665960195",
@@ -362433,7 +362434,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-jeonse-2665941407",
@@ -362459,7 +362460,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-jeonse-2665940541",
@@ -362485,7 +362486,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-jeonse-2665738482",
@@ -362771,7 +362772,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-jeonse-2665959764",
@@ -362797,7 +362798,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-jeonse-2665942211",
@@ -362823,7 +362824,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-jeonse-2665738135",
@@ -363369,7 +363370,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-jeonse-2665960285",
@@ -363395,7 +363396,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-jeonse-2665446495",
@@ -363447,7 +363448,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-jeonse-2665550648",
@@ -363811,7 +363812,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665840547",
@@ -363837,7 +363838,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665767348",
@@ -364019,7 +364020,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665841778",
@@ -364045,7 +364046,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665755422",
@@ -364357,7 +364358,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665995443",
@@ -364383,7 +364384,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665962777",
@@ -364409,7 +364410,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665472395",
@@ -364487,7 +364488,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2664364812",
@@ -364903,7 +364904,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665855882",
@@ -364929,7 +364930,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665845441",
@@ -364955,7 +364956,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665718118",
@@ -365371,7 +365372,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "26462-sale-2665345157",
@@ -365761,32 +365762,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261110",
       "regDate": "2026-11-10",
-      "isNew": false
-    },
-    {
-      "id": "26462-sale-2659685405",
-      "articleNo": "2659685405",
-      "tradeType": "sale",
-      "dong": "203동",
-      "floor": "저/22",
-      "price": 64000,
-      "priceText": "6억 4,000만원",
-      "pyeong": 46,
-      "supplyArea": 151,
-      "exclusiveArea": 120,
-      "type": "151㎡ (전용 120㎡)",
-      "direction": "남서향",
-      "desc": "45급매,확장형,전망굿,컨디션굿,넓은주방,초중고도보,이사협의",
-      "tags": [
-        "25년이내",
-        "급매",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "사직SK부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261104",
-      "regDate": "2026-11-04",
       "isNew": false
     },
     {
@@ -366386,6 +366361,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261110",
       "regDate": "2026-11-10",
       "isNew": false
+    },
+    {
+      "id": "26462-sale-2665990629",
+      "articleNo": "2665990629",
+      "tradeType": "sale",
+      "dong": "203동",
+      "floor": "12/22",
+      "price": 68000,
+      "priceText": "6억 8,000만원",
+      "pyeong": 46,
+      "supplyArea": 151,
+      "exclusiveArea": 120,
+      "type": "151㎡ (전용 120㎡)",
+      "direction": "남동향",
+      "desc": "S.소향강추공실,최근올인테리어,거실폴딩도어,너무예쁜인테리어,조건적극협의",
+      "tags": [
+        "25년이내",
+        "대형평수",
+        "방네개이상",
+        "화장실두개"
+      ],
+      "agency": "사직소향부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261204",
+      "regDate": "2026-12-04",
+      "isNew": false,
+      "isBrandNew": true
     }
   ],
   "27091": [
@@ -383380,7 +383382,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "103343-jeonse-2665484701",
@@ -383848,7 +383850,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "103343-jeonse-2666031205",
@@ -383874,7 +383876,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "103343-jeonse-2665535397",
@@ -384862,7 +384864,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "103343-sale-2662348131",
@@ -385148,7 +385150,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "103343-sale-2665770432",
@@ -385954,7 +385956,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "103343-sale-2663589058",
@@ -387698,7 +387700,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "103344-sale-2664116269",
@@ -388296,7 +388298,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "103344-sale-2662452434",
@@ -432446,7 +432448,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "107577-sale-2664848826",
@@ -432706,7 +432708,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "107577-sale-2664971757",
@@ -433330,7 +433332,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "107577-sale-2665951739",
@@ -433356,7 +433358,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "107577-sale-2666084064",
@@ -433382,7 +433384,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "107577-sale-2665802261",
@@ -434188,7 +434190,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "107577-sale-2661862741",
@@ -434630,7 +434632,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "107577-sale-2665801929",
@@ -435046,32 +435048,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261107",
       "regDate": "2026-11-07",
-      "isNew": false
-    },
-    {
-      "id": "107577-sale-2659548757",
-      "articleNo": "2659548757",
-      "tradeType": "sale",
-      "dong": "104동",
-      "floor": "고/34",
-      "price": 202000,
-      "priceText": "20억 2,000만원",
-      "pyeong": 49,
-      "supplyArea": 163,
-      "exclusiveArea": 124,
-      "type": "163㎡ (전용 124㎡)",
-      "direction": "남서향",
-      "desc": "탁트인 영구조망.내륙1등매물.풀에어컨.관리최상",
-      "tags": [
-        "10년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "선경레이카운티부동산중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261104",
-      "regDate": "2026-11-04",
       "isNew": false
     },
     {
@@ -479491,7 +479467,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2665961559",
@@ -479517,7 +479493,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2666012919",
@@ -479543,7 +479519,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2666073907",
@@ -479569,7 +479545,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2666010183",
@@ -479595,7 +479571,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2665997202",
@@ -479621,7 +479597,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2665996705",
@@ -479647,7 +479623,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2665993980",
@@ -479673,7 +479649,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2665932500",
@@ -479699,7 +479675,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2665739123",
@@ -479803,7 +479779,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2665846442",
@@ -479829,7 +479805,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-jeonse-2665554901",
@@ -480323,7 +480299,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-sale-2665054630",
@@ -480505,7 +480481,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-sale-2665843556",
@@ -480531,7 +480507,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-sale-2665332128",
@@ -481181,7 +481157,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-sale-2664481677",
@@ -482039,7 +482015,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-sale-2665240645",
@@ -482325,7 +482301,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-sale-2665816443",
@@ -482455,7 +482431,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110276-sale-2665646543",
@@ -487713,7 +487689,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-jeonse-2666031319",
@@ -487739,7 +487715,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-jeonse-2665425930",
@@ -488181,7 +488157,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-sale-2665804932",
@@ -488493,7 +488469,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-sale-2666062770",
@@ -488519,7 +488495,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-sale-2666051624",
@@ -488545,7 +488521,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-sale-2665661943",
@@ -489065,7 +489041,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-sale-2666052406",
@@ -489091,7 +489067,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-sale-2664413895",
@@ -490053,7 +490029,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-sale-2666046778",
@@ -490079,7 +490055,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-sale-2665824219",
@@ -490758,32 +490734,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "110733-sale-2659611204",
-      "articleNo": "2659611204",
-      "tradeType": "sale",
-      "dong": "108동",
-      "floor": "저/21",
-      "price": 84000,
-      "priceText": "8억 4,000만원",
-      "pyeong": 40,
-      "supplyArea": 133,
-      "exclusiveArea": 101,
-      "type": "133㎡ (전용 101㎡)",
-      "direction": "남동향",
-      "desc": "에어컨5대 중문 탄성 줄눈 단지내 어린이집 초품아 조경대상받은아파트 평지",
-      "tags": [
-        "10년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "현대공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261104",
-      "regDate": "2026-11-04",
-      "isNew": false
-    },
-    {
       "id": "110733-sale-2665155604",
       "articleNo": "2665155604",
       "tradeType": "sale",
@@ -490885,7 +490835,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-sale-2665161698",
@@ -491119,7 +491069,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "110733-sale-2664193011",
@@ -491692,6 +491642,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261123",
       "regDate": "2026-11-23",
       "isNew": false
+    },
+    {
+      "id": "110733-sale-2663249758",
+      "articleNo": "2663249758",
+      "tradeType": "sale",
+      "dong": "108동",
+      "floor": "고/21",
+      "price": 105000,
+      "priceText": "10억 5,000만원",
+      "pyeong": 40,
+      "supplyArea": 133,
+      "exclusiveArea": 101,
+      "type": "133㎡ (전용 101㎡)",
+      "direction": "남동향",
+      "desc": "일상의 모든 순간을 풍요와 행복으로 채우고 싶다면 이 집 꼭 잡으세요",
+      "tags": [
+        "10년이내",
+        "대단지",
+        "대형평수",
+        "방네개이상"
+      ],
+      "agency": "롯데탑부동산공인중개사",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261121",
+      "regDate": "2026-11-21",
+      "isNew": false,
+      "isBrandNew": true
     }
   ],
   "110738": [
@@ -509262,7 +509239,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-jeonse-2665795929",
@@ -509548,7 +509525,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-jeonse-2665752404",
@@ -510874,7 +510851,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-sale-2663106743",
@@ -511030,7 +511007,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-sale-2665254105",
@@ -511290,7 +511267,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-sale-2665856527",
@@ -511316,7 +511293,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-sale-2665840847",
@@ -511342,7 +511319,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-sale-2665420576",
@@ -511888,7 +511865,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-sale-2664829127",
@@ -511966,7 +511943,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-sale-2665942778",
@@ -511992,7 +511969,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-sale-2664488019",
@@ -512642,7 +512619,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "112331-sale-2665678184",
@@ -557916,7 +557893,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2665985406",
@@ -557942,7 +557919,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2665979434",
@@ -557968,7 +557945,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2665940399",
@@ -557994,7 +557971,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2665594152",
@@ -558176,7 +558153,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2664446469",
@@ -558306,7 +558283,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2666023661",
@@ -558332,7 +558309,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2666017083",
@@ -558358,7 +558335,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2666044260",
@@ -558384,7 +558361,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2666008963",
@@ -558410,7 +558387,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2666005751",
@@ -558436,7 +558413,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2666005707",
@@ -558462,7 +558439,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2665977700",
@@ -558488,7 +558465,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2665507185",
@@ -558566,7 +558543,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2662627439",
@@ -558722,7 +558699,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-jeonse-2660984904",
@@ -558774,7 +558751,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2665654688",
@@ -559398,7 +559375,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2666034378",
@@ -559424,7 +559401,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2666020970",
@@ -559450,7 +559427,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2666020599",
@@ -559476,7 +559453,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2665784803",
@@ -559892,7 +559869,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2665718295",
@@ -560204,7 +560181,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2665977144",
@@ -560230,7 +560207,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2665945333",
@@ -560256,7 +560233,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2665845297",
@@ -560282,7 +560259,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2665684788",
@@ -561114,7 +561091,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2665396570",
@@ -561218,7 +561195,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "121631-sale-2665784799",
@@ -565618,7 +565595,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2666022158",
@@ -565644,7 +565621,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665991134",
@@ -565670,7 +565647,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665986822",
@@ -565696,7 +565673,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665971184",
@@ -565722,7 +565699,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665966999",
@@ -565748,7 +565725,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665964994",
@@ -565774,7 +565751,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665935217",
@@ -565800,7 +565777,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665925938",
@@ -565826,7 +565803,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665909430",
@@ -565852,7 +565829,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665856216",
@@ -565878,7 +565855,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665804842",
@@ -566658,7 +566635,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2666022601",
@@ -566684,7 +566661,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2666021638",
@@ -566710,7 +566687,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665983243",
@@ -566736,7 +566713,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665952784",
@@ -566762,7 +566739,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665877376",
@@ -566788,7 +566765,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665856244",
@@ -566814,7 +566791,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665681801",
@@ -567906,7 +567883,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665970843",
@@ -567932,7 +567909,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665941935",
@@ -567958,7 +567935,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665295527",
@@ -568088,7 +568065,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665989152",
@@ -568114,7 +568091,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665980283",
@@ -568140,7 +568117,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665970747",
@@ -568166,7 +568143,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2665936057",
@@ -568192,7 +568169,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665815712",
@@ -569258,7 +569235,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665914994",
@@ -569284,7 +569261,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2666066264",
@@ -569310,7 +569287,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2664649289",
@@ -569362,7 +569339,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665991791",
@@ -569388,7 +569365,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665967355",
@@ -569414,7 +569391,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665720031",
@@ -570220,7 +570197,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665967262",
@@ -570246,7 +570223,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665914924",
@@ -570272,7 +570249,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665749387",
@@ -570844,7 +570821,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2666061601",
@@ -570870,7 +570847,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665968036",
@@ -570896,7 +570873,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665911918",
@@ -570922,7 +570899,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2665781235",
@@ -571601,58 +571578,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "123223-sale-2659721078",
-      "articleNo": "2659721078",
-      "tradeType": "sale",
-      "dong": "208동",
-      "floor": "16/35",
-      "price": 163000,
-      "priceText": "16억 3,000만원",
-      "pyeong": 44,
-      "supplyArea": 145,
-      "exclusiveArea": 114,
-      "type": "145㎡ (전용 114㎡)",
-      "direction": "남동향",
-      "desc": "모든  44B   귀한대형평형   넓은주방과 드레스룸    다양한풀옵션",
-      "tags": [
-        "10년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "래미안모든부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261104",
-      "regDate": "2026-11-04",
-      "isNew": false
-    },
-    {
-      "id": "123223-sale-2659691138",
-      "articleNo": "2659691138",
-      "tradeType": "sale",
-      "dong": "208동",
-      "floor": "16/35",
-      "price": 163000,
-      "priceText": "16억 3,000만원",
-      "pyeong": 44,
-      "supplyArea": 145,
-      "exclusiveArea": 114,
-      "type": "145㎡ (전용 114㎡)",
-      "direction": "남향",
-      "desc": "소문난R, 적극 조율 동래구 희소한 44 가치있는 집, 럭셔리 조경",
-      "tags": [
-        "10년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "소문난부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261104",
-      "regDate": "2026-11-04",
-      "isNew": false
-    },
-    {
       "id": "123223-sale-2661699319",
       "articleNo": "2661699319",
       "tradeType": "sale",
@@ -571833,6 +571758,60 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261130",
       "regDate": "2026-11-30",
       "isNew": false
+    },
+    {
+      "id": "123223-sale-2664849617",
+      "articleNo": "2664849617",
+      "tradeType": "sale",
+      "dong": "208동",
+      "floor": "35/35",
+      "price": 177000,
+      "priceText": "17억 7,000만원",
+      "pyeong": 44,
+      "supplyArea": 145,
+      "exclusiveArea": 114,
+      "type": "145㎡ (전용 114㎡)",
+      "direction": "남향",
+      "desc": "44형. 층간소음 자유. 온샘초 커뮤니티 인접. 고층의 개방감. 절충",
+      "tags": [
+        "10년이내",
+        "대단지",
+        "대형평수",
+        "탑층"
+      ],
+      "agency": "비젼래미안공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261130",
+      "regDate": "2026-11-30",
+      "isNew": false,
+      "isBrandNew": true
+    },
+    {
+      "id": "123223-sale-2664651867",
+      "articleNo": "2664651867",
+      "tradeType": "sale",
+      "dong": "208동",
+      "floor": "35/35",
+      "price": 177000,
+      "priceText": "17억 7,000만원",
+      "pyeong": 44,
+      "supplyArea": 145,
+      "exclusiveArea": 114,
+      "type": "145㎡ (전용 114㎡)",
+      "direction": "남향",
+      "desc": "44형 2단지  풀옵션 력셔리한 인테리어 중앙메인 시원한스카이뷰",
+      "tags": [
+        "10년이내",
+        "대단지",
+        "대형평수",
+        "탑층"
+      ],
+      "agency": "행복한부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261128",
+      "regDate": "2026-11-28",
+      "isNew": false,
+      "isBrandNew": true
     }
   ],
   "123443": [
@@ -571990,7 +571969,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123443-jeonse-2665873668",
@@ -572016,7 +571995,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123443-jeonse-2665682658",
@@ -572172,7 +572151,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123443-jeonse-2664610754",
@@ -573420,7 +573399,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123443-sale-2665609994",
@@ -573654,7 +573633,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123443-sale-2665747399",
@@ -574200,7 +574179,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123443-sale-2665870356",
@@ -574226,7 +574205,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "123443-sale-2665660103",
@@ -600226,7 +600205,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "127894-jeonse-2665293129",
@@ -601292,7 +601271,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "127894-sale-2665594347",
@@ -601656,7 +601635,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "127894-sale-2666012171",
@@ -601682,7 +601661,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "127894-sale-2665834869",
@@ -602254,7 +602233,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "127894-sale-2664321317",
@@ -602465,32 +602444,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "127894-sale-2659730556",
-      "articleNo": "2659730556",
-      "tradeType": "sale",
-      "dong": "108동",
-      "floor": "저/35",
-      "price": 48500,
-      "priceText": "4억 8,500만원",
-      "pyeong": 31,
-      "supplyArea": 101,
-      "exclusiveArea": 73,
-      "type": "101㎡ (전용 73㎡)",
-      "direction": "남동향",
-      "desc": "30A. 판상형.조합원 옵션외 붙박이등 옵션다수.엘베 2대라인.",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "신세계공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261104",
-      "regDate": "2026-11-04",
-      "isNew": false
-    },
-    {
       "id": "127894-sale-2665974629",
       "articleNo": "2665974629",
       "tradeType": "sale",
@@ -602514,7 +602467,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "127894-sale-2665595419",
@@ -603112,7 +603065,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "127894-sale-2665559491",
@@ -603269,6 +603222,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261123",
       "regDate": "2026-11-23",
       "isNew": false
+    },
+    {
+      "id": "127894-sale-2663453664",
+      "articleNo": "2663453664",
+      "tradeType": "sale",
+      "dong": "108동",
+      "floor": "8/35",
+      "price": 51000,
+      "priceText": "5억 1,000만원",
+      "pyeong": 31,
+      "supplyArea": 102,
+      "exclusiveArea": 73,
+      "type": "102㎡ (전용 73㎡)",
+      "direction": "남서향",
+      "desc": "선호구조, 엘베2대로 편리함. 에어컨4 옵션다수",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "데시앙참좋은부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261123",
+      "regDate": "2026-11-23",
+      "isNew": false,
+      "isBrandNew": true
     }
   ],
   "128091": [
@@ -616790,7 +616770,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665859582",
@@ -616816,7 +616796,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665853669",
@@ -616842,7 +616822,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665725899",
@@ -617700,7 +617680,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2666072068",
@@ -617726,7 +617706,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2666049134",
@@ -617752,7 +617732,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2666028145",
@@ -617778,7 +617758,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2666083942",
@@ -617804,7 +617784,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2666051169",
@@ -617830,7 +617810,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665999691",
@@ -617856,7 +617836,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665994731",
@@ -617882,7 +617862,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665882521",
@@ -617908,7 +617888,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665875994",
@@ -617934,7 +617914,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665867521",
@@ -617960,7 +617940,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665859951",
@@ -617986,7 +617966,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665856929",
@@ -618012,7 +617992,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665753367",
@@ -618636,7 +618616,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665875216",
@@ -618662,7 +618642,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665795591",
@@ -618922,7 +618902,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665999383",
@@ -618948,7 +618928,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665882599",
@@ -618974,7 +618954,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665876127",
@@ -619000,7 +618980,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665869814",
@@ -619026,7 +619006,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665865650",
@@ -619052,7 +619032,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665864608",
@@ -619078,7 +619058,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665834809",
@@ -619364,7 +619344,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665982861",
@@ -619390,7 +619370,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665860302",
@@ -619416,7 +619396,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665849690",
@@ -619442,7 +619422,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665831776",
@@ -620118,7 +620098,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2665613286",
@@ -620170,32 +620150,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261203",
       "regDate": "2026-12-03",
-      "isNew": false
-    },
-    {
-      "id": "136343-jeonse-2665431656",
-      "articleNo": "2665431656",
-      "tradeType": "jeonse",
-      "dong": "204동",
-      "floor": "고/35",
-      "price": 100000,
-      "priceText": "10억원",
-      "pyeong": 46,
-      "supplyArea": 153,
-      "exclusiveArea": 114,
-      "type": "153㎡ (전용 114㎡)",
-      "direction": "남동향",
-      "desc": "802.로얄동 대형평수 탁트인조망권 방4 조합원풀옵션 이샤협의가능",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "레이802공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261202",
-      "regDate": "2026-12-02",
       "isNew": false
     },
     {
@@ -620379,6 +620333,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261123",
       "regDate": "2026-11-23",
       "isNew": false
+    },
+    {
+      "id": "136343-jeonse-2663652664",
+      "articleNo": "2663652664",
+      "tradeType": "jeonse",
+      "dong": "204동",
+      "floor": "고/35",
+      "price": 100000,
+      "priceText": "10억원",
+      "pyeong": 46,
+      "supplyArea": 153,
+      "exclusiveArea": 114,
+      "type": "153㎡ (전용 114㎡)",
+      "direction": "남동향",
+      "desc": "네이버 실매물 확인",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "대형평수",
+        "방네개이상"
+      ],
+      "agency": "참공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261123",
+      "regDate": "2026-11-23",
+      "isNew": false,
+      "isBrandNew": true
     },
     {
       "id": "136343-sale-2664101363",
@@ -620716,7 +620697,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665950428",
@@ -620742,7 +620723,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665857135",
@@ -620768,7 +620749,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665652421",
@@ -621444,7 +621425,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665919216",
@@ -621470,7 +621451,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665912216",
@@ -621496,7 +621477,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665879121",
@@ -621522,7 +621503,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665856315",
@@ -621548,7 +621529,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665638628",
@@ -622640,7 +622621,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665917043",
@@ -622666,7 +622647,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665874669",
@@ -622692,7 +622673,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665856252",
@@ -622718,7 +622699,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665830171",
@@ -623004,7 +622985,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665952529",
@@ -623030,7 +623011,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665934875",
@@ -623056,7 +623037,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665849816",
@@ -623082,7 +623063,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665830192",
@@ -623943,32 +623924,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "136343-sale-2659576027",
-      "articleNo": "2659576027",
-      "tradeType": "sale",
-      "dong": "204동",
-      "floor": "저/35",
-      "price": 155000,
-      "priceText": "15억 5,000만원",
-      "pyeong": 41,
-      "supplyArea": 136,
-      "exclusiveArea": 101,
-      "type": "136㎡ (전용 101㎡)",
-      "direction": "남서향",
-      "desc": "TOP, 초역세권 2단지, 막힘없는 단지조경 뷰, 개방감 굿, 세안고",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "레이탑공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261104",
-      "regDate": "2026-11-04",
-      "isNew": false
-    },
-    {
       "id": "136343-sale-2665979556",
       "articleNo": "2665979556",
       "tradeType": "sale",
@@ -623992,7 +623947,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2665873614",
@@ -624018,7 +623973,34 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "id": "136343-sale-2665575066",
+      "articleNo": "2665575066",
+      "tradeType": "sale",
+      "dong": "202동",
+      "floor": "중/35",
+      "price": 157000,
+      "priceText": "15억 7,000만원",
+      "pyeong": 41,
+      "supplyArea": 136,
+      "exclusiveArea": 101,
+      "type": "136㎡ (전용 101㎡)",
+      "direction": "남동향",
+      "desc": "메인 로얄동 로얄층 앞동남향햇살굿 확트인전망굿 주인관리최상급 귀한대형",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "대형평수",
+        "방네개이상"
+      ],
+      "agency": "레이부자공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261203",
+      "regDate": "2026-12-03",
+      "isNew": false,
+      "isBrandNew": true
     }
   ],
   "136397": [
@@ -631256,7 +631238,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665995422",
@@ -631282,7 +631264,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665991493",
@@ -631308,7 +631290,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665952050",
@@ -631334,7 +631316,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665948033",
@@ -631360,7 +631342,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665799670",
@@ -631724,7 +631706,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666021238",
@@ -631750,7 +631732,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665960280",
@@ -631776,7 +631758,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665959933",
@@ -631802,7 +631784,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665945023",
@@ -631828,7 +631810,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665929494",
@@ -631854,7 +631836,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665875690",
@@ -631880,7 +631862,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665819598",
@@ -632322,7 +632304,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666064278",
@@ -632348,7 +632330,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666015989",
@@ -632374,7 +632356,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666012783",
@@ -632400,7 +632382,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666008490",
@@ -632426,7 +632408,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666000752",
@@ -632452,7 +632434,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665998091",
@@ -632478,7 +632460,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665951649",
@@ -632504,7 +632486,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665946282",
@@ -632530,7 +632512,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665877874",
@@ -632556,7 +632538,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665864174",
@@ -632582,7 +632564,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665855996",
@@ -632608,7 +632590,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665820231",
@@ -633466,7 +633448,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666084347",
@@ -633492,7 +633474,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666072778",
@@ -633518,7 +633500,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666065864",
@@ -633544,7 +633526,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666021237",
@@ -633570,7 +633552,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666012990",
@@ -633596,7 +633578,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665959133",
@@ -633622,7 +633604,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665953696",
@@ -633648,7 +633630,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665952745",
@@ -633674,7 +633656,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665948324",
@@ -633700,7 +633682,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665927995",
@@ -633726,7 +633708,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665923591",
@@ -633752,7 +633734,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665919074",
@@ -633778,7 +633760,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665910461",
@@ -633804,7 +633786,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665885357",
@@ -633830,7 +633812,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2663835751",
@@ -634428,7 +634410,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2666017512",
@@ -634454,7 +634436,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2666001862",
@@ -634480,7 +634462,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665974777",
@@ -634506,7 +634488,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665945396",
@@ -634532,7 +634514,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665925517",
@@ -634558,7 +634540,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665892683",
@@ -634584,7 +634566,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665528023",
@@ -635156,7 +635138,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665925594",
@@ -635182,7 +635164,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665916602",
@@ -635208,7 +635190,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665905844",
@@ -635234,7 +635216,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665722810",
@@ -636326,7 +636308,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665580756",
@@ -636534,7 +636516,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2664490086",
@@ -636976,7 +636958,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2666038007",
@@ -637002,7 +636984,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2666026031",
@@ -637028,7 +637010,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665861652",
@@ -637054,7 +637036,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "146548-sale-2665364531",
@@ -698067,7 +698049,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2666022158",
@@ -698093,7 +698075,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665991134",
@@ -698119,7 +698101,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665986822",
@@ -698145,7 +698127,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665971184",
@@ -698171,7 +698153,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665966999",
@@ -698197,7 +698179,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665964994",
@@ -698223,7 +698205,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665935217",
@@ -698249,7 +698231,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665925938",
@@ -698275,7 +698257,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665909430",
@@ -698301,7 +698283,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665856216",
@@ -698327,7 +698309,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665804842",
@@ -699107,7 +699089,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2666022601",
@@ -699133,7 +699115,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2666021638",
@@ -699159,7 +699141,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665983243",
@@ -699185,7 +699167,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665952784",
@@ -699211,7 +699193,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665877376",
@@ -699237,7 +699219,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665856244",
@@ -699263,7 +699245,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665681801",
@@ -700355,7 +700337,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665970843",
@@ -700381,7 +700363,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665941935",
@@ -700407,7 +700389,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665295527",
@@ -700537,7 +700519,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665989152",
@@ -700563,7 +700545,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665980283",
@@ -700589,7 +700571,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665970747",
@@ -700615,7 +700597,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2665936057",
@@ -700641,7 +700623,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665815712",
@@ -701707,7 +701689,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665914994",
@@ -701733,7 +701715,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2666066264",
@@ -701759,7 +701741,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2664649289",
@@ -701811,7 +701793,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665991791",
@@ -701837,7 +701819,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665967355",
@@ -701863,7 +701845,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665720031",
@@ -702669,7 +702651,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665967262",
@@ -702695,7 +702677,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665914924",
@@ -702721,7 +702703,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665749387",
@@ -703293,7 +703275,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2666061601",
@@ -703319,7 +703301,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665968036",
@@ -703345,7 +703327,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665911918",
@@ -703371,7 +703353,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2665781235",
@@ -704050,58 +704032,6 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "123223-sale-2659721078",
-        "articleNo": "2659721078",
-        "tradeType": "sale",
-        "dong": "208동",
-        "floor": "16/35",
-        "price": 163000,
-        "priceText": "16억 3,000만원",
-        "pyeong": 44,
-        "supplyArea": 145,
-        "exclusiveArea": 114,
-        "type": "145㎡ (전용 114㎡)",
-        "direction": "남동향",
-        "desc": "모든  44B   귀한대형평형   넓은주방과 드레스룸    다양한풀옵션",
-        "tags": [
-          "10년이내",
-          "대단지",
-          "대형평수",
-          "방네개이상"
-        ],
-        "agency": "래미안모든부동산공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261104",
-        "regDate": "2026-11-04",
-        "isNew": false
-      },
-      {
-        "id": "123223-sale-2659691138",
-        "articleNo": "2659691138",
-        "tradeType": "sale",
-        "dong": "208동",
-        "floor": "16/35",
-        "price": 163000,
-        "priceText": "16억 3,000만원",
-        "pyeong": 44,
-        "supplyArea": 145,
-        "exclusiveArea": 114,
-        "type": "145㎡ (전용 114㎡)",
-        "direction": "남향",
-        "desc": "소문난R, 적극 조율 동래구 희소한 44 가치있는 집, 럭셔리 조경",
-        "tags": [
-          "10년이내",
-          "대단지",
-          "대형평수",
-          "방네개이상"
-        ],
-        "agency": "소문난부동산공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261104",
-        "regDate": "2026-11-04",
-        "isNew": false
-      },
-      {
         "id": "123223-sale-2661699319",
         "articleNo": "2661699319",
         "tradeType": "sale",
@@ -704282,6 +704212,60 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261130",
         "regDate": "2026-11-30",
         "isNew": false
+      },
+      {
+        "id": "123223-sale-2664849617",
+        "articleNo": "2664849617",
+        "tradeType": "sale",
+        "dong": "208동",
+        "floor": "35/35",
+        "price": 177000,
+        "priceText": "17억 7,000만원",
+        "pyeong": 44,
+        "supplyArea": 145,
+        "exclusiveArea": 114,
+        "type": "145㎡ (전용 114㎡)",
+        "direction": "남향",
+        "desc": "44형. 층간소음 자유. 온샘초 커뮤니티 인접. 고층의 개방감. 절충",
+        "tags": [
+          "10년이내",
+          "대단지",
+          "대형평수",
+          "탑층"
+        ],
+        "agency": "비젼래미안공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261130",
+        "regDate": "2026-11-30",
+        "isNew": false,
+        "isBrandNew": true
+      },
+      {
+        "id": "123223-sale-2664651867",
+        "articleNo": "2664651867",
+        "tradeType": "sale",
+        "dong": "208동",
+        "floor": "35/35",
+        "price": 177000,
+        "priceText": "17억 7,000만원",
+        "pyeong": 44,
+        "supplyArea": 145,
+        "exclusiveArea": 114,
+        "type": "145㎡ (전용 114㎡)",
+        "direction": "남향",
+        "desc": "44형 2단지  풀옵션 력셔리한 인테리어 중앙메인 시원한스카이뷰",
+        "tags": [
+          "10년이내",
+          "대단지",
+          "대형평수",
+          "탑층"
+        ],
+        "agency": "행복한부동산공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261128",
+        "regDate": "2026-11-28",
+        "isNew": false,
+        "isBrandNew": true
       }
     ]
   },
@@ -704352,7 +704336,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665859582",
@@ -704378,7 +704362,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665853669",
@@ -704404,7 +704388,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665725899",
@@ -705262,7 +705246,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2666072068",
@@ -705288,7 +705272,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2666049134",
@@ -705314,7 +705298,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2666028145",
@@ -705340,7 +705324,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2666083942",
@@ -705366,7 +705350,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2666051169",
@@ -705392,7 +705376,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665999691",
@@ -705418,7 +705402,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665994731",
@@ -705444,7 +705428,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665882521",
@@ -705470,7 +705454,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665875994",
@@ -705496,7 +705480,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665867521",
@@ -705522,7 +705506,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665859951",
@@ -705548,7 +705532,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665856929",
@@ -705574,7 +705558,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665753367",
@@ -706198,7 +706182,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665875216",
@@ -706224,7 +706208,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665795591",
@@ -706484,7 +706468,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665999383",
@@ -706510,7 +706494,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665882599",
@@ -706536,7 +706520,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665876127",
@@ -706562,7 +706546,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665869814",
@@ -706588,7 +706572,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665865650",
@@ -706614,7 +706598,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665864608",
@@ -706640,7 +706624,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665834809",
@@ -706926,7 +706910,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665982861",
@@ -706952,7 +706936,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665860302",
@@ -706978,7 +706962,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665849690",
@@ -707004,7 +706988,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665831776",
@@ -707680,7 +707664,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2665613286",
@@ -707732,32 +707716,6 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261203",
         "regDate": "2026-12-03",
-        "isNew": false
-      },
-      {
-        "id": "136343-jeonse-2665431656",
-        "articleNo": "2665431656",
-        "tradeType": "jeonse",
-        "dong": "204동",
-        "floor": "고/35",
-        "price": 100000,
-        "priceText": "10억원",
-        "pyeong": 46,
-        "supplyArea": 153,
-        "exclusiveArea": 114,
-        "type": "153㎡ (전용 114㎡)",
-        "direction": "남동향",
-        "desc": "802.로얄동 대형평수 탁트인조망권 방4 조합원풀옵션 이샤협의가능",
-        "tags": [
-          "4년이내",
-          "대단지",
-          "대형평수",
-          "방네개이상"
-        ],
-        "agency": "레이802공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261202",
-        "regDate": "2026-12-02",
         "isNew": false
       },
       {
@@ -707941,6 +707899,33 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261123",
         "regDate": "2026-11-23",
         "isNew": false
+      },
+      {
+        "id": "136343-jeonse-2663652664",
+        "articleNo": "2663652664",
+        "tradeType": "jeonse",
+        "dong": "204동",
+        "floor": "고/35",
+        "price": 100000,
+        "priceText": "10억원",
+        "pyeong": 46,
+        "supplyArea": 153,
+        "exclusiveArea": 114,
+        "type": "153㎡ (전용 114㎡)",
+        "direction": "남동향",
+        "desc": "네이버 실매물 확인",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "대형평수",
+          "방네개이상"
+        ],
+        "agency": "참공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261123",
+        "regDate": "2026-11-23",
+        "isNew": false,
+        "isBrandNew": true
       },
       {
         "id": "136343-sale-2664101363",
@@ -708278,7 +708263,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665950428",
@@ -708304,7 +708289,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665857135",
@@ -708330,7 +708315,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665652421",
@@ -709006,7 +708991,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665919216",
@@ -709032,7 +709017,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665912216",
@@ -709058,7 +709043,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665879121",
@@ -709084,7 +709069,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665856315",
@@ -709110,7 +709095,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665638628",
@@ -710202,7 +710187,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665917043",
@@ -710228,7 +710213,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665874669",
@@ -710254,7 +710239,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665856252",
@@ -710280,7 +710265,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665830171",
@@ -710566,7 +710551,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665952529",
@@ -710592,7 +710577,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665934875",
@@ -710618,7 +710603,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665849816",
@@ -710644,7 +710629,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665830192",
@@ -711505,32 +711490,6 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "136343-sale-2659576027",
-        "articleNo": "2659576027",
-        "tradeType": "sale",
-        "dong": "204동",
-        "floor": "저/35",
-        "price": 155000,
-        "priceText": "15억 5,000만원",
-        "pyeong": 41,
-        "supplyArea": 136,
-        "exclusiveArea": 101,
-        "type": "136㎡ (전용 101㎡)",
-        "direction": "남서향",
-        "desc": "TOP, 초역세권 2단지, 막힘없는 단지조경 뷰, 개방감 굿, 세안고",
-        "tags": [
-          "4년이내",
-          "대단지",
-          "대형평수",
-          "방네개이상"
-        ],
-        "agency": "레이탑공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261104",
-        "regDate": "2026-11-04",
-        "isNew": false
-      },
-      {
         "id": "136343-sale-2665979556",
         "articleNo": "2665979556",
         "tradeType": "sale",
@@ -711554,7 +711513,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2665873614",
@@ -711580,7 +711539,34 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
+      },
+      {
+        "id": "136343-sale-2665575066",
+        "articleNo": "2665575066",
+        "tradeType": "sale",
+        "dong": "202동",
+        "floor": "중/35",
+        "price": 157000,
+        "priceText": "15억 7,000만원",
+        "pyeong": 41,
+        "supplyArea": 136,
+        "exclusiveArea": 101,
+        "type": "136㎡ (전용 101㎡)",
+        "direction": "남동향",
+        "desc": "메인 로얄동 로얄층 앞동남향햇살굿 확트인전망굿 주인관리최상급 귀한대형",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "대형평수",
+          "방네개이상"
+        ],
+        "agency": "레이부자공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261203",
+        "regDate": "2026-12-03",
+        "isNew": false,
+        "isBrandNew": true
       }
     ]
   },
@@ -711625,7 +711611,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665995422",
@@ -711651,7 +711637,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665991493",
@@ -711677,7 +711663,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665952050",
@@ -711703,7 +711689,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665948033",
@@ -711729,7 +711715,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665799670",
@@ -712093,7 +712079,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666021238",
@@ -712119,7 +712105,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665960280",
@@ -712145,7 +712131,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665959933",
@@ -712171,7 +712157,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665945023",
@@ -712197,7 +712183,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665929494",
@@ -712223,7 +712209,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665875690",
@@ -712249,7 +712235,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665819598",
@@ -712691,7 +712677,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666064278",
@@ -712717,7 +712703,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666015989",
@@ -712743,7 +712729,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666012783",
@@ -712769,7 +712755,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666008490",
@@ -712795,7 +712781,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666000752",
@@ -712821,7 +712807,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665998091",
@@ -712847,7 +712833,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665951649",
@@ -712873,7 +712859,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665946282",
@@ -712899,7 +712885,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665877874",
@@ -712925,7 +712911,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665864174",
@@ -712951,7 +712937,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665855996",
@@ -712977,7 +712963,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665820231",
@@ -713835,7 +713821,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666084347",
@@ -713861,7 +713847,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666072778",
@@ -713887,7 +713873,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666065864",
@@ -713913,7 +713899,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666021237",
@@ -713939,7 +713925,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666012990",
@@ -713965,7 +713951,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665959133",
@@ -713991,7 +713977,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665953696",
@@ -714017,7 +714003,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665952745",
@@ -714043,7 +714029,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665948324",
@@ -714069,7 +714055,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665927995",
@@ -714095,7 +714081,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665923591",
@@ -714121,7 +714107,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665919074",
@@ -714147,7 +714133,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665910461",
@@ -714173,7 +714159,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665885357",
@@ -714199,7 +714185,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2663835751",
@@ -714797,7 +714783,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2666017512",
@@ -714823,7 +714809,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2666001862",
@@ -714849,7 +714835,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665974777",
@@ -714875,7 +714861,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665945396",
@@ -714901,7 +714887,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665925517",
@@ -714927,7 +714913,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665892683",
@@ -714953,7 +714939,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665528023",
@@ -715525,7 +715511,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665925594",
@@ -715551,7 +715537,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665916602",
@@ -715577,7 +715563,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665905844",
@@ -715603,7 +715589,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665722810",
@@ -716695,7 +716681,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665580756",
@@ -716903,7 +716889,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2664490086",
@@ -717345,7 +717331,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2666038007",
@@ -717371,7 +717357,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2666026031",
@@ -717397,7 +717383,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665861652",
@@ -717423,7 +717409,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "146548-sale-2665364531",
@@ -717910,7 +717896,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2665961559",
@@ -717936,7 +717922,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2666012919",
@@ -717962,7 +717948,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2666073907",
@@ -717988,7 +717974,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2666010183",
@@ -718014,7 +718000,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2665997202",
@@ -718040,7 +718026,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2665996705",
@@ -718066,7 +718052,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2665993980",
@@ -718092,7 +718078,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2665932500",
@@ -718118,7 +718104,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2665739123",
@@ -718222,7 +718208,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2665846442",
@@ -718248,7 +718234,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-jeonse-2665554901",
@@ -718742,7 +718728,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-sale-2665054630",
@@ -718924,7 +718910,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-sale-2665843556",
@@ -718950,7 +718936,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-sale-2665332128",
@@ -719600,7 +719586,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-sale-2664481677",
@@ -720458,7 +720444,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-sale-2665240645",
@@ -720744,7 +720730,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-sale-2665816443",
@@ -720874,7 +720860,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "110276-sale-2665646543",
@@ -721361,7 +721347,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "103343-jeonse-2665484701",
@@ -721829,7 +721815,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "103343-jeonse-2666031205",
@@ -721855,7 +721841,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "103343-jeonse-2665535397",
@@ -722843,7 +722829,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "103343-sale-2662348131",
@@ -723129,7 +723115,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "103343-sale-2665770432",
@@ -723935,7 +723921,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "103343-sale-2663589058",
@@ -725696,7 +725682,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123443-jeonse-2665873668",
@@ -725722,7 +725708,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123443-jeonse-2665682658",
@@ -725878,7 +725864,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123443-jeonse-2664610754",
@@ -727126,7 +727112,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123443-sale-2665609994",
@@ -727360,7 +727346,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123443-sale-2665747399",
@@ -727906,7 +727892,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123443-sale-2665870356",
@@ -727932,7 +727918,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": true
+        "isNew": false
       },
       {
         "id": "123443-sale-2665660103",
