@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-04 21:15 | 총 375개 단지, 26,672건 실매물
+// 최종 실시간 동기화: 2026-12-04 22:15 | 총 375개 단지, 26,672건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-04",
-  syncTime: "21:15",
-  shortDisplay: "12.04 21:15",
-  fullDisplay: "2026-12-04 21:15",
-  timestamp: 1796386541437,
-  iso: "2026-12-04T12:15:41.437Z",
+  syncTime: "22:15",
+  shortDisplay: "12.04 22:15",
+  fullDisplay: "2026-12-04 22:15",
+  timestamp: 1796390143187,
+  iso: "2026-12-04T13:15:43.187Z",
   complexCount: 375,
   totalArticlesCount: 26672
 };
@@ -620352,8 +620352,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261123",
       "regDate": "2026-11-23",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2663663142",
@@ -620379,8 +620378,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261123",
       "regDate": "2026-11-23",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "136343-sale-2664101363",
@@ -707916,8 +707914,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261123",
         "regDate": "2026-11-23",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2663663142",
@@ -707943,8 +707940,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261123",
         "regDate": "2026-11-23",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "136343-sale-2664101363",
