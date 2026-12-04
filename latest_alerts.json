@@ -1,5 +1,31 @@
 [
   {
+    "complexId": 136343,
+    "complexName": "레이카운티",
+    "articleNo": "2666095334",
+    "tradeType": "전세",
+    "dong": "402동",
+    "floor": "고/29",
+    "pyeong": 25,
+    "priceText": "4억원",
+    "agency": "미르공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666095334",
+    "discoveredAt": "6:15:30 AM"
+  },
+  {
+    "complexId": 26462,
+    "complexName": "사직쌍용예가2차",
+    "articleNo": "2666095542",
+    "tradeType": "매매",
+    "dong": "208동",
+    "floor": "저/25",
+    "pyeong": 32,
+    "priceText": "4억 8,500만원",
+    "agency": "태양부동산중개사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666095542",
+    "discoveredAt": "6:15:38 AM"
+  },
+  {
     "complexId": 17246,
     "complexName": "사직쌍용예가",
     "articleNo": "2666093199",
@@ -621,32 +647,6 @@
     "priceText": "5억원",
     "agency": "온천명문공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666072778",
-    "discoveredAt": "6:15:32 PM"
-  },
-  {
-    "complexId": 146548,
-    "complexName": "래미안포레스티지",
-    "articleNo": "2666065864",
-    "tradeType": "전세",
-    "dong": "202동",
-    "floor": "고/25",
-    "pyeong": 31,
-    "priceText": "5억원",
-    "agency": "래미안스타T552-0077부동산중개사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666065864",
-    "discoveredAt": "6:15:32 PM"
-  },
-  {
-    "complexId": 17246,
-    "complexName": "사직쌍용예가",
-    "articleNo": "2666074401",
-    "tradeType": "전세",
-    "dong": "105동",
-    "floor": "17/25",
-    "pyeong": 32,
-    "priceText": "4억 5,000만원",
-    "agency": "신일공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666074401",
     "discoveredAt": "6:15:32 PM"
   }
 ]
