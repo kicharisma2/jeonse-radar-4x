@@ -2,6 +2,32 @@
   {
     "complexId": 17246,
     "complexName": "사직쌍용예가",
+    "articleNo": "2666249048",
+    "tradeType": "전세",
+    "dong": "124동",
+    "floor": "19/25",
+    "pyeong": 49,
+    "priceText": "5억 3,000만원",
+    "agency": "골드부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666249048",
+    "discoveredAt": "11:15:33 PM"
+  },
+  {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666249084",
+    "tradeType": "매매",
+    "dong": "105동",
+    "floor": "중/25",
+    "pyeong": 32,
+    "priceText": "5억 2,000만원",
+    "agency": "사직소향부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666249084",
+    "discoveredAt": "11:15:33 PM"
+  },
+  {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
     "articleNo": "2666248280",
     "tradeType": "전세",
     "dong": "121동",
@@ -621,32 +647,6 @@
     "priceText": "5억원",
     "agency": "세인공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666226783",
-    "discoveredAt": "4:15:33 PM"
-  },
-  {
-    "complexId": 146548,
-    "complexName": "래미안포레스티지",
-    "articleNo": "2666226720",
-    "tradeType": "전세",
-    "dong": "305동",
-    "floor": "중/35",
-    "pyeong": 35,
-    "priceText": "5억원",
-    "agency": "세인공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666226720",
-    "discoveredAt": "4:15:33 PM"
-  },
-  {
-    "complexId": 17246,
-    "complexName": "사직쌍용예가",
-    "articleNo": "2666218015",
-    "tradeType": "전세",
-    "dong": "105동",
-    "floor": "17/25",
-    "pyeong": 32,
-    "priceText": "4억 5,000만원",
-    "agency": "신일공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666218015",
     "discoveredAt": "4:15:33 PM"
   }
 ]

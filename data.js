@@ -1,15 +1,15 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-05 22:15 | 총 375개 단지, 26,665건 실매물
+// 최종 실시간 동기화: 2026-12-05 23:15 | 총 375개 단지, 26,666건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-05",
-  syncTime: "22:15",
-  shortDisplay: "12.05 22:15",
-  fullDisplay: "2026-12-05 22:15",
-  timestamp: 1796476542505,
-  iso: "2026-12-05T13:15:42.505Z",
+  syncTime: "23:15",
+  shortDisplay: "12.05 23:15",
+  fullDisplay: "2026-12-05 23:15",
+  timestamp: 1796480142518,
+  iso: "2026-12-05T14:15:42.518Z",
   complexCount: 375,
-  totalArticlesCount: 26665
+  totalArticlesCount: 26666
 };
 
 function formatKoreanPrice(val) {
@@ -295784,6 +295784,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-jeonse-2666249048",
+      "articleNo": "2666249048",
+      "tradeType": "jeonse",
+      "dong": "124동",
+      "floor": "19/25",
+      "price": 53000,
+      "priceText": "5억 3,000만원",
+      "pyeong": 49,
+      "supplyArea": 162,
+      "exclusiveArea": 134,
+      "type": "162㎡ (전용 134㎡)",
+      "direction": "남향",
+      "desc": "귀한전세, 즉시입주가능, 조건 협의가능합니다",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "대형평수",
+        "방네개이상"
+      ],
+      "agency": "골드부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261205",
+      "regDate": "2026-12-05",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-jeonse-2666202005",
       "articleNo": "2666202005",
       "tradeType": "jeonse",
@@ -297916,6 +297943,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-sale-2666249084",
+      "articleNo": "2666249084",
+      "tradeType": "sale",
+      "dong": "105동",
+      "floor": "중/25",
+      "price": 52000,
+      "priceText": "5억 2,000만원",
+      "pyeong": 32,
+      "supplyArea": 105,
+      "exclusiveArea": 84,
+      "type": "105㎡ (전용 84㎡)",
+      "direction": "동향",
+      "desc": "S.소향강추급매,학교가까운동,수리하기좋은기본,조건적극협의",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "급매",
+        "방세개"
+      ],
+      "agency": "사직소향부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261205",
+      "regDate": "2026-12-05",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-sale-2666162136",
       "articleNo": "2666162136",
       "tradeType": "sale",
@@ -297988,32 +298042,6 @@ const REAL_BUSAN_ARTICLES = {
         "화장실두개"
       ],
       "agency": "금성부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261204",
-      "regDate": "2026-12-04",
-      "isNew": false
-    },
-    {
-      "id": "17246-sale-2665993617",
-      "articleNo": "2665993617",
-      "tradeType": "sale",
-      "dong": "105동",
-      "floor": "중/25",
-      "price": 52000,
-      "priceText": "5억 2,000만원",
-      "pyeong": 32,
-      "supplyArea": 105,
-      "exclusiveArea": 84,
-      "type": "105㎡ (전용 84㎡)",
-      "direction": "동향",
-      "desc": "S.소향강추급매,학교가까운동,수리하기좋은기본,조건적극협의",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "급매",
-        "방세개"
-      ],
-      "agency": "사직소향부동산공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
