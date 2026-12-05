@@ -1,5 +1,18 @@
 [
   {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666015035",
+    "tradeType": "매매",
+    "dong": "104동",
+    "floor": "17/25",
+    "pyeong": 24,
+    "priceText": "4억 2,000만원",
+    "agency": "쌍용예가공인중개사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666015035",
+    "discoveredAt": "8:15:35 AM"
+  },
+  {
     "complexId": 110276,
     "complexName": "동래효성해링턴플레이스",
     "articleNo": "2666253913",
@@ -634,19 +647,6 @@
     "priceText": "4억원",
     "agency": "레이미르공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666229406",
-    "discoveredAt": "5:15:31 PM"
-  },
-  {
-    "complexId": 136343,
-    "complexName": "레이카운티",
-    "articleNo": "2666229545",
-    "tradeType": "전세",
-    "dong": "403동",
-    "floor": "중/29",
-    "pyeong": 34,
-    "priceText": "5억 3,000만원",
-    "agency": "동아부동산공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666229545",
     "discoveredAt": "5:15:31 PM"
   }
 ]

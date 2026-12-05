@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-06 07:15 | 총 375개 단지, 26,665건 실매물
+// 최종 실시간 동기화: 2026-12-06 08:15 | 총 375개 단지, 26,665건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-06",
-  syncTime: "07:15",
-  shortDisplay: "12.06 07:15",
-  fullDisplay: "2026-12-06 07:15",
-  timestamp: 1796508942654,
-  iso: "2026-12-05T22:15:42.654Z",
+  syncTime: "08:15",
+  shortDisplay: "12.06 08:15",
+  fullDisplay: "2026-12-06 08:15",
+  timestamp: 1796512544137,
+  iso: "2026-12-05T23:15:44.137Z",
   complexCount: 375,
   totalArticlesCount: 26665
 };
@@ -297318,8 +297318,8 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "17246-sale-2665557875",
-      "articleNo": "2665557875",
+      "id": "17246-sale-2666015035",
+      "articleNo": "2666015035",
       "tradeType": "sale",
       "dong": "104동",
       "floor": "17/25",
@@ -297330,18 +297330,19 @@ const REAL_BUSAN_ARTICLES = {
       "exclusiveArea": 59,
       "type": "79㎡ (전용 59㎡)",
       "direction": "동향",
-      "desc": "솔직한태양｜확장안된기본｜2027.7입주가능｜뒷문중고가기편리｜등산로가까움",
+      "desc": "24.뒷산전망 굿,라인좋아요,학교통학 편리,대중교통이용 편리,내부깔끔",
       "tags": [
         "25년이내",
         "대단지",
         "방세개",
         "화장실두개"
       ],
-      "agency": "태양부동산중개사무소",
+      "agency": "쌍용예가공인중개사무소",
       "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261203",
-      "regDate": "2026-12-03",
-      "isNew": false
+      "confirmYmd": "20261204",
+      "regDate": "2026-12-04",
+      "isNew": false,
+      "isBrandNew": true
     },
     {
       "id": "17246-sale-2666248166",
