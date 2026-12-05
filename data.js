@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-05 19:15 | 총 375개 단지, 26,665건 실매물
+// 최종 실시간 동기화: 2026-12-05 20:15 | 총 375개 단지, 26,665건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-05",
-  syncTime: "19:15",
-  shortDisplay: "12.05 19:15",
-  fullDisplay: "2026-12-05 19:15",
-  timestamp: 1796465741958,
-  iso: "2026-12-05T10:15:41.958Z",
+  syncTime: "20:15",
+  shortDisplay: "12.05 20:15",
+  fullDisplay: "2026-12-05 20:15",
+  timestamp: 1796469342332,
+  iso: "2026-12-05T11:15:42.332Z",
   complexCount: 375,
   totalArticlesCount: 26665
 };
@@ -297578,6 +297578,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-sale-2666248166",
+      "articleNo": "2666248166",
+      "tradeType": "sale",
+      "dong": "121동",
+      "floor": "2/25",
+      "price": 51000,
+      "priceText": "5억 1,000만원",
+      "pyeong": 32,
+      "supplyArea": 105,
+      "exclusiveArea": 84,
+      "type": "105㎡ (전용 84㎡)",
+      "direction": "동향",
+      "desc": "5억1천만 .32가성비존 특가매물로  인테리어, 내취향대로 완성해보세요",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "1번지공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261205",
+      "regDate": "2026-12-05",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-sale-2666031110",
       "articleNo": "2666031110",
       "tradeType": "sale",
@@ -297809,32 +297836,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261115",
       "regDate": "2026-11-15",
-      "isNew": false
-    },
-    {
-      "id": "17246-sale-2661355775",
-      "articleNo": "2661355775",
-      "tradeType": "sale",
-      "dong": "121동",
-      "floor": "2/25",
-      "price": 51000,
-      "priceText": "5억 1,000만원",
-      "pyeong": 32,
-      "supplyArea": 105,
-      "exclusiveArea": 84,
-      "type": "105㎡ (전용 84㎡)",
-      "direction": "동향",
-      "desc": "5억1천만 .32가성비존 특가매물로  인테리어, 내취향대로 완성해보세요",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "1번지공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261112",
-      "regDate": "2026-11-12",
       "isNew": false
     },
     {
@@ -568010,8 +568011,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261110",
       "regDate": "2026-11-10",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "123223-sale-2666163782",
@@ -700460,8 +700460,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261110",
         "regDate": "2026-11-10",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "123223-sale-2666163782",

@@ -1,5 +1,18 @@
 [
   {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666248166",
+    "tradeType": "매매",
+    "dong": "121동",
+    "floor": "2/25",
+    "pyeong": 32,
+    "priceText": "5억 1,000만원",
+    "agency": "1번지공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666248166",
+    "discoveredAt": "8:15:33 PM"
+  },
+  {
     "complexId": 123223,
     "complexName": "동래래미안아이파크",
     "articleNo": "2660831837",
@@ -635,18 +648,5 @@
     "agency": "연산더샵베스트공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666219012",
     "discoveredAt": "4:15:34 PM"
-  },
-  {
-    "complexId": 103343,
-    "complexName": "명륜아이파크1단지",
-    "articleNo": "2666221875",
-    "tradeType": "매매",
-    "dong": "111동",
-    "floor": "저/22",
-    "pyeong": 27,
-    "priceText": "6억 7,000만원",
-    "agency": "명륜파크공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666221875",
-    "discoveredAt": "4:15:37 PM"
   }
 ]
