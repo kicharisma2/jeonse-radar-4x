@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-06 02:15 | 총 375개 단지, 26,665건 실매물
+// 최종 실시간 동기화: 2026-12-06 03:15 | 총 375개 단지, 26,665건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-06",
-  syncTime: "02:15",
-  shortDisplay: "12.06 02:15",
-  fullDisplay: "2026-12-06 02:15",
-  timestamp: 1796490943302,
-  iso: "2026-12-05T17:15:43.302Z",
+  syncTime: "03:15",
+  shortDisplay: "12.06 03:15",
+  fullDisplay: "2026-12-06 03:15",
+  timestamp: 1796494543548,
+  iso: "2026-12-05T18:15:43.548Z",
   complexCount: 375,
   totalArticlesCount: 26665
 };
@@ -298384,6 +298384,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-sale-2666250162",
+      "articleNo": "2666250162",
+      "tradeType": "sale",
+      "dong": "105동",
+      "floor": "12/25",
+      "price": 52500,
+      "priceText": "5억 2,500만원",
+      "pyeong": 32,
+      "supplyArea": 105,
+      "exclusiveArea": 84,
+      "type": "105㎡ (전용 84㎡)",
+      "direction": "동향",
+      "desc": "s 태양 s｜거실방 2 확장으로 넓게｜수리는 필요｜학교 가까운 중간동",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "태양부동산중개사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261206",
+      "regDate": "2026-12-06",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-sale-2666238073",
       "articleNo": "2666238073",
       "tradeType": "sale",
@@ -298638,32 +298665,6 @@ const REAL_BUSAN_ARTICLES = {
         "화장실두개"
       ],
       "agency": "은하수공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261204",
-      "regDate": "2026-12-04",
-      "isNew": false
-    },
-    {
-      "id": "17246-sale-2665840420",
-      "articleNo": "2665840420",
-      "tradeType": "sale",
-      "dong": "105동",
-      "floor": "12/25",
-      "price": 52500,
-      "priceText": "5억 2,500만원",
-      "pyeong": 32,
-      "supplyArea": 105,
-      "exclusiveArea": 84,
-      "type": "105㎡ (전용 84㎡)",
-      "direction": "동향",
-      "desc": "s 태양 s｜거실방 2 확장으로 넓게｜수리는 필요｜학교 가까운 중간동",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "태양부동산중개사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
@@ -298982,6 +298983,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-sale-2666250171",
+      "articleNo": "2666250171",
+      "tradeType": "sale",
+      "dong": "123동",
+      "floor": "중/25",
+      "price": 58000,
+      "priceText": "5억 8,000만원",
+      "pyeong": 42,
+      "supplyArea": 139,
+      "exclusiveArea": 119,
+      "type": "139㎡ (전용 119㎡)",
+      "direction": "남향",
+      "desc": "소향S1,소유주직접의뢰,거실확장방3확장,확장비0원,각종조건협의",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "대형평수",
+        "방네개이상"
+      ],
+      "agency": "사직소향부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261206",
+      "regDate": "2026-12-06",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-sale-2666090156",
       "articleNo": "2666090156",
       "tradeType": "sale",
@@ -299028,32 +299056,6 @@ const REAL_BUSAN_ARTICLES = {
         "방네개이상"
       ],
       "agency": "미래공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261204",
-      "regDate": "2026-12-04",
-      "isNew": false
-    },
-    {
-      "id": "17246-sale-2665840445",
-      "articleNo": "2665840445",
-      "tradeType": "sale",
-      "dong": "123동",
-      "floor": "중/25",
-      "price": 58000,
-      "priceText": "5억 8,000만원",
-      "pyeong": 42,
-      "supplyArea": 139,
-      "exclusiveArea": 119,
-      "type": "139㎡ (전용 119㎡)",
-      "direction": "남향",
-      "desc": "소향S1,소유주직접의뢰,거실확장방3확장,확장비0원,각종조건협의",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "사직소향부동산공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",

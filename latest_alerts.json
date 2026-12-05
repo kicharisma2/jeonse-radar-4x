@@ -1,5 +1,31 @@
 [
   {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666250162",
+    "tradeType": "매매",
+    "dong": "105동",
+    "floor": "12/25",
+    "pyeong": 32,
+    "priceText": "5억 2,500만원",
+    "agency": "태양부동산중개사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666250162",
+    "discoveredAt": "3:15:34 AM"
+  },
+  {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666250171",
+    "tradeType": "매매",
+    "dong": "123동",
+    "floor": "중/25",
+    "pyeong": 42,
+    "priceText": "5억 8,000만원",
+    "agency": "사직소향부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666250171",
+    "discoveredAt": "3:15:34 AM"
+  },
+  {
     "complexId": 123223,
     "complexName": "동래래미안아이파크",
     "articleNo": "2666244858",
@@ -621,32 +647,6 @@
     "priceText": "5억 8,000만원",
     "agency": "따뜻한공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2665152046",
-    "discoveredAt": "4:15:31 PM"
-  },
-  {
-    "complexId": 136343,
-    "complexName": "레이카운티",
-    "articleNo": "2665113956",
-    "tradeType": "전세",
-    "dong": "403동",
-    "floor": "중/29",
-    "pyeong": 34,
-    "priceText": "5억 8,000만원",
-    "agency": "베스트공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2665113956",
-    "discoveredAt": "4:15:31 PM"
-  },
-  {
-    "complexId": 136343,
-    "complexName": "레이카운티",
-    "articleNo": "2665041335",
-    "tradeType": "전세",
-    "dong": "403동",
-    "floor": "중/29",
-    "pyeong": 34,
-    "priceText": "5억 8,000만원",
-    "agency": "미르공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2665041335",
     "discoveredAt": "4:15:31 PM"
   }
 ]
