@@ -2,6 +2,19 @@
   {
     "complexId": 123223,
     "complexName": "동래래미안아이파크",
+    "articleNo": "2660831837",
+    "tradeType": "전세",
+    "dong": "106동",
+    "floor": "고/18",
+    "pyeong": 34,
+    "priceText": "5억 6,000만원",
+    "agency": "@현대부동산중개153",
+    "directUrl": "https://fin.land.naver.com/articles/2660831837",
+    "discoveredAt": "7:15:31 PM"
+  },
+  {
+    "complexId": 123223,
+    "complexName": "동래래미안아이파크",
     "articleNo": "2666242492",
     "tradeType": "전세",
     "dong": "203동",
@@ -634,19 +647,6 @@
     "priceText": "6억 7,000만원",
     "agency": "명륜파크공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666221875",
-    "discoveredAt": "4:15:37 PM"
-  },
-  {
-    "complexId": 103343,
-    "complexName": "명륜아이파크1단지",
-    "articleNo": "2666219829",
-    "tradeType": "매매",
-    "dong": "108동",
-    "floor": "7/18",
-    "pyeong": 35,
-    "priceText": "8억원",
-    "agency": "에이스공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666219829",
     "discoveredAt": "4:15:37 PM"
   }
 ]

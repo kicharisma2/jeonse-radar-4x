@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-05 18:15 | 총 375개 단지, 26,665건 실매물
+// 최종 실시간 동기화: 2026-12-05 19:15 | 총 375개 단지, 26,665건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-05",
-  syncTime: "18:15",
-  shortDisplay: "12.05 18:15",
-  fullDisplay: "2026-12-05 18:15",
-  timestamp: 1796462141383,
-  iso: "2026-12-05T09:15:41.383Z",
+  syncTime: "19:15",
+  shortDisplay: "12.05 19:15",
+  fullDisplay: "2026-12-05 19:15",
+  timestamp: 1796465741958,
+  iso: "2026-12-05T10:15:41.958Z",
   complexCount: 375,
   totalArticlesCount: 26665
 };
@@ -362488,32 +362488,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "26462-jeonse-2665941407",
-      "articleNo": "2665941407",
-      "tradeType": "jeonse",
-      "dong": "206동",
-      "floor": "17/25",
-      "price": 40000,
-      "priceText": "4억원",
-      "pyeong": 32,
-      "supplyArea": 107,
-      "exclusiveArea": 84,
-      "type": "107㎡ (전용 84㎡)",
-      "direction": "남동향",
-      "desc": "32yes.귀한전세 밝고 채광좋은 판상형구조 깔끔한집 이사협의",
-      "tags": [
-        "25년이내",
-        "방세개",
-        "화장실두개",
-        "고층"
-      ],
-      "agency": "예스공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261204",
-      "regDate": "2026-12-04",
-      "isNew": false
-    },
-    {
       "id": "26462-jeonse-2665940541",
       "articleNo": "2665940541",
       "tradeType": "jeonse",
@@ -362872,6 +362846,32 @@ const REAL_BUSAN_ARTICLES = {
         "화장실두개"
       ],
       "agency": "사직공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261204",
+      "regDate": "2026-12-04",
+      "isNew": false
+    },
+    {
+      "id": "26462-jeonse-2665941407",
+      "articleNo": "2665941407",
+      "tradeType": "jeonse",
+      "dong": "206동",
+      "floor": "고/25",
+      "price": 40000,
+      "priceText": "4억원",
+      "pyeong": 32,
+      "supplyArea": 107,
+      "exclusiveArea": 84,
+      "type": "107㎡ (전용 84㎡)",
+      "direction": "남동향",
+      "desc": "32yes.귀한전세 밝고 채광좋은 판상형구조 깔끔한집 이사협의",
+      "tags": [
+        "25년이내",
+        "방세개",
+        "화장실두개",
+        "고층"
+      ],
+      "agency": "예스공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
@@ -512408,8 +512408,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "112331-sale-2666230848",
@@ -566477,8 +566476,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "123223-jeonse-2666231148",
@@ -567677,32 +567675,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "123223-jeonse-2664705024",
-      "articleNo": "2664705024",
-      "tradeType": "jeonse",
-      "dong": "205동",
-      "floor": "중/26",
-      "price": 54000,
-      "priceText": "5억 4,000만원",
-      "pyeong": 34,
-      "supplyArea": 114,
-      "exclusiveArea": 84,
-      "type": "114㎡ (전용 84㎡)",
-      "direction": "남향",
-      "desc": "황금. 84B.12월 말 이후 입주 언제든 가능 . 속 시원 뻥뷰 풀옵션",
-      "tags": [
-        "10년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "황금탑부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261129",
-      "regDate": "2026-11-29",
-      "isNew": false
-    },
-    {
       "id": "123223-jeonse-2663754901",
       "articleNo": "2663754901",
       "tradeType": "jeonse",
@@ -568013,6 +567985,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261127",
       "regDate": "2026-11-27",
       "isNew": false
+    },
+    {
+      "id": "123223-jeonse-2660831837",
+      "articleNo": "2660831837",
+      "tradeType": "jeonse",
+      "dong": "106동",
+      "floor": "고/18",
+      "price": 56000,
+      "priceText": "5억 6,000만원",
+      "pyeong": 34,
+      "supplyArea": 113,
+      "exclusiveArea": 84,
+      "type": "113㎡ (전용 84㎡)",
+      "direction": "남동향",
+      "desc": "34D판상, 대형안방,펜트리 조용한 엘베2대라인 입주협의",
+      "tags": [
+        "10년이내",
+        "대단지",
+        "대형평수",
+        "방세개"
+      ],
+      "agency": "@현대부동산중개153",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261110",
+      "regDate": "2026-11-10",
+      "isNew": false,
+      "isBrandNew": true
     },
     {
       "id": "123223-sale-2666163782",
@@ -619158,8 +619157,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261123",
       "regDate": "2026-11-23",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2663174154",
@@ -619185,8 +619183,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261120",
       "regDate": "2026-11-20",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "136343-jeonse-2666241973",
@@ -619212,8 +619209,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666217959",
@@ -633341,8 +633337,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2666226720",
@@ -698931,8 +698926,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261205",
         "regDate": "2026-12-05",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "123223-jeonse-2666231148",
@@ -700131,32 +700125,6 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "123223-jeonse-2664705024",
-        "articleNo": "2664705024",
-        "tradeType": "jeonse",
-        "dong": "205동",
-        "floor": "중/26",
-        "price": 54000,
-        "priceText": "5억 4,000만원",
-        "pyeong": 34,
-        "supplyArea": 114,
-        "exclusiveArea": 84,
-        "type": "114㎡ (전용 84㎡)",
-        "direction": "남향",
-        "desc": "황금. 84B.12월 말 이후 입주 언제든 가능 . 속 시원 뻥뷰 풀옵션",
-        "tags": [
-          "10년이내",
-          "대단지",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "황금탑부동산공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261129",
-        "regDate": "2026-11-29",
-        "isNew": false
-      },
-      {
         "id": "123223-jeonse-2663754901",
         "articleNo": "2663754901",
         "tradeType": "jeonse",
@@ -700467,6 +700435,33 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261127",
         "regDate": "2026-11-27",
         "isNew": false
+      },
+      {
+        "id": "123223-jeonse-2660831837",
+        "articleNo": "2660831837",
+        "tradeType": "jeonse",
+        "dong": "106동",
+        "floor": "고/18",
+        "price": 56000,
+        "priceText": "5억 6,000만원",
+        "pyeong": 34,
+        "supplyArea": 113,
+        "exclusiveArea": 84,
+        "type": "113㎡ (전용 84㎡)",
+        "direction": "남동향",
+        "desc": "34D판상, 대형안방,펜트리 조용한 엘베2대라인 입주협의",
+        "tags": [
+          "10년이내",
+          "대단지",
+          "대형평수",
+          "방세개"
+        ],
+        "agency": "@현대부동산중개153",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261110",
+        "regDate": "2026-11-10",
+        "isNew": false,
+        "isBrandNew": true
       },
       {
         "id": "123223-sale-2666163782",
@@ -706699,8 +706694,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261123",
         "regDate": "2026-11-23",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2663174154",
@@ -706726,8 +706720,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261120",
         "regDate": "2026-11-20",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "136343-jeonse-2666241973",
@@ -706753,8 +706746,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261205",
         "regDate": "2026-12-05",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666217959",
@@ -713689,8 +713681,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261205",
         "regDate": "2026-12-05",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2666226720",
