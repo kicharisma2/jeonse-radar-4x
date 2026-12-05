@@ -1,15 +1,15 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-05 21:15 | 총 375개 단지, 26,666건 실매물
+// 최종 실시간 동기화: 2026-12-05 22:15 | 총 375개 단지, 26,665건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-05",
-  syncTime: "21:15",
-  shortDisplay: "12.05 21:15",
-  fullDisplay: "2026-12-05 21:15",
-  timestamp: 1796472943124,
-  iso: "2026-12-05T12:15:43.124Z",
+  syncTime: "22:15",
+  shortDisplay: "12.05 22:15",
+  fullDisplay: "2026-12-05 22:15",
+  timestamp: 1796476542505,
+  iso: "2026-12-05T13:15:42.505Z",
   complexCount: 375,
-  totalArticlesCount: 26666
+  totalArticlesCount: 26665
 };
 
 function formatKoreanPrice(val) {
@@ -294637,8 +294637,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "17246-jeonse-2664919422",
@@ -296149,32 +296148,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "17246-jeonse-2664342391",
-      "articleNo": "2664342391",
-      "tradeType": "jeonse",
-      "dong": "124동",
-      "floor": "19/25",
-      "price": 53000,
-      "priceText": "5억 3,000만원",
-      "pyeong": 49,
-      "supplyArea": 162,
-      "exclusiveArea": 134,
-      "type": "162㎡ (전용 134㎡)",
-      "direction": "남향",
-      "desc": "귀한전세, 즉시입주가능, 조건 협의가능합니다",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "골드부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261126",
-      "regDate": "2026-11-26",
-      "isNew": false
-    },
-    {
       "id": "17246-jeonse-2665373431",
       "articleNo": "2665373431",
       "tradeType": "jeonse",
@@ -296588,8 +296561,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "17246-sale-2666093880",
@@ -296927,8 +296899,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "17246-sale-2665976528",
@@ -297916,8 +297887,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "17246-sale-2664956156",
@@ -365843,8 +365813,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "26462-sale-2666092408",
