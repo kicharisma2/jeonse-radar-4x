@@ -1,15 +1,15 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-06 12:15 | 총 375개 단지, 26,665건 실매물
+// 최종 실시간 동기화: 2026-12-06 13:15 | 총 375개 단지, 26,664건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-06",
-  syncTime: "12:15",
-  shortDisplay: "12.06 12:15",
-  fullDisplay: "2026-12-06 12:15",
-  timestamp: 1796526944785,
-  iso: "2026-12-06T03:15:44.785Z",
+  syncTime: "13:15",
+  shortDisplay: "12.06 13:15",
+  fullDisplay: "2026-12-06 13:15",
+  timestamp: 1796530548839,
+  iso: "2026-12-06T04:15:48.839Z",
   complexCount: 375,
-  totalArticlesCount: 26665
+  totalArticlesCount: 26664
 };
 
 function formatKoreanPrice(val) {
@@ -509522,32 +509522,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261127",
       "regDate": "2026-11-27",
-      "isNew": false
-    },
-    {
-      "id": "112331-jeonse-2665880488",
-      "articleNo": "2665880488",
-      "tradeType": "jeonse",
-      "dong": "103동",
-      "floor": "중/29",
-      "price": 37000,
-      "priceText": "3억 7,000만원",
-      "pyeong": 34,
-      "supplyArea": 112,
-      "exclusiveArea": 84,
-      "type": "112㎡ (전용 84㎡)",
-      "direction": "남동향",
-      "desc": "84타입 최저 전세가. 빠른입주가능. 대중교통편리한 입구동",
-      "tags": [
-        "10년이내",
-        "융자금없는",
-        "대단지",
-        "방세개"
-      ],
-      "agency": "온누리부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261204",
-      "regDate": "2026-12-04",
       "isNew": false
     },
     {
