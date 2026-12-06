@@ -1,5 +1,18 @@
 [
   {
+    "complexId": 123223,
+    "complexName": "동래래미안아이파크",
+    "articleNo": "2666267602",
+    "tradeType": "전세",
+    "dong": "104동",
+    "floor": "저/25",
+    "pyeong": 34,
+    "priceText": "5억 5,000만원",
+    "agency": "비젼래미안공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666267602",
+    "discoveredAt": "7:15:33 AM"
+  },
+  {
     "complexId": 17246,
     "complexName": "사직쌍용예가",
     "articleNo": "2666280372",
@@ -634,19 +647,6 @@
     "priceText": "4억 3,000만원",
     "agency": "래미안모든부동산공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2665831177",
-    "discoveredAt": "11:15:32 PM"
-  },
-  {
-    "complexId": 123223,
-    "complexName": "동래래미안아이파크",
-    "articleNo": "2665768198",
-    "tradeType": "전세",
-    "dong": "201동",
-    "floor": "고/35",
-    "pyeong": 26,
-    "priceText": "4억 3,000만원",
-    "agency": "모든래미안부동산공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2665768198",
     "discoveredAt": "11:15:32 PM"
   }
 ]
