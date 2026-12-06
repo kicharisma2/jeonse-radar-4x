@@ -1,5 +1,18 @@
 [
   {
+    "complexId": 146548,
+    "complexName": "래미안포레스티지",
+    "articleNo": "2666172776",
+    "tradeType": "전세",
+    "dong": "209동",
+    "floor": "중/34",
+    "pyeong": 35,
+    "priceText": "5억원",
+    "agency": "래미안24시부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666172776",
+    "discoveredAt": "10:15:34 PM"
+  },
+  {
     "complexId": 123223,
     "complexName": "동래래미안아이파크",
     "articleNo": "2666105676",
@@ -634,19 +647,6 @@
     "priceText": "5억 1,000만원",
     "agency": "데시앙참좋은부동산공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2663331361",
-    "discoveredAt": "12:15:40 AM"
-  },
-  {
-    "complexId": 127894,
-    "complexName": "데시앙해링턴플레이스파크시티",
-    "articleNo": "2663278855",
-    "tradeType": "매매",
-    "dong": "108동",
-    "floor": "8/35",
-    "pyeong": 31,
-    "priceText": "5억 1,000만원",
-    "agency": "신세계공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2663278855",
     "discoveredAt": "12:15:40 AM"
   }
 ]

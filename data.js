@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-06 21:15 | 총 375개 단지, 26,664건 실매물
+// 최종 실시간 동기화: 2026-12-06 22:15 | 총 375개 단지, 26,664건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-06",
-  syncTime: "21:15",
-  shortDisplay: "12.06 21:15",
-  fullDisplay: "2026-12-06 21:15",
-  timestamp: 1796559343666,
-  iso: "2026-12-06T12:15:43.666Z",
+  syncTime: "22:15",
+  shortDisplay: "12.06 22:15",
+  fullDisplay: "2026-12-06 22:15",
+  timestamp: 1796562943760,
+  iso: "2026-12-06T13:15:43.760Z",
   complexCount: 375,
   totalArticlesCount: 26664
 };
@@ -632741,32 +632741,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "146548-jeonse-2665757613",
-      "articleNo": "2665757613",
-      "tradeType": "jeonse",
-      "dong": "106동",
-      "floor": "15/35",
-      "price": 50000,
-      "priceText": "5억원",
-      "pyeong": 36,
-      "supplyArea": 118,
-      "exclusiveArea": 84,
-      "type": "118㎡ (전용 84㎡)",
-      "direction": "남서향",
-      "desc": "1.즉시입주 2.입구동 편리한 생활동선 3.엘베2대 4.풀에어컨",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "래미안포레공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261203",
-      "regDate": "2026-12-03",
-      "isNew": false
-    },
-    {
       "id": "146548-jeonse-2665751043",
       "articleNo": "2665751043",
       "tradeType": "jeonse",
@@ -633623,6 +633597,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
       "isNew": false
+    },
+    {
+      "id": "146548-jeonse-2666172776",
+      "articleNo": "2666172776",
+      "tradeType": "jeonse",
+      "dong": "209동",
+      "floor": "중/34",
+      "price": 50000,
+      "priceText": "5억원",
+      "pyeong": 35,
+      "supplyArea": 117,
+      "exclusiveArea": 84,
+      "type": "117㎡ (전용 84㎡)",
+      "direction": "남서향",
+      "desc": "귀한 전세, 이사 날짜 조율가능, 인기많고 수납좋은 판상형,엘베 2대",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "래미안24시부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261205",
+      "regDate": "2026-12-05",
+      "isNew": false,
+      "isBrandNew": true
     },
     {
       "id": "146548-sale-2666171464",
@@ -713084,32 +713085,6 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "146548-jeonse-2665757613",
-        "articleNo": "2665757613",
-        "tradeType": "jeonse",
-        "dong": "106동",
-        "floor": "15/35",
-        "price": 50000,
-        "priceText": "5억원",
-        "pyeong": 36,
-        "supplyArea": 118,
-        "exclusiveArea": 84,
-        "type": "118㎡ (전용 84㎡)",
-        "direction": "남서향",
-        "desc": "1.즉시입주 2.입구동 편리한 생활동선 3.엘베2대 4.풀에어컨",
-        "tags": [
-          "4년이내",
-          "대단지",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "래미안포레공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261203",
-        "regDate": "2026-12-03",
-        "isNew": false
-      },
-      {
         "id": "146548-jeonse-2665751043",
         "articleNo": "2665751043",
         "tradeType": "jeonse",
@@ -713966,6 +713941,33 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261205",
         "regDate": "2026-12-05",
         "isNew": false
+      },
+      {
+        "id": "146548-jeonse-2666172776",
+        "articleNo": "2666172776",
+        "tradeType": "jeonse",
+        "dong": "209동",
+        "floor": "중/34",
+        "price": 50000,
+        "priceText": "5억원",
+        "pyeong": 35,
+        "supplyArea": 117,
+        "exclusiveArea": 84,
+        "type": "117㎡ (전용 84㎡)",
+        "direction": "남서향",
+        "desc": "귀한 전세, 이사 날짜 조율가능, 인기많고 수납좋은 판상형,엘베 2대",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "래미안24시부동산공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261205",
+        "regDate": "2026-12-05",
+        "isNew": false,
+        "isBrandNew": true
       },
       {
         "id": "146548-sale-2666171464",
