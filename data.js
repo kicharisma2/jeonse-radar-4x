@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-06 08:15 | 총 375개 단지, 26,665건 실매물
+// 최종 실시간 동기화: 2026-12-06 09:15 | 총 375개 단지, 26,665건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-06",
-  syncTime: "08:15",
-  shortDisplay: "12.06 08:15",
-  fullDisplay: "2026-12-06 08:15",
-  timestamp: 1796512544137,
-  iso: "2026-12-05T23:15:44.137Z",
+  syncTime: "09:15",
+  shortDisplay: "12.06 09:15",
+  fullDisplay: "2026-12-06 09:15",
+  timestamp: 1796516143489,
+  iso: "2026-12-06T00:15:43.489Z",
   complexCount: 375,
   totalArticlesCount: 26665
 };
@@ -297341,8 +297341,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "17246-sale-2666248166",
