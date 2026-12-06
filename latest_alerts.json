@@ -1,5 +1,18 @@
 [
   {
+    "complexId": 121631,
+    "complexName": "동래3차SK뷰(주상복합)",
+    "articleNo": "2664885206",
+    "tradeType": "매매",
+    "dong": "107동",
+    "floor": "10/39",
+    "pyeong": 34,
+    "priceText": "5억 7,000만원",
+    "agency": "금빛SK부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2664885206",
+    "discoveredAt": "2:15:37 PM"
+  },
+  {
     "complexId": 17246,
     "complexName": "사직쌍용예가",
     "articleNo": "2666015035",
@@ -634,19 +647,6 @@
     "priceText": "5억 5,000만원",
     "agency": "제이(555-5559)공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666234044",
-    "discoveredAt": "5:15:31 PM"
-  },
-  {
-    "complexId": 136343,
-    "complexName": "레이카운티",
-    "articleNo": "2666229406",
-    "tradeType": "전세",
-    "dong": "402동",
-    "floor": "고/29",
-    "pyeong": 25,
-    "priceText": "4억원",
-    "agency": "레이미르공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666229406",
     "discoveredAt": "5:15:31 PM"
   }
 ]

@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-06 13:15 | 총 375개 단지, 26,664건 실매물
+// 최종 실시간 동기화: 2026-12-06 14:15 | 총 375개 단지, 26,664건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-06",
-  syncTime: "13:15",
-  shortDisplay: "12.06 13:15",
-  fullDisplay: "2026-12-06 13:15",
-  timestamp: 1796530548839,
-  iso: "2026-12-06T04:15:48.839Z",
+  syncTime: "14:15",
+  shortDisplay: "12.06 14:15",
+  fullDisplay: "2026-12-06 14:15",
+  timestamp: 1796534145207,
+  iso: "2026-12-06T05:15:45.207Z",
   complexCount: 375,
   totalArticlesCount: 26664
 };
@@ -561013,6 +561013,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "121631-sale-2664885206",
+      "articleNo": "2664885206",
+      "tradeType": "sale",
+      "dong": "107동",
+      "floor": "10/39",
+      "price": 57000,
+      "priceText": "5억 7,000만원",
+      "pyeong": 34,
+      "supplyArea": 114,
+      "exclusiveArea": 84,
+      "type": "114㎡ (전용 84㎡)",
+      "direction": "동향",
+      "desc": "인기판상형 구조의 생활인프라 좋은 집, 에어컨 4대",
+      "tags": [
+        "10년이내",
+        "방세개",
+        "화장실두개",
+        "세대당1대"
+      ],
+      "agency": "금빛SK부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261130",
+      "regDate": "2026-11-30",
+      "isNew": false,
+      "isBrandNew": true
+    },
+    {
       "id": "121631-sale-2666181841",
       "articleNo": "2666181841",
       "tradeType": "sale",
@@ -561114,32 +561141,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261203",
       "regDate": "2026-12-03",
-      "isNew": false
-    },
-    {
-      "id": "121631-sale-2665092097",
-      "articleNo": "2665092097",
-      "tradeType": "sale",
-      "dong": "101동",
-      "floor": "저/38",
-      "price": 57000,
-      "priceText": "5억 7,000만원",
-      "pyeong": 34,
-      "supplyArea": 114,
-      "exclusiveArea": 84,
-      "type": "114㎡ (전용 84㎡)",
-      "direction": "남서향",
-      "desc": "판상형구조의 생활권 편리, 에어컨 4대",
-      "tags": [
-        "10년이내",
-        "방세개",
-        "화장실두개",
-        "세대당1대"
-      ],
-      "agency": "금빛SK부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261201",
-      "regDate": "2026-12-01",
       "isNew": false
     }
   ],
