@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-06 19:15 | 총 375개 단지, 26,664건 실매물
+// 최종 실시간 동기화: 2026-12-06 20:15 | 총 375개 단지, 26,664건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-06",
-  syncTime: "19:15",
-  shortDisplay: "12.06 19:15",
-  fullDisplay: "2026-12-06 19:15",
-  timestamp: 1796552144298,
-  iso: "2026-12-06T10:15:44.298Z",
+  syncTime: "20:15",
+  shortDisplay: "12.06 20:15",
+  fullDisplay: "2026-12-06 20:15",
+  timestamp: 1796555744477,
+  iso: "2026-12-06T11:15:44.477Z",
   complexCount: 375,
   totalArticlesCount: 26664
 };
@@ -566089,32 +566089,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "123223-jeonse-2663360129",
-      "articleNo": "2663360129",
-      "tradeType": "jeonse",
-      "dong": "103동",
-      "floor": "22/25",
-      "price": 40000,
-      "priceText": "4억원",
-      "pyeong": 26,
-      "supplyArea": 85,
-      "exclusiveArea": 59,
-      "type": "85㎡ (전용 59㎡)",
-      "direction": "남향",
-      "desc": "GO.  소형 인기동, 막힘없는 개방감, 눈부신 햇살가득, 안정적인판상형",
-      "tags": [
-        "10년이내",
-        "대단지",
-        "소형평수",
-        "방세개"
-      ],
-      "agency": "동래아복드림부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261121",
-      "regDate": "2026-11-21",
-      "isNew": false
-    },
-    {
       "id": "123223-jeonse-2663073873",
       "articleNo": "2663073873",
       "tradeType": "jeonse",
@@ -566372,8 +566346,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2666195354",
@@ -566399,8 +566372,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "123223-jeonse-2666165135",
@@ -566423,6 +566395,32 @@ const REAL_BUSAN_ARTICLES = {
         "화장실두개"
       ],
       "agency": "킹덤부동산중개사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261205",
+      "regDate": "2026-12-05",
+      "isNew": false
+    },
+    {
+      "id": "123223-jeonse-2666105676",
+      "articleNo": "2666105676",
+      "tradeType": "jeonse",
+      "dong": "201동",
+      "floor": "고/35",
+      "price": 43000,
+      "priceText": "4억 3,000만원",
+      "pyeong": 26,
+      "supplyArea": 85,
+      "exclusiveArea": 59,
+      "type": "85㎡ (전용 59㎡)",
+      "direction": "남서향",
+      "desc": "59A,막힘없는 밝고  시원한 뷰,엘베2대의 입출입 편리한 동,초품아단지",
+      "tags": [
+        "10년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "래미안비젼부동산공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
@@ -698541,32 +698539,6 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "123223-jeonse-2663360129",
-        "articleNo": "2663360129",
-        "tradeType": "jeonse",
-        "dong": "103동",
-        "floor": "22/25",
-        "price": 40000,
-        "priceText": "4억원",
-        "pyeong": 26,
-        "supplyArea": 85,
-        "exclusiveArea": 59,
-        "type": "85㎡ (전용 59㎡)",
-        "direction": "남향",
-        "desc": "GO.  소형 인기동, 막힘없는 개방감, 눈부신 햇살가득, 안정적인판상형",
-        "tags": [
-          "10년이내",
-          "대단지",
-          "소형평수",
-          "방세개"
-        ],
-        "agency": "동래아복드림부동산공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261121",
-        "regDate": "2026-11-21",
-        "isNew": false
-      },
-      {
         "id": "123223-jeonse-2663073873",
         "articleNo": "2663073873",
         "tradeType": "jeonse",
@@ -698824,8 +698796,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261205",
         "regDate": "2026-12-05",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2666195354",
@@ -698851,8 +698822,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261205",
         "regDate": "2026-12-05",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "123223-jeonse-2666165135",
@@ -698875,6 +698845,32 @@ const DEFAULT_COMPLEXES = [
           "화장실두개"
         ],
         "agency": "킹덤부동산중개사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261205",
+        "regDate": "2026-12-05",
+        "isNew": false
+      },
+      {
+        "id": "123223-jeonse-2666105676",
+        "articleNo": "2666105676",
+        "tradeType": "jeonse",
+        "dong": "201동",
+        "floor": "고/35",
+        "price": 43000,
+        "priceText": "4억 3,000만원",
+        "pyeong": 26,
+        "supplyArea": 85,
+        "exclusiveArea": 59,
+        "type": "85㎡ (전용 59㎡)",
+        "direction": "남서향",
+        "desc": "59A,막힘없는 밝고  시원한 뷰,엘베2대의 입출입 편리한 동,초품아단지",
+        "tags": [
+          "10년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "래미안비젼부동산공인중개사사무소",
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261205",
         "regDate": "2026-12-05",
