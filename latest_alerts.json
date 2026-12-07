@@ -1,5 +1,31 @@
 [
   {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666597357",
+    "tradeType": "전세",
+    "dong": "122동",
+    "floor": "저/22",
+    "pyeong": 24,
+    "priceText": "3억원",
+    "agency": "사직소향부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666597357",
+    "discoveredAt": "9:15:35 PM"
+  },
+  {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666597535",
+    "tradeType": "매매",
+    "dong": "105동",
+    "floor": "12/25",
+    "pyeong": 32,
+    "priceText": "5억 2,500만원",
+    "agency": "사직소향부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666597535",
+    "discoveredAt": "9:15:35 PM"
+  },
+  {
     "complexId": 136343,
     "complexName": "레이카운티",
     "articleNo": "2666596312",
@@ -622,31 +648,5 @@
     "agency": "금빛SK부동산공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666561422",
     "discoveredAt": "6:15:37 PM"
-  },
-  {
-    "complexId": 123443,
-    "complexName": "더샵동래(주상복합)",
-    "articleNo": "2665615857",
-    "tradeType": "매매",
-    "dong": "103동",
-    "floor": "저/49",
-    "pyeong": 35,
-    "priceText": "6억 5,000만원",
-    "agency": "벽산아스타공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2665615857",
-    "discoveredAt": "6:15:39 PM"
-  },
-  {
-    "complexId": 110276,
-    "complexName": "동래효성해링턴플레이스",
-    "articleNo": "2666586542",
-    "tradeType": "매매",
-    "dong": "101동",
-    "floor": "저/49",
-    "pyeong": 44,
-    "priceText": "8억원",
-    "agency": "효성해링턴대한공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666586542",
-    "discoveredAt": "6:15:39 PM"
   }
 ]
