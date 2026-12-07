@@ -2,6 +2,45 @@
   {
     "complexId": 136343,
     "complexName": "레이카운티",
+    "articleNo": "2666326514",
+    "tradeType": "전세",
+    "dong": "402동",
+    "floor": "고/29",
+    "pyeong": 25,
+    "priceText": "4억원",
+    "agency": "중앙부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666326514",
+    "discoveredAt": "8:15:35 AM"
+  },
+  {
+    "complexId": 136343,
+    "complexName": "레이카운티",
+    "articleNo": "2666609861",
+    "tradeType": "전세",
+    "dong": "202동",
+    "floor": "고/35",
+    "pyeong": 41,
+    "priceText": "8억 8,000만원",
+    "agency": "금성공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666609861",
+    "discoveredAt": "8:15:35 AM"
+  },
+  {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666610092",
+    "tradeType": "전세",
+    "dong": "124동",
+    "floor": "19/25",
+    "pyeong": 49,
+    "priceText": "5억 3,000만원",
+    "agency": "태양부동산중개사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666610092",
+    "discoveredAt": "8:15:36 AM"
+  },
+  {
+    "complexId": 136343,
+    "complexName": "레이카운티",
     "articleNo": "2666480105",
     "tradeType": "전세",
     "dong": "402동",
@@ -608,45 +647,6 @@
     "priceText": "9억원",
     "agency": "양지공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666593424",
-    "discoveredAt": "7:15:34 PM"
-  },
-  {
-    "complexId": 136343,
-    "complexName": "레이카운티",
-    "articleNo": "2666590338",
-    "tradeType": "전세",
-    "dong": "203동",
-    "floor": "중/35",
-    "pyeong": 41,
-    "priceText": "9억원",
-    "agency": "선경레이카운티부동산중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666590338",
-    "discoveredAt": "7:15:34 PM"
-  },
-  {
-    "complexId": 136343,
-    "complexName": "레이카운티",
-    "articleNo": "2666589664",
-    "tradeType": "전세",
-    "dong": "203동",
-    "floor": "중/35",
-    "pyeong": 41,
-    "priceText": "9억원",
-    "agency": "레이802공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666589664",
-    "discoveredAt": "7:15:34 PM"
-  },
-  {
-    "complexId": 136343,
-    "complexName": "레이카운티",
-    "articleNo": "2666593399",
-    "tradeType": "전세",
-    "dong": "204동",
-    "floor": "고/35",
-    "pyeong": 46,
-    "priceText": "10억 5,000만원",
-    "agency": "래미안카운티공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666593399",
     "discoveredAt": "7:15:34 PM"
   }
 ]
