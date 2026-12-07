@@ -1,5 +1,31 @@
 [
   {
+    "complexId": 136343,
+    "complexName": "레이카운티",
+    "articleNo": "2666480105",
+    "tradeType": "전세",
+    "dong": "402동",
+    "floor": "고/29",
+    "pyeong": 25,
+    "priceText": "4억원",
+    "agency": "부동산이음공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666480105",
+    "discoveredAt": "7:15:35 AM"
+  },
+  {
+    "complexId": 136343,
+    "complexName": "레이카운티",
+    "articleNo": "2666491293",
+    "tradeType": "전세",
+    "dong": "204동",
+    "floor": "고/35",
+    "pyeong": 46,
+    "priceText": "10억 5,000만원",
+    "agency": "국민부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666491293",
+    "discoveredAt": "7:15:35 AM"
+  },
+  {
     "complexId": 17246,
     "complexName": "사직쌍용예가",
     "articleNo": "2666605699",
@@ -622,31 +648,5 @@
     "agency": "래미안카운티공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666593399",
     "discoveredAt": "7:15:34 PM"
-  },
-  {
-    "complexId": 146548,
-    "complexName": "래미안포레스티지",
-    "articleNo": "2665819598",
-    "tradeType": "전세",
-    "dong": "206동",
-    "floor": "중/27",
-    "pyeong": 26,
-    "priceText": "4억 2,000만원",
-    "agency": "온천장(553-8000)공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2665819598",
-    "discoveredAt": "7:15:36 PM"
-  },
-  {
-    "complexId": 146548,
-    "complexName": "래미안포레스티지",
-    "articleNo": "2665721220",
-    "tradeType": "전세",
-    "dong": "206동",
-    "floor": "중/27",
-    "pyeong": 26,
-    "priceText": "4억 2,000만원",
-    "agency": "뉴화림(555-3777)공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2665721220",
-    "discoveredAt": "7:15:36 PM"
   }
 ]
