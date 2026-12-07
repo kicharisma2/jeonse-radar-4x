@@ -2,6 +2,32 @@
   {
     "complexId": 146548,
     "complexName": "래미안포레스티지",
+    "articleNo": "2666351382",
+    "tradeType": "전세",
+    "dong": "202동",
+    "floor": "20/25",
+    "pyeong": 31,
+    "priceText": "5억원",
+    "agency": "래미안포레공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666351382",
+    "discoveredAt": "11:15:35 PM"
+  },
+  {
+    "complexId": 146548,
+    "complexName": "래미안포레스티지",
+    "articleNo": "2665885357",
+    "tradeType": "전세",
+    "dong": "202동",
+    "floor": "20/25",
+    "pyeong": 31,
+    "priceText": "5억원",
+    "agency": "래미안포레공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2665885357",
+    "discoveredAt": "11:15:35 PM"
+  },
+  {
+    "complexId": 146548,
+    "complexName": "래미안포레스티지",
     "articleNo": "2663976189",
     "tradeType": "전세",
     "dong": "303동",
@@ -621,32 +647,6 @@
     "priceText": "3억 6,000만원",
     "agency": "연제롯데공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666561364",
-    "discoveredAt": "6:15:37 PM"
-  },
-  {
-    "complexId": 110733,
-    "complexName": "연제롯데캐슬앤데시앙",
-    "articleNo": "2666573567",
-    "tradeType": "매매",
-    "dong": "104동",
-    "floor": "2/37",
-    "pyeong": 34,
-    "priceText": "7억 3,000만원",
-    "agency": "연제롯데공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666573567",
-    "discoveredAt": "6:15:37 PM"
-  },
-  {
-    "complexId": 121631,
-    "complexName": "동래3차SK뷰(주상복합)",
-    "articleNo": "2666557100",
-    "tradeType": "매매",
-    "dong": "106동",
-    "floor": "13/36",
-    "pyeong": 25,
-    "priceText": "4억 7,000만원",
-    "agency": "SK3차예스부동산공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666557100",
     "discoveredAt": "6:15:37 PM"
   }
 ]
