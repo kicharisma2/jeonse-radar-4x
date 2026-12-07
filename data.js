@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-07 21:15 | 총 375개 단지, 26,682건 실매물
+// 최종 실시간 동기화: 2026-12-07 22:15 | 총 375개 단지, 26,682건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-07",
-  syncTime: "21:15",
-  shortDisplay: "12.07 21:15",
-  fullDisplay: "2026-12-07 21:15",
-  timestamp: 1796645744442,
-  iso: "2026-12-07T12:15:44.442Z",
+  syncTime: "22:15",
+  shortDisplay: "12.07 22:15",
+  fullDisplay: "2026-12-07 22:15",
+  timestamp: 1796649345501,
+  iso: "2026-12-07T13:15:45.501Z",
   complexCount: 375,
   totalArticlesCount: 26682
 };
@@ -294611,8 +294611,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261207",
       "regDate": "2026-12-07",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "17246-jeonse-2666586865",
@@ -298668,8 +298667,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261207",
       "regDate": "2026-12-07",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "17246-sale-2666511223",
@@ -631755,32 +631753,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "146548-jeonse-2666160872",
-      "articleNo": "2666160872",
-      "tradeType": "jeonse",
-      "dong": "303동",
-      "floor": "26/33",
-      "price": 42000,
-      "priceText": "4억 2,000만원",
-      "pyeong": 27,
-      "supplyArea": 88,
-      "exclusiveArea": 59,
-      "type": "88㎡ (전용 59㎡)",
-      "direction": "남동향",
-      "desc": "1.세련된 타워형 2.탁트인 뷰 3.엘베2대 4. 옵션굿",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "래미안포레공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261205",
-      "regDate": "2026-12-05",
-      "isNew": false
-    },
-    {
       "id": "146548-jeonse-2666145348",
       "articleNo": "2666145348",
       "tradeType": "jeonse",
@@ -632533,6 +632505,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261202",
       "regDate": "2026-12-02",
       "isNew": false
+    },
+    {
+      "id": "146548-jeonse-2663976189",
+      "articleNo": "2663976189",
+      "tradeType": "jeonse",
+      "dong": "303동",
+      "floor": "26/33",
+      "price": 42000,
+      "priceText": "4억 2,000만원",
+      "pyeong": 27,
+      "supplyArea": 88,
+      "exclusiveArea": 59,
+      "type": "88㎡ (전용 59㎡)",
+      "direction": "남동향",
+      "desc": "26타워형 탁트인뷰 엘베2대 생활편리한 입구동",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "우리래미안993-2401공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261125",
+      "regDate": "2026-11-25",
+      "isNew": false,
+      "isBrandNew": true
     },
     {
       "id": "146548-jeonse-2663792226",
@@ -712020,32 +712019,6 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "146548-jeonse-2666160872",
-        "articleNo": "2666160872",
-        "tradeType": "jeonse",
-        "dong": "303동",
-        "floor": "26/33",
-        "price": 42000,
-        "priceText": "4억 2,000만원",
-        "pyeong": 27,
-        "supplyArea": 88,
-        "exclusiveArea": 59,
-        "type": "88㎡ (전용 59㎡)",
-        "direction": "남동향",
-        "desc": "1.세련된 타워형 2.탁트인 뷰 3.엘베2대 4. 옵션굿",
-        "tags": [
-          "4년이내",
-          "대단지",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "래미안포레공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261205",
-        "regDate": "2026-12-05",
-        "isNew": false
-      },
-      {
         "id": "146548-jeonse-2666145348",
         "articleNo": "2666145348",
         "tradeType": "jeonse",
@@ -712798,6 +712771,33 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261202",
         "regDate": "2026-12-02",
         "isNew": false
+      },
+      {
+        "id": "146548-jeonse-2663976189",
+        "articleNo": "2663976189",
+        "tradeType": "jeonse",
+        "dong": "303동",
+        "floor": "26/33",
+        "price": 42000,
+        "priceText": "4억 2,000만원",
+        "pyeong": 27,
+        "supplyArea": 88,
+        "exclusiveArea": 59,
+        "type": "88㎡ (전용 59㎡)",
+        "direction": "남동향",
+        "desc": "26타워형 탁트인뷰 엘베2대 생활편리한 입구동",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "우리래미안993-2401공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261125",
+        "regDate": "2026-11-25",
+        "isNew": false,
+        "isBrandNew": true
       },
       {
         "id": "146548-jeonse-2663792226",

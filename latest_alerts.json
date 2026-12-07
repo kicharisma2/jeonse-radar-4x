@@ -1,5 +1,18 @@
 [
   {
+    "complexId": 146548,
+    "complexName": "래미안포레스티지",
+    "articleNo": "2663976189",
+    "tradeType": "전세",
+    "dong": "303동",
+    "floor": "26/33",
+    "pyeong": 27,
+    "priceText": "4억 2,000만원",
+    "agency": "우리래미안993-2401공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2663976189",
+    "discoveredAt": "10:15:36 PM"
+  },
+  {
     "complexId": 17246,
     "complexName": "사직쌍용예가",
     "articleNo": "2666597357",
@@ -634,19 +647,6 @@
     "priceText": "4억 7,000만원",
     "agency": "SK3차예스부동산공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666557100",
-    "discoveredAt": "6:15:37 PM"
-  },
-  {
-    "complexId": 121631,
-    "complexName": "동래3차SK뷰(주상복합)",
-    "articleNo": "2666561422",
-    "tradeType": "매매",
-    "dong": "101동",
-    "floor": "중/38",
-    "pyeong": 30,
-    "priceText": "5억 2,000만원",
-    "agency": "금빛SK부동산공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666561422",
     "discoveredAt": "6:15:37 PM"
   }
 ]
