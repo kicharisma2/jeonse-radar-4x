@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-09 24:15 | 총 375개 단지, 26,693건 실매물
+// 최종 실시간 동기화: 2026-12-09 01:15 | 총 375개 단지, 26,693건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-09",
-  syncTime: "24:15",
-  shortDisplay: "12.09 24:15",
-  fullDisplay: "2026-12-09 24:15",
-  timestamp: 1796742947033,
-  iso: "2026-12-08T15:15:47.033Z",
+  syncTime: "01:15",
+  shortDisplay: "12.09 01:15",
+  fullDisplay: "2026-12-09 01:15",
+  timestamp: 1796746547209,
+  iso: "2026-12-08T16:15:47.209Z",
   complexCount: 375,
   totalArticlesCount: 26693
 };
@@ -300022,6 +300022,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-sale-2665974816",
+      "articleNo": "2665974816",
+      "tradeType": "sale",
+      "dong": "123동",
+      "floor": "19/25",
+      "price": 60000,
+      "priceText": "6억원",
+      "pyeong": 42,
+      "supplyArea": 139,
+      "exclusiveArea": 119,
+      "type": "139㎡ (전용 119㎡)",
+      "direction": "남향",
+      "desc": "솔직한태양｜뒷문중고가까운동 ｜비확장,공실｜입주전수리가능 ｜빠른입주가능",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "대형평수",
+        "방네개이상"
+      ],
+      "agency": "태양부동산중개사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": false,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-sale-2666795298",
       "articleNo": "2666795298",
       "tradeType": "sale",
@@ -300172,32 +300199,6 @@ const REAL_BUSAN_ARTICLES = {
         "방네개이상"
       ],
       "agency": "미래공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261207",
-      "regDate": "2026-12-07",
-      "isNew": false
-    },
-    {
-      "id": "17246-sale-2666456592",
-      "articleNo": "2666456592",
-      "tradeType": "sale",
-      "dong": "123동",
-      "floor": "16/25",
-      "price": 60000,
-      "priceText": "6억원",
-      "pyeong": 42,
-      "supplyArea": 139,
-      "exclusiveArea": 119,
-      "type": "139㎡ (전용 119㎡)",
-      "direction": "남향",
-      "desc": "yes 42 급매 채광개방굿 작은방확장 씽크대.주방마루교체등 부분수리",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "급매",
-        "대형평수"
-      ],
-      "agency": "예스공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261207",
       "regDate": "2026-12-07",
@@ -604282,8 +604283,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261123",
       "regDate": "2026-11-23",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     }
   ],
   "128091": [

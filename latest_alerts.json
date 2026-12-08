@@ -1,5 +1,18 @@
 [
   {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2665974816",
+    "tradeType": "매매",
+    "dong": "123동",
+    "floor": "19/25",
+    "pyeong": 42,
+    "priceText": "6억원",
+    "agency": "태양부동산중개사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2665974816",
+    "discoveredAt": "1:15:38 AM"
+  },
+  {
     "complexId": 127894,
     "complexName": "데시앙해링턴플레이스파크시티",
     "articleNo": "2663453664",
@@ -634,19 +647,6 @@
     "priceText": "4억 3,000만원",
     "agency": "탑공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666779834",
-    "discoveredAt": "4:15:42 PM"
-  },
-  {
-    "complexId": 103343,
-    "complexName": "명륜아이파크1단지",
-    "articleNo": "2666787346",
-    "tradeType": "매매",
-    "dong": "102동",
-    "floor": "15/26",
-    "pyeong": 27,
-    "priceText": "7억 3,000만원",
-    "agency": "탑공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666787346",
     "discoveredAt": "4:15:42 PM"
   }
 ]
