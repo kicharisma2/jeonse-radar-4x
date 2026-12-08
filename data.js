@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-08 20:15 | 총 375개 단지, 26,693건 실매물
+// 최종 실시간 동기화: 2026-12-08 21:15 | 총 375개 단지, 26,693건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-08",
-  syncTime: "20:15",
-  shortDisplay: "12.08 20:15",
-  fullDisplay: "2026-12-08 20:15",
-  timestamp: 1796728545758,
-  iso: "2026-12-08T11:15:45.758Z",
+  syncTime: "21:15",
+  shortDisplay: "12.08 21:15",
+  fullDisplay: "2026-12-08 21:15",
+  timestamp: 1796732145855,
+  iso: "2026-12-08T12:15:45.855Z",
   complexCount: 375,
   totalArticlesCount: 26693
 };
@@ -558425,7 +558425,7 @@ const REAL_BUSAN_ARTICLES = {
       "exclusiveArea": 84,
       "type": "113㎡ (전용 84㎡)",
       "direction": "남동향",
-      "desc": "햇볕잘드고 생활권 편리한 집, 에어컨4대",
+      "desc": "생활인프라 좋고 햇볕이 좋은 집, 에어컨4대",
       "tags": [
         "10년이내",
         "방세개",
@@ -559231,7 +559231,7 @@ const REAL_BUSAN_ARTICLES = {
       "exclusiveArea": 84,
       "type": "113㎡ (전용 84㎡)",
       "direction": "남동향",
-      "desc": "에어컨4대, 중문, 인덕션, 빌트인 냉장고, 간접조명",
+      "desc": "생활인프라 좋고 햇볕이 좋은 집, 에어컨4대, 중문, 인덕션, 간접조명",
       "tags": [
         "10년이내",
         "방세개",
