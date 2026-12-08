@@ -1,5 +1,18 @@
 [
   {
+    "complexId": 123443,
+    "complexName": "더샵동래(주상복합)",
+    "articleNo": "2662982158",
+    "tradeType": "매매",
+    "dong": "101동",
+    "floor": "저/49",
+    "pyeong": 36,
+    "priceText": "6억 6,000만원",
+    "agency": "명륜트라디움부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2662982158",
+    "discoveredAt": "11:15:40 PM"
+  },
+  {
     "complexId": 123223,
     "complexName": "동래래미안아이파크",
     "articleNo": "2666834756",
@@ -634,19 +647,6 @@
     "priceText": "7억 3,000만원",
     "agency": "탑공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666785169",
-    "discoveredAt": "4:15:42 PM"
-  },
-  {
-    "complexId": 103343,
-    "complexName": "명륜아이파크1단지",
-    "articleNo": "2666787723",
-    "tradeType": "매매",
-    "dong": "109동",
-    "floor": "2/21",
-    "pyeong": 35,
-    "priceText": "7억 9,000만원",
-    "agency": "에이스공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666787723",
     "discoveredAt": "4:15:42 PM"
   }
 ]

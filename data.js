@@ -1,13 +1,13 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-08 22:15 | 총 375개 단지, 26,693건 실매물
+// 최종 실시간 동기화: 2026-12-08 23:15 | 총 375개 단지, 26,693건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-08",
-  syncTime: "22:15",
-  shortDisplay: "12.08 22:15",
-  fullDisplay: "2026-12-08 22:15",
-  timestamp: 1796735746397,
-  iso: "2026-12-08T13:15:46.397Z",
+  syncTime: "23:15",
+  shortDisplay: "12.08 23:15",
+  fullDisplay: "2026-12-08 23:15",
+  timestamp: 1796739345688,
+  iso: "2026-12-08T14:15:45.688Z",
   complexCount: 375,
   totalArticlesCount: 26693
 };
@@ -574489,6 +574489,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "123443-sale-2662982158",
+      "articleNo": "2662982158",
+      "tradeType": "sale",
+      "dong": "101동",
+      "floor": "저/49",
+      "price": 66000,
+      "priceText": "6억 6,000만원",
+      "pyeong": 36,
+      "supplyArea": 118,
+      "exclusiveArea": 84,
+      "type": "118㎡ (전용 84㎡)",
+      "direction": "남서향",
+      "desc": "1. 명륜역 최근접 선호동. 트인 개방감 안정정인 층. 매물정보참고",
+      "tags": [
+        "4년이내",
+        "방세개",
+        "화장실두개",
+        "세대당1대"
+      ],
+      "agency": "명륜트라디움부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261120",
+      "regDate": "2026-11-20",
+      "isNew": false,
+      "isBrandNew": true
+    },
+    {
       "id": "123443-sale-2666415214",
       "articleNo": "2666415214",
       "tradeType": "sale",
@@ -575006,32 +575033,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": false
-    },
-    {
-      "id": "123443-sale-2665860688",
-      "articleNo": "2665860688",
-      "tradeType": "sale",
-      "dong": "103동",
-      "floor": "5/49",
-      "price": 68000,
-      "priceText": "6억 8,000만원",
-      "pyeong": 35,
-      "supplyArea": 116,
-      "exclusiveArea": 84,
-      "type": "116㎡ (전용 84㎡)",
-      "direction": "동향",
-      "desc": "급매가격조절가 시스템 중문",
-      "tags": [
-        "4년이내",
-        "급매",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "친절부동산공인중개사",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261204",
-      "regDate": "2026-12-04",
       "isNew": false
     }
   ],
@@ -727285,6 +727286,33 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
+        "id": "123443-sale-2662982158",
+        "articleNo": "2662982158",
+        "tradeType": "sale",
+        "dong": "101동",
+        "floor": "저/49",
+        "price": 66000,
+        "priceText": "6억 6,000만원",
+        "pyeong": 36,
+        "supplyArea": 118,
+        "exclusiveArea": 84,
+        "type": "118㎡ (전용 84㎡)",
+        "direction": "남서향",
+        "desc": "1. 명륜역 최근접 선호동. 트인 개방감 안정정인 층. 매물정보참고",
+        "tags": [
+          "4년이내",
+          "방세개",
+          "화장실두개",
+          "세대당1대"
+        ],
+        "agency": "명륜트라디움부동산공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261120",
+        "regDate": "2026-11-20",
+        "isNew": false,
+        "isBrandNew": true
+      },
+      {
         "id": "123443-sale-2666415214",
         "articleNo": "2666415214",
         "tradeType": "sale",
@@ -727802,32 +727830,6 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261205",
         "regDate": "2026-12-05",
-        "isNew": false
-      },
-      {
-        "id": "123443-sale-2665860688",
-        "articleNo": "2665860688",
-        "tradeType": "sale",
-        "dong": "103동",
-        "floor": "5/49",
-        "price": 68000,
-        "priceText": "6억 8,000만원",
-        "pyeong": 35,
-        "supplyArea": 116,
-        "exclusiveArea": 84,
-        "type": "116㎡ (전용 84㎡)",
-        "direction": "동향",
-        "desc": "급매가격조절가 시스템 중문",
-        "tags": [
-          "4년이내",
-          "급매",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "친절부동산공인중개사",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261204",
-        "regDate": "2026-12-04",
         "isNew": false
       }
     ]
