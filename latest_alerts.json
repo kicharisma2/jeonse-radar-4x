@@ -2,6 +2,32 @@
   {
     "complexId": 17246,
     "complexName": "사직쌍용예가",
+    "articleNo": "2666844055",
+    "tradeType": "전세",
+    "dong": "120동",
+    "floor": "4/25",
+    "pyeong": 32,
+    "priceText": "4억 2,000만원",
+    "agency": "태양부동산중개사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666844055",
+    "discoveredAt": "3:15:38 AM"
+  },
+  {
+    "complexId": 26462,
+    "complexName": "사직쌍용예가2차",
+    "articleNo": "2666843938",
+    "tradeType": "전세",
+    "dong": "202동",
+    "floor": "중/19",
+    "pyeong": 46,
+    "priceText": "5억원",
+    "agency": "지성공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666843938",
+    "discoveredAt": "3:15:44 AM"
+  },
+  {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
     "articleNo": "2665974816",
     "tradeType": "매매",
     "dong": "123동",
@@ -622,31 +648,5 @@
     "agency": "성광디앤씨부동산중개법인",
     "directUrl": "https://fin.land.naver.com/articles/2666793763",
     "discoveredAt": "4:15:40 PM"
-  },
-  {
-    "complexId": 110276,
-    "complexName": "동래효성해링턴플레이스",
-    "articleNo": "2666784013",
-    "tradeType": "매매",
-    "dong": "102동",
-    "floor": "저/49",
-    "pyeong": 35,
-    "priceText": "6억 5,000만원",
-    "agency": "효성공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666784013",
-    "discoveredAt": "4:15:40 PM"
-  },
-  {
-    "complexId": 103343,
-    "complexName": "명륜아이파크1단지",
-    "articleNo": "2666779834",
-    "tradeType": "전세",
-    "dong": "101동",
-    "floor": "23/26",
-    "pyeong": 27,
-    "priceText": "4억 3,000만원",
-    "agency": "탑공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666779834",
-    "discoveredAt": "4:15:42 PM"
   }
 ]
