@@ -1,5 +1,57 @@
 [
   {
+    "complexId": 146548,
+    "complexName": "래미안포레스티지",
+    "articleNo": "2666822659",
+    "tradeType": "전세",
+    "dong": "206동",
+    "floor": "중/27",
+    "pyeong": 26,
+    "priceText": "4억 2,000만원",
+    "agency": "뉴화림T555-9982부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666822659",
+    "discoveredAt": "8:15:38 AM"
+  },
+  {
+    "complexId": 146548,
+    "complexName": "래미안포레스티지",
+    "articleNo": "2666822619",
+    "tradeType": "전세",
+    "dong": "206동",
+    "floor": "중/27",
+    "pyeong": 26,
+    "priceText": "4억 2,000만원",
+    "agency": "뉴화림T555-9982부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666822619",
+    "discoveredAt": "8:15:38 AM"
+  },
+  {
+    "complexId": 146548,
+    "complexName": "래미안포레스티지",
+    "articleNo": "2666851207",
+    "tradeType": "전세",
+    "dong": "210동",
+    "floor": "13/25",
+    "pyeong": 35,
+    "priceText": "5억원",
+    "agency": "래미안포레공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666851207",
+    "discoveredAt": "8:15:38 AM"
+  },
+  {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666851256",
+    "tradeType": "전세",
+    "dong": "124동",
+    "floor": "19/25",
+    "pyeong": 49,
+    "priceText": "5억 3,000만원",
+    "agency": "태양부동산중개사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666851256",
+    "discoveredAt": "8:15:38 AM"
+  },
+  {
     "complexId": 17246,
     "complexName": "사직쌍용예가",
     "articleNo": "2666849448",
@@ -596,57 +648,5 @@
     "agency": "황금탑부동산공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666798528",
     "discoveredAt": "5:15:36 PM"
-  },
-  {
-    "complexId": 136343,
-    "complexName": "레이카운티",
-    "articleNo": "2666808902",
-    "tradeType": "매매",
-    "dong": "503동",
-    "floor": "저/18",
-    "pyeong": 20,
-    "priceText": "4억원",
-    "agency": "베스트공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666808902",
-    "discoveredAt": "5:15:36 PM"
-  },
-  {
-    "complexId": 17246,
-    "complexName": "사직쌍용예가",
-    "articleNo": "2666814595",
-    "tradeType": "전세",
-    "dong": "105동",
-    "floor": "17/25",
-    "pyeong": 32,
-    "priceText": "4억 5,000만원",
-    "agency": "사직소향부동산공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666814595",
-    "discoveredAt": "5:15:38 PM"
-  },
-  {
-    "complexId": 110733,
-    "complexName": "연제롯데캐슬앤데시앙",
-    "articleNo": "2666808653",
-    "tradeType": "전세",
-    "dong": "108동",
-    "floor": "중/21",
-    "pyeong": 34,
-    "priceText": "4억 7,000만원",
-    "agency": "신세계부동산중개사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666808653",
-    "discoveredAt": "5:15:39 PM"
-  },
-  {
-    "complexId": 121631,
-    "complexName": "동래3차SK뷰(주상복합)",
-    "articleNo": "2666808858",
-    "tradeType": "매매",
-    "dong": "107동",
-    "floor": "10/39",
-    "pyeong": 34,
-    "priceText": "5억 7,000만원",
-    "agency": "프로공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666808858",
-    "discoveredAt": "5:15:39 PM"
   }
 ]
