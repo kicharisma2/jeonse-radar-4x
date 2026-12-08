@@ -1,5 +1,18 @@
 [
   {
+    "complexId": 17246,
+    "complexName": "사직쌍용예가",
+    "articleNo": "2666849448",
+    "tradeType": "매매",
+    "dong": "123동",
+    "floor": "16/25",
+    "pyeong": 42,
+    "priceText": "6억원",
+    "agency": "태양부동산중개사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2666849448",
+    "discoveredAt": "6:15:38 AM"
+  },
+  {
     "complexId": 110733,
     "complexName": "연제롯데캐슬앤데시앙",
     "articleNo": "2666847923",
@@ -635,18 +648,5 @@
     "agency": "프로공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666808858",
     "discoveredAt": "5:15:39 PM"
-  },
-  {
-    "complexId": 110276,
-    "complexName": "동래효성해링턴플레이스",
-    "articleNo": "2666810339",
-    "tradeType": "매매",
-    "dong": "102동",
-    "floor": "저/49",
-    "pyeong": 35,
-    "priceText": "6억 5,000만원",
-    "agency": "효성해링턴부동산공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666810339",
-    "discoveredAt": "5:15:41 PM"
   }
 ]
