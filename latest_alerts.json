@@ -1,5 +1,18 @@
 [
   {
+    "complexId": 127894,
+    "complexName": "데시앙해링턴플레이스파크시티",
+    "articleNo": "2663453664",
+    "tradeType": "매매",
+    "dong": "108동",
+    "floor": "8/35",
+    "pyeong": 31,
+    "priceText": "5억 1,000만원",
+    "agency": "데시앙참좋은부동산공인중개사사무소",
+    "directUrl": "https://fin.land.naver.com/articles/2663453664",
+    "discoveredAt": "12:15:44 AM"
+  },
+  {
     "complexId": 123443,
     "complexName": "더샵동래(주상복합)",
     "articleNo": "2662982158",
@@ -634,19 +647,6 @@
     "priceText": "7억 3,000만원",
     "agency": "탑공인중개사사무소",
     "directUrl": "https://fin.land.naver.com/articles/2666787346",
-    "discoveredAt": "4:15:42 PM"
-  },
-  {
-    "complexId": 103343,
-    "complexName": "명륜아이파크1단지",
-    "articleNo": "2666785169",
-    "tradeType": "매매",
-    "dong": "113동",
-    "floor": "17/21",
-    "pyeong": 27,
-    "priceText": "7억 3,000만원",
-    "agency": "탑공인중개사사무소",
-    "directUrl": "https://fin.land.naver.com/articles/2666785169",
     "discoveredAt": "4:15:42 PM"
   }
 ]
