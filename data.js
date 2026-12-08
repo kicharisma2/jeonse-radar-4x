@@ -1,15 +1,15 @@
 // 부산 부동산 레이더 - 마스터 실매물 데이터셋 & 카탈로그
-// 최종 실시간 동기화: 2026-12-08 11:15 | 총 375개 단지, 26,670건 실매물
+// 최종 실시간 동기화: 2026-12-08 12:15 | 총 375개 단지, 26,673건 실매물
 
 const RADAR_SYNC_META = {
   syncDate: "2026-12-08",
-  syncTime: "11:15",
-  shortDisplay: "12.08 11:15",
-  fullDisplay: "2026-12-08 11:15",
-  timestamp: 1796696154385,
-  iso: "2026-12-08T02:15:54.385Z",
+  syncTime: "12:15",
+  shortDisplay: "12.08 12:15",
+  fullDisplay: "2026-12-08 12:15",
+  timestamp: 1796699746011,
+  iso: "2026-12-08T03:15:46.011Z",
   complexCount: 375,
-  totalArticlesCount: 26670
+  totalArticlesCount: 26673
 };
 
 function formatKoreanPrice(val) {
@@ -295160,6 +295160,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-jeonse-2666713662",
+      "articleNo": "2666713662",
+      "tradeType": "jeonse",
+      "dong": "105동",
+      "floor": "17/25",
+      "price": 45000,
+      "priceText": "4억 5,000만원",
+      "pyeong": 32,
+      "supplyArea": 105,
+      "exclusiveArea": 84,
+      "type": "105㎡ (전용 84㎡)",
+      "direction": "동향",
+      "desc": "SJ 사직 32 거실 방확장 올수리된집 귀한전세매물 초 중 고 품아깔끔함",
+      "tags": [
+        "25년이내",
+        "융자금없는",
+        "올수리",
+        "대단지"
+      ],
+      "agency": "사직공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-jeonse-2666638027",
       "articleNo": "2666638027",
       "tradeType": "jeonse",
@@ -295365,32 +295392,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
-      "isNew": false
-    },
-    {
-      "id": "17246-jeonse-2665735400",
-      "articleNo": "2665735400",
-      "tradeType": "jeonse",
-      "dong": "105동",
-      "floor": "17/25",
-      "price": 45000,
-      "priceText": "4억 5,000만원",
-      "pyeong": 32,
-      "supplyArea": 105,
-      "exclusiveArea": 84,
-      "type": "105㎡ (전용 84㎡)",
-      "direction": "동향",
-      "desc": "SJ 사직 32 거실 방확장 올수리된집 귀한전세매물 초 중 고 품아깔끔함",
-      "tags": [
-        "25년이내",
-        "융자금없는",
-        "올수리",
-        "대단지"
-      ],
-      "agency": "사직공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261203",
-      "regDate": "2026-12-03",
       "isNew": false
     },
     {
@@ -295758,6 +295759,60 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-jeonse-2666714734",
+      "articleNo": "2666714734",
+      "tradeType": "jeonse",
+      "dong": "124동",
+      "floor": "고/25",
+      "price": 50000,
+      "priceText": "5억원",
+      "pyeong": 42,
+      "supplyArea": 139,
+      "exclusiveArea": 119,
+      "type": "139㎡ (전용 119㎡)",
+      "direction": "남향",
+      "desc": "네이버 실매물 확인",
+      "tags": [
+        "25년이내",
+        "융자금없는",
+        "대단지",
+        "대형평수"
+      ],
+      "agency": "사직공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
+      "id": "17246-jeonse-2666694440",
+      "articleNo": "2666694440",
+      "tradeType": "jeonse",
+      "dong": "124동",
+      "floor": "고/25",
+      "price": 50000,
+      "priceText": "5억원",
+      "pyeong": 42,
+      "supplyArea": 139,
+      "exclusiveArea": 119,
+      "type": "139㎡ (전용 119㎡)",
+      "direction": "남향",
+      "desc": "1년전 시스템4대설치.도배,등,씽크,욕실등 수리 아주 깨끗",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "대형평수",
+        "방네개이상"
+      ],
+      "agency": "쌍용탑공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-jeonse-2666380142",
       "articleNo": "2666380142",
       "tradeType": "jeonse",
@@ -295882,32 +295937,6 @@ const REAL_BUSAN_ARTICLES = {
         "대형평수"
       ],
       "agency": "금성부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261203",
-      "regDate": "2026-12-03",
-      "isNew": false
-    },
-    {
-      "id": "17246-jeonse-2665731390",
-      "articleNo": "2665731390",
-      "tradeType": "jeonse",
-      "dong": "124동",
-      "floor": "고/25",
-      "price": 50000,
-      "priceText": "5억원",
-      "pyeong": 42,
-      "supplyArea": 139,
-      "exclusiveArea": 119,
-      "type": "139㎡ (전용 119㎡)",
-      "direction": "남향",
-      "desc": "네이버 실매물 확인",
-      "tags": [
-        "25년이내",
-        "융자금없는",
-        "대단지",
-        "대형평수"
-      ],
-      "agency": "사직공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261203",
       "regDate": "2026-12-03",
@@ -296746,6 +296775,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-sale-2666718078",
+      "articleNo": "2666718078",
+      "tradeType": "sale",
+      "dong": "104동",
+      "floor": "1/25",
+      "price": 38000,
+      "priceText": "3억 8,000만원",
+      "pyeong": 24,
+      "supplyArea": 79,
+      "exclusiveArea": 59,
+      "type": "79㎡ (전용 59㎡)",
+      "direction": "동향",
+      "desc": "24매매.3억8천만,1층 자녀양육굿. 가까이학교 안심통학, 이사협의",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "1층",
+        "방세개"
+      ],
+      "agency": "1번지공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-sale-2666605699",
       "articleNo": "2666605699",
       "tradeType": "sale",
@@ -296770,32 +296826,6 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
       "isNew": true
-    },
-    {
-      "id": "17246-sale-2666248655",
-      "articleNo": "2666248655",
-      "tradeType": "sale",
-      "dong": "104동",
-      "floor": "1/25",
-      "price": 38000,
-      "priceText": "3억 8,000만원",
-      "pyeong": 24,
-      "supplyArea": 79,
-      "exclusiveArea": 59,
-      "type": "79㎡ (전용 59㎡)",
-      "direction": "동향",
-      "desc": "24매매.3억8천만,1층 자녀양육굿. 가까이학교 안심통학, 이사협의",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "1층",
-        "방세개"
-      ],
-      "agency": "1번지공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261205",
-      "regDate": "2026-12-05",
-      "isNew": false
     },
     {
       "id": "17246-sale-2666093880",
@@ -297240,6 +297270,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-sale-2666713745",
+      "articleNo": "2666713745",
+      "tradeType": "sale",
+      "dong": "122동",
+      "floor": "저/22",
+      "price": 41000,
+      "priceText": "4억 1,000만원",
+      "pyeong": 24,
+      "supplyArea": 79,
+      "exclusiveArea": 59,
+      "type": "79㎡ (전용 59㎡)",
+      "direction": "동향",
+      "desc": "S사직J  거실 화이트로 수리됨 중문 설치됨 임차인이 계약되면 이사협의됨",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "사직공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-sale-2665036185",
       "articleNo": "2665036185",
       "tradeType": "sale",
@@ -297289,32 +297346,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261128",
       "regDate": "2026-11-28",
-      "isNew": false
-    },
-    {
-      "id": "17246-sale-2665472098",
-      "articleNo": "2665472098",
-      "tradeType": "sale",
-      "dong": "122동",
-      "floor": "저/22",
-      "price": 41000,
-      "priceText": "4억 1,000만원",
-      "pyeong": 24,
-      "supplyArea": 79,
-      "exclusiveArea": 59,
-      "type": "79㎡ (전용 59㎡)",
-      "direction": "동향",
-      "desc": "S사직J  거실 화이트로 수리됨 중문 설치됨 임차인이 계약되면 이사협의됨",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "사직공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261202",
-      "regDate": "2026-12-02",
       "isNew": false
     },
     {
@@ -297396,32 +297427,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "17246-sale-2666409020",
-      "articleNo": "2666409020",
-      "tradeType": "sale",
-      "dong": "122동",
-      "floor": "10/22",
-      "price": 42000,
-      "priceText": "4억 2,000만원",
-      "pyeong": 24,
-      "supplyArea": 79,
-      "exclusiveArea": 59,
-      "type": "79㎡ (전용 59㎡)",
-      "direction": "동향",
-      "desc": "도울P.24완전깔끔 u 거실확장,부분수리 u 가격,이사협의",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "도울부동산중개법인",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261207",
-      "regDate": "2026-12-07",
-      "isNew": false
-    },
-    {
       "id": "17246-sale-2666254282",
       "articleNo": "2666254282",
       "tradeType": "sale",
@@ -297446,6 +297451,60 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261207",
       "regDate": "2026-12-07",
       "isNew": false
+    },
+    {
+      "id": "17246-sale-2666711058",
+      "articleNo": "2666711058",
+      "tradeType": "sale",
+      "dong": "104동",
+      "floor": "11/25",
+      "price": 42000,
+      "priceText": "4억 2,000만원",
+      "pyeong": 24,
+      "supplyArea": 79,
+      "exclusiveArea": 59,
+      "type": "79㎡ (전용 59㎡)",
+      "direction": "동향",
+      "desc": "제일24.급매.교육,생활여건 우수.뒷 산 조망의 밝은 집.이사협의",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "급매",
+        "방세개"
+      ],
+      "agency": "제일공인중개사사무소(합동)",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
+      "id": "17246-sale-2666710955",
+      "articleNo": "2666710955",
+      "tradeType": "sale",
+      "dong": "104동",
+      "floor": "17/25",
+      "price": 42000,
+      "priceText": "4억 2,000만원",
+      "pyeong": 24,
+      "supplyArea": 79,
+      "exclusiveArea": 59,
+      "type": "79㎡ (전용 59㎡)",
+      "direction": "동향",
+      "desc": "제일24.추천.선호라인.뒷 산 조망의 밝은 집.이사협의",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "제일공인중개사사무소(합동)",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "17246-sale-2666606172",
@@ -297500,30 +297559,31 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "17246-sale-2666130284",
-      "articleNo": "2666130284",
+      "id": "17246-sale-2666713266",
+      "articleNo": "2666713266",
       "tradeType": "sale",
-      "dong": "104동",
-      "floor": "17/25",
-      "price": 42000,
-      "priceText": "4억 2,000만원",
-      "pyeong": 24,
-      "supplyArea": 79,
-      "exclusiveArea": 59,
-      "type": "79㎡ (전용 59㎡)",
+      "dong": "121동",
+      "floor": "2/25",
+      "price": 49500,
+      "priceText": "4억 9,500만원",
+      "pyeong": 32,
+      "supplyArea": 105,
+      "exclusiveArea": 84,
+      "type": "105㎡ (전용 84㎡)",
       "direction": "동향",
-      "desc": "24.깔끔한집,라인굿,뒷산전망 굿,사직여중,사직여고,동인고 다니기 편리함",
+      "desc": "S사직J 32 화단철거 덮개 보일러교체 좋은가격  중문 설치 실입주추천",
       "tags": [
         "25년이내",
         "대단지",
-        "방세개",
-        "화장실두개"
+        "보일러교체",
+        "방세개"
       ],
-      "agency": "쌍용예가공인중개사사무소",
+      "agency": "사직공인중개사사무소",
       "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261205",
-      "regDate": "2026-12-05",
-      "isNew": false
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "17246-sale-2666534340",
@@ -297570,32 +297630,6 @@ const REAL_BUSAN_ARTICLES = {
         "대단지",
         "급매",
         "방세개"
-      ],
-      "agency": "1번지공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261207",
-      "regDate": "2026-12-07",
-      "isNew": false
-    },
-    {
-      "id": "17246-sale-2666249139",
-      "articleNo": "2666249139",
-      "tradeType": "sale",
-      "dong": "121동",
-      "floor": "2/25",
-      "price": 49500,
-      "priceText": "4억 9,500만원",
-      "pyeong": 32,
-      "supplyArea": 105,
-      "exclusiveArea": 84,
-      "type": "105㎡ (전용 84㎡)",
-      "direction": "동향",
-      "desc": "N.1번지초강력매물. 32매매, 기본 초중고교 도보권 현장보시러오세요",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
       ],
       "agency": "1번지공인중개사사무소",
       "agencyPhone": "051-555-8949",
@@ -298072,32 +298106,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "17246-sale-2665916104",
-      "articleNo": "2665916104",
-      "tradeType": "sale",
-      "dong": "121동",
-      "floor": "2/25",
-      "price": 51000,
-      "priceText": "5억 1,000만원",
-      "pyeong": 32,
-      "supplyArea": 105,
-      "exclusiveArea": 84,
-      "type": "105㎡ (전용 84㎡)",
-      "direction": "동향",
-      "desc": "S사직J 32 화단철거 덮개 보일러교체 좋은가격  중문 설치 실입주추천",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "보일러교체",
-        "방세개"
-      ],
-      "agency": "사직공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261204",
-      "regDate": "2026-12-04",
-      "isNew": false
-    },
-    {
       "id": "17246-sale-2663375054",
       "articleNo": "2663375054",
       "tradeType": "sale",
@@ -298150,6 +298158,60 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "17246-sale-2666718081",
+      "articleNo": "2666718081",
+      "tradeType": "sale",
+      "dong": "105동",
+      "floor": "16/25",
+      "price": 52000,
+      "priceText": "5억 2,000만원",
+      "pyeong": 32,
+      "supplyArea": 105,
+      "exclusiveArea": 84,
+      "type": "105㎡ (전용 84㎡)",
+      "direction": "동향",
+      "desc": "N.1번지급매물. 32매매. 가성비존매물 맘껏 수리헤보셔요 절충할게요",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "급매",
+        "방세개"
+      ],
+      "agency": "1번지공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
+      "id": "17246-sale-2666712730",
+      "articleNo": "2666712730",
+      "tradeType": "sale",
+      "dong": "105동",
+      "floor": "16/25",
+      "price": 52000,
+      "priceText": "5억 2,000만원",
+      "pyeong": 32,
+      "supplyArea": 105,
+      "exclusiveArea": 84,
+      "type": "105㎡ (전용 84㎡)",
+      "direction": "동향",
+      "desc": "S사직J 32 좋은가격 보일러교체 이사 3월 협의가능 인터폰교체 초,중품",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "보일러교체",
+        "방세개"
+      ],
+      "agency": "사직공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "17246-sale-2666265077",
       "articleNo": "2666265077",
       "tradeType": "sale",
@@ -298173,32 +298235,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261206",
       "regDate": "2026-12-06",
-      "isNew": false
-    },
-    {
-      "id": "17246-sale-2666248658",
-      "articleNo": "2666248658",
-      "tradeType": "sale",
-      "dong": "105동",
-      "floor": "16/25",
-      "price": 52000,
-      "priceText": "5억 2,000만원",
-      "pyeong": 32,
-      "supplyArea": 105,
-      "exclusiveArea": 84,
-      "type": "105㎡ (전용 84㎡)",
-      "direction": "동향",
-      "desc": "N.1번지급매물. 32매매. 가성비존매물 맘껏 수리헤보셔요 절충할게요",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "급매",
-        "방세개"
-      ],
-      "agency": "1번지공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261205",
-      "regDate": "2026-12-05",
       "isNew": false
     },
     {
@@ -298355,32 +298391,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": false
-    },
-    {
-      "id": "17246-sale-2665473318",
-      "articleNo": "2665473318",
-      "tradeType": "sale",
-      "dong": "105동",
-      "floor": "중/25",
-      "price": 52000,
-      "priceText": "5억 2,000만원",
-      "pyeong": 32,
-      "supplyArea": 105,
-      "exclusiveArea": 84,
-      "type": "105㎡ (전용 84㎡)",
-      "direction": "동향",
-      "desc": "S사직J 32 좋은가격 보일러교체 이사 3월 협의가능 인터폰교체 초,중품",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "보일러교체",
-        "방세개"
-      ],
-      "agency": "사직공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261202",
-      "regDate": "2026-12-02",
       "isNew": false
     },
     {
@@ -298668,6 +298678,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261207",
       "regDate": "2026-12-07",
       "isNew": false
+    },
+    {
+      "id": "17246-sale-2666717496",
+      "articleNo": "2666717496",
+      "tradeType": "sale",
+      "dong": "105동",
+      "floor": "12/25",
+      "price": 52500,
+      "priceText": "5억 2,500만원",
+      "pyeong": 32,
+      "supplyArea": 105,
+      "exclusiveArea": 84,
+      "type": "105㎡ (전용 84㎡)",
+      "direction": "동향",
+      "desc": "N.1번지특급매물.32매매. 거실확장 방확장  투자가치  현장안내해드릴요",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "급매",
+        "방세개"
+      ],
+      "agency": "1번지공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "17246-sale-2666636000",
@@ -299060,8 +299097,8 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "17246-sale-2665769773",
-      "articleNo": "2665769773",
+      "id": "17246-sale-2665549302",
+      "articleNo": "2665549302",
       "tradeType": "sale",
       "dong": "105동",
       "floor": "12/25",
@@ -299072,18 +299109,19 @@ const REAL_BUSAN_ARTICLES = {
       "exclusiveArea": 84,
       "type": "105㎡ (전용 84㎡)",
       "direction": "동향",
-      "desc": "N.1번지특급매물.32매매. 거실확장 방확장  투자가치  현장안내해드릴요",
+      "desc": "금빛추천 . 애들 키우면서 가격방어까지 되는 아파트 찾으시면 . 꼭보셔요",
       "tags": [
         "25년이내",
         "대단지",
-        "급매",
-        "방세개"
+        "방세개",
+        "화장실두개"
       ],
-      "agency": "1번지공인중개사사무소",
+      "agency": "사직금빛부동산공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261203",
       "regDate": "2026-12-03",
-      "isNew": false
+      "isNew": false,
+      "isBrandNew": true
     },
     {
       "id": "17246-sale-2665479429",
@@ -299785,8 +299823,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "17246-sale-2664350836",
@@ -299917,6 +299954,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261117",
       "regDate": "2026-11-17",
       "isNew": false
+    },
+    {
+      "id": "17246-sale-2666711962",
+      "articleNo": "2666711962",
+      "tradeType": "sale",
+      "dong": "116동",
+      "floor": "2/25",
+      "price": 60000,
+      "priceText": "6억원",
+      "pyeong": 42,
+      "supplyArea": 139,
+      "exclusiveArea": 119,
+      "type": "139㎡ (전용 119㎡)",
+      "direction": "남향",
+      "desc": "SJ 사직 42필로티 층 방2개 붙박이장 설치 중문설치 넓은 베란다있음.",
+      "tags": [
+        "25년이내",
+        "대단지",
+        "필로티",
+        "대형평수"
+      ],
+      "agency": "사직공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "17246-sale-2666603771",
@@ -300098,32 +300162,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261207",
       "regDate": "2026-12-07",
-      "isNew": false
-    },
-    {
-      "id": "17246-sale-2666252505",
-      "articleNo": "2666252505",
-      "tradeType": "sale",
-      "dong": "109동",
-      "floor": "17/25",
-      "price": 60000,
-      "priceText": "6억원",
-      "pyeong": 42,
-      "supplyArea": 139,
-      "exclusiveArea": 119,
-      "type": "139㎡ (전용 119㎡)",
-      "direction": "남향",
-      "desc": "s 태양 s｜42올확장｜매일 머물고 싶은 집｜채광과 생활 편의를 갖춘",
-      "tags": [
-        "25년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "태양부동산중개사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261206",
-      "regDate": "2026-12-06",
       "isNew": false
     }
   ],
@@ -362850,8 +362888,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "26462-jeonse-2666637937",
@@ -366052,6 +366089,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "26462-sale-2666718092",
+      "articleNo": "2666718092",
+      "tradeType": "sale",
+      "dong": "203동",
+      "floor": "4/22",
+      "price": 65000,
+      "priceText": "6억 5,000만원",
+      "pyeong": 46,
+      "supplyArea": 151,
+      "exclusiveArea": 120,
+      "type": "151㎡ (전용 120㎡)",
+      "direction": "남동향",
+      "desc": "N.1번지강력추천,확장형, 1년반전올인테리어. 시스템6대.전망좋은 집",
+      "tags": [
+        "25년이내",
+        "대형평수",
+        "방네개이상",
+        "화장실두개"
+      ],
+      "agency": "1번지공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "26462-sale-2666666667",
       "articleNo": "2666666667",
       "tradeType": "sale",
@@ -366075,8 +366139,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "26462-sale-2666552105",
@@ -366206,32 +366269,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261207",
       "regDate": "2026-12-07",
-      "isNew": false
-    },
-    {
-      "id": "26462-sale-2666248661",
-      "articleNo": "2666248661",
-      "tradeType": "sale",
-      "dong": "203동",
-      "floor": "4/22",
-      "price": 65000,
-      "priceText": "6억 5,000만원",
-      "pyeong": 46,
-      "supplyArea": 151,
-      "exclusiveArea": 120,
-      "type": "151㎡ (전용 120㎡)",
-      "direction": "남동향",
-      "desc": "N.1번지강력추천,확장형, 1년반전올인테리어. 시스템6대.전망좋은 집",
-      "tags": [
-        "25년이내",
-        "대형평수",
-        "방네개이상",
-        "화장실두개"
-      ],
-      "agency": "1번지공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261205",
-      "regDate": "2026-12-05",
       "isNew": false
     },
     {
@@ -384192,6 +384229,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "103343-jeonse-2666721883",
+      "articleNo": "2666721883",
+      "tradeType": "jeonse",
+      "dong": "111동",
+      "floor": "14/22",
+      "price": 55000,
+      "priceText": "5억 5,000만원",
+      "pyeong": 35,
+      "supplyArea": 115,
+      "exclusiveArea": 84,
+      "type": "115㎡ (전용 84㎡)",
+      "direction": "동향",
+      "desc": "명륜초가까운동 접근성 좋아 이동 편리 3월입주협의",
+      "tags": [
+        "15년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "동방IPARK공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "103343-sale-2665425457",
       "articleNo": "2665425457",
       "tradeType": "sale",
@@ -385463,8 +385527,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "103343-sale-2664258870",
@@ -386764,8 +386827,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "103343-sale-2662120542",
@@ -387210,6 +387272,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "103343-sale-2666684993",
+      "articleNo": "2666684993",
+      "tradeType": "sale",
+      "dong": "106동",
+      "floor": "12/23",
+      "price": 96000,
+      "priceText": "9억 6,000만원",
+      "pyeong": 43,
+      "supplyArea": 143,
+      "exclusiveArea": 110,
+      "type": "143㎡ (전용 110㎡)",
+      "direction": "남향",
+      "desc": "남향 가족실 있어 사용 용이하며  중앙동으로 생활편리한곳",
+      "tags": [
+        "15년이내",
+        "대단지",
+        "대형평수",
+        "방세개"
+      ],
+      "agency": "현대I`PARK공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "103343-sale-2664096990",
       "articleNo": "2664096990",
       "tradeType": "sale",
@@ -387285,8 +387374,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "103343-sale-2666588216",
@@ -387673,32 +387761,6 @@ const REAL_BUSAN_ARTICLES = {
         "방네개이상"
       ],
       "agency": "동방IPARK공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261112",
-      "regDate": "2026-11-12",
-      "isNew": false
-    },
-    {
-      "id": "103343-sale-2661357415",
-      "articleNo": "2661357415",
-      "tradeType": "sale",
-      "dong": "107동",
-      "floor": "7/18",
-      "price": 100000,
-      "priceText": "10억원",
-      "pyeong": 43,
-      "supplyArea": 143,
-      "exclusiveArea": 109,
-      "type": "143㎡ (전용 109㎡)",
-      "direction": "남동향",
-      "desc": "구조예쁜 방4 타워형, 출입편리한 선호동, 이사협의가능",
-      "tags": [
-        "15년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "에이스공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261112",
       "regDate": "2026-11-12",
@@ -388459,6 +388521,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
       "isNew": false
+    },
+    {
+      "id": "103344-sale-2666708875",
+      "articleNo": "2666708875",
+      "tradeType": "sale",
+      "dong": "117동",
+      "floor": "고/15",
+      "price": 70000,
+      "priceText": "7억원",
+      "pyeong": 35,
+      "supplyArea": 115,
+      "exclusiveArea": 84,
+      "type": "115㎡ (전용 84㎡)",
+      "direction": "남서향",
+      "desc": "시원 한 시티조망   실거주 추천   확장형   깨끗합니다 ",
+      "tags": [
+        "15년이내",
+        "방세개",
+        "화장실두개",
+        "고층"
+      ],
+      "agency": "미래공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "103344-sale-2662452434",
@@ -432270,8 +432359,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "107577-jeonse-2666473729",
@@ -434429,8 +434517,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "107577-sale-2666474843",
@@ -481397,8 +481484,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "110276-sale-2666415093",
@@ -482961,6 +483047,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "110276-sale-2666715221",
+      "articleNo": "2666715221",
+      "tradeType": "sale",
+      "dong": "101동",
+      "floor": "중/49",
+      "price": 83000,
+      "priceText": "8억 3,000만원",
+      "pyeong": 44,
+      "supplyArea": 144,
+      "exclusiveArea": 105,
+      "type": "144㎡ (전용 105㎡)",
+      "direction": "남향",
+      "desc": "개방감 좋음.비트고간 ,중문 등 인테리어. 잘 관리된 집.",
+      "tags": [
+        "10년이내",
+        "대형평수",
+        "방네개이상",
+        "화장실두개"
+      ],
+      "agency": "효성해링턴대한공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "110276-sale-2666423436",
       "articleNo": "2666423436",
       "tradeType": "sale",
@@ -483036,32 +483149,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261207",
       "regDate": "2026-12-07",
-      "isNew": false
-    },
-    {
-      "id": "110276-sale-2665744262",
-      "articleNo": "2665744262",
-      "tradeType": "sale",
-      "dong": "101동",
-      "floor": "중/49",
-      "price": 83000,
-      "priceText": "8억 3,000만원",
-      "pyeong": 44,
-      "supplyArea": 144,
-      "exclusiveArea": 105,
-      "type": "144㎡ (전용 105㎡)",
-      "direction": "남향",
-      "desc": "깨끗하게 잘 관리된 매물, 미남역 역세권, 이사협의 가능함, 채광 좋음",
-      "tags": [
-        "10년이내",
-        "대형평수",
-        "방네개이상",
-        "화장실두개"
-      ],
-      "agency": "효성하나부동산중개사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261203",
-      "regDate": "2026-12-03",
       "isNew": false
     }
   ],
@@ -487803,6 +487890,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "110733-jeonse-2666704786",
+      "articleNo": "2666704786",
+      "tradeType": "jeonse",
+      "dong": "108동",
+      "floor": "중/21",
+      "price": 47000,
+      "priceText": "4억 7,000만원",
+      "pyeong": 34,
+      "supplyArea": 113,
+      "exclusiveArea": 84,
+      "type": "113㎡ (전용 84㎡)",
+      "direction": "남동향",
+      "desc": "로얄동으로 인기 많음l 이면창이 있어 개방감 좋은 타워형",
+      "tags": [
+        "10년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "금손공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "110733-jeonse-2664736561",
       "articleNo": "2664736561",
       "tradeType": "jeonse",
@@ -488710,8 +488824,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "110733-sale-2666359088",
@@ -490219,8 +490332,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "110733-sale-2666666807",
@@ -490246,8 +490358,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "110733-sale-2666215026",
@@ -491027,8 +491138,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "110733-sale-2666047129",
@@ -491470,8 +491580,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "110733-sale-2666230526",
@@ -509432,8 +509541,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "112331-jeonse-2666507931",
@@ -558038,32 +558146,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "121631-jeonse-2666409722",
-      "articleNo": "2666409722",
-      "tradeType": "jeonse",
-      "dong": "103동",
-      "floor": "25/38",
-      "price": 42000,
-      "priceText": "4억 2,000만원",
-      "pyeong": 34,
-      "supplyArea": 113,
-      "exclusiveArea": 84,
-      "type": "113㎡ (전용 84㎡)",
-      "direction": "남동향",
-      "desc": "확트인 라인,에어컨4대,햇살 개방감 좋은 집",
-      "tags": [
-        "10년이내",
-        "방세개",
-        "화장실두개",
-        "중층"
-      ],
-      "agency": "SK탑부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261207",
-      "regDate": "2026-12-07",
-      "isNew": false
-    },
-    {
       "id": "121631-jeonse-2666191288",
       "articleNo": "2666191288",
       "tradeType": "jeonse",
@@ -558480,6 +558562,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "121631-jeonse-2666718515",
+      "articleNo": "2666718515",
+      "tradeType": "jeonse",
+      "dong": "102동",
+      "floor": "중/38",
+      "price": 43000,
+      "priceText": "4억 3,000만원",
+      "pyeong": 34,
+      "supplyArea": 113,
+      "exclusiveArea": 84,
+      "type": "113㎡ (전용 84㎡)",
+      "direction": "남서향",
+      "desc": "에어컨3 채광좋고 2월입주가능",
+      "tags": [
+        "10년이내",
+        "융자금없는",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "프로공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "121631-jeonse-2666656382",
       "articleNo": "2666656382",
       "tradeType": "jeonse",
@@ -558503,8 +558612,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "121631-jeonse-2666628468",
@@ -558975,6 +559083,87 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "121631-sale-2666715417",
+      "articleNo": "2666715417",
+      "tradeType": "sale",
+      "dong": "106동",
+      "floor": "13/36",
+      "price": 47000,
+      "priceText": "4억 7,000만원",
+      "pyeong": 25,
+      "supplyArea": 81,
+      "exclusiveArea": 59,
+      "type": "81㎡ (전용 59㎡)",
+      "direction": "남서향",
+      "desc": "급매.에어컨4대. 뷰있는라인.생활인프라좋아 소형평수 인기좋음",
+      "tags": [
+        "10년이내",
+        "급매",
+        "소형평수",
+        "방세개"
+      ],
+      "agency": "SK탑부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
+      "id": "121631-sale-2666702251",
+      "articleNo": "2666702251",
+      "tradeType": "sale",
+      "dong": "106동",
+      "floor": "13/36",
+      "price": 47000,
+      "priceText": "4억 7,000만원",
+      "pyeong": 25,
+      "supplyArea": 81,
+      "exclusiveArea": 59,
+      "type": "81㎡ (전용 59㎡)",
+      "direction": "남서향",
+      "desc": "급매. 빠른입주 가능. 시스템에어컨4대. 금정산 사이뷰",
+      "tags": [
+        "10년이내",
+        "급매",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "개미부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
+      "id": "121631-sale-2666701145",
+      "articleNo": "2666701145",
+      "tradeType": "sale",
+      "dong": "106동",
+      "floor": "13/36",
+      "price": 47000,
+      "priceText": "4억 7,000만원",
+      "pyeong": 25,
+      "supplyArea": 82,
+      "exclusiveArea": 59,
+      "type": "82㎡ (전용 59㎡)",
+      "direction": "남동향",
+      "desc": "착한가격. 빠른입주 가능. 시스템에어컨. 중문",
+      "tags": [
+        "10년이내",
+        "방세개",
+        "화장실두개",
+        "중층"
+      ],
+      "agency": "개미부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "121631-sale-2666666445",
       "articleNo": "2666666445",
       "tradeType": "sale",
@@ -558998,8 +559187,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "121631-sale-2666557100",
@@ -559051,32 +559239,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261207",
       "regDate": "2026-12-07",
-      "isNew": false
-    },
-    {
-      "id": "121631-sale-2666183358",
-      "articleNo": "2666183358",
-      "tradeType": "sale",
-      "dong": "106동",
-      "floor": "13/36",
-      "price": 47000,
-      "priceText": "4억 7,000만원",
-      "pyeong": 25,
-      "supplyArea": 81,
-      "exclusiveArea": 59,
-      "type": "81㎡ (전용 59㎡)",
-      "direction": "남서향",
-      "desc": "급매.에어컨4대. 뷰있는라인.생활인프라좋아 소형평수 인기좋음",
-      "tags": [
-        "10년이내",
-        "급매",
-        "소형평수",
-        "방세개"
-      ],
-      "agency": "SK탑부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261205",
-      "regDate": "2026-12-05",
       "isNew": false
     },
     {
@@ -559182,6 +559344,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261203",
       "regDate": "2026-12-03",
       "isNew": false
+    },
+    {
+      "id": "121631-sale-2666708079",
+      "articleNo": "2666708079",
+      "tradeType": "sale",
+      "dong": "106동",
+      "floor": "중/36",
+      "price": 47000,
+      "priceText": "4억 7,000만원",
+      "pyeong": 25,
+      "supplyArea": 82,
+      "exclusiveArea": 59,
+      "type": "82㎡ (전용 59㎡)",
+      "direction": "남동향",
+      "desc": "좋은조건 추천매물 판상형 만족도최고",
+      "tags": [
+        "10년이내",
+        "방세개",
+        "화장실두개",
+        "중층"
+      ],
+      "agency": "프로공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "121631-sale-2665227707",
@@ -559311,58 +559500,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261203",
       "regDate": "2026-12-03",
-      "isNew": false
-    },
-    {
-      "id": "121631-sale-2664257676",
-      "articleNo": "2664257676",
-      "tradeType": "sale",
-      "dong": "106동",
-      "floor": "13/36",
-      "price": 47000,
-      "priceText": "4억 7,000만원",
-      "pyeong": 25,
-      "supplyArea": 81,
-      "exclusiveArea": 59,
-      "type": "81㎡ (전용 59㎡)",
-      "direction": "남서향",
-      "desc": "급매. 빠른입주 가능. 시스템에어컨4대. 금정산 사이뷰",
-      "tags": [
-        "10년이내",
-        "급매",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "개미부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261126",
-      "regDate": "2026-11-26",
-      "isNew": false
-    },
-    {
-      "id": "121631-sale-2664257508",
-      "articleNo": "2664257508",
-      "tradeType": "sale",
-      "dong": "106동",
-      "floor": "13/36",
-      "price": 47000,
-      "priceText": "4억 7,000만원",
-      "pyeong": 25,
-      "supplyArea": 82,
-      "exclusiveArea": 59,
-      "type": "82㎡ (전용 59㎡)",
-      "direction": "남동향",
-      "desc": "착한가격. 빠른입주 가능. 시스템에어컨. 중문",
-      "tags": [
-        "10년이내",
-        "방세개",
-        "화장실두개",
-        "중층"
-      ],
-      "agency": "개미부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261126",
-      "regDate": "2026-11-26",
       "isNew": false
     },
     {
@@ -559990,32 +560127,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "121631-sale-2664043010",
-      "articleNo": "2664043010",
-      "tradeType": "sale",
-      "dong": "106동",
-      "floor": "중/36",
-      "price": 48500,
-      "priceText": "4억 8,500만원",
-      "pyeong": 25,
-      "supplyArea": 82,
-      "exclusiveArea": 59,
-      "type": "82㎡ (전용 59㎡)",
-      "direction": "남동향",
-      "desc": "인기많은 판상형구조, 환기,생활편리,시스템에어컨2대,이사협의",
-      "tags": [
-        "10년이내",
-        "방세개",
-        "화장실두개",
-        "중층"
-      ],
-      "agency": "SK3차예스부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261125",
-      "regDate": "2026-11-25",
-      "isNew": false
-    },
-    {
       "id": "121631-sale-2665783745",
       "articleNo": "2665783745",
       "tradeType": "sale",
@@ -560458,6 +560569,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "121631-sale-2666709986",
+      "articleNo": "2666709986",
+      "tradeType": "sale",
+      "dong": "107동",
+      "floor": "29/39",
+      "price": 52000,
+      "priceText": "5억 2,000만원",
+      "pyeong": 30,
+      "supplyArea": 100,
+      "exclusiveArea": 74,
+      "type": "100㎡ (전용 74㎡)",
+      "direction": "남동향",
+      "desc": "시템에어컨 4대. 중문. 각종  편의시설 인접",
+      "tags": [
+        "10년이내",
+        "방세개",
+        "화장실두개",
+        "고층"
+      ],
+      "agency": "개미부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "121631-sale-2666627272",
       "articleNo": "2666627272",
       "tradeType": "sale",
@@ -560689,32 +560827,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261203",
       "regDate": "2026-12-03",
-      "isNew": false
-    },
-    {
-      "id": "121631-sale-2665517913",
-      "articleNo": "2665517913",
-      "tradeType": "sale",
-      "dong": "107동",
-      "floor": "29/39",
-      "price": 52000,
-      "priceText": "5억 2,000만원",
-      "pyeong": 30,
-      "supplyArea": 100,
-      "exclusiveArea": 74,
-      "type": "100㎡ (전용 74㎡)",
-      "direction": "남동향",
-      "desc": "시템에어컨 4대. 중문. 각종  편의시설 인접",
-      "tags": [
-        "10년이내",
-        "방세개",
-        "화장실두개",
-        "고층"
-      ],
-      "agency": "개미부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261202",
-      "regDate": "2026-12-02",
       "isNew": false
     },
     {
@@ -566184,58 +566296,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "123223-jeonse-2665831177",
-      "articleNo": "2665831177",
-      "tradeType": "jeonse",
-      "dong": "201동",
-      "floor": "고/35",
-      "price": 43000,
-      "priceText": "4억 3,000만원",
-      "pyeong": 26,
-      "supplyArea": 85,
-      "exclusiveArea": 59,
-      "type": "85㎡ (전용 59㎡)",
-      "direction": "남향",
-      "desc": "모든.  59A   풀옵션   트임좋은 고층뷰  주차좋음   진출입편리",
-      "tags": [
-        "10년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "래미안모든부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261203",
-      "regDate": "2026-12-03",
-      "isNew": false
-    },
-    {
-      "id": "123223-jeonse-2665768198",
-      "articleNo": "2665768198",
-      "tradeType": "jeonse",
-      "dong": "201동",
-      "floor": "고/35",
-      "price": 43000,
-      "priceText": "4억 3,000만원",
-      "pyeong": 26,
-      "supplyArea": 85,
-      "exclusiveArea": 59,
-      "type": "85㎡ (전용 59㎡)",
-      "direction": "남향",
-      "desc": "모든59A 조율가 1월이사협의  풀옵션 뻥뚫린스카이뷰 신혼부부강추 깨끗",
-      "tags": [
-        "10년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "모든래미안부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261203",
-      "regDate": "2026-12-03",
-      "isNew": false
-    },
-    {
       "id": "123223-jeonse-2665527183",
       "articleNo": "2665527183",
       "tradeType": "jeonse",
@@ -566624,6 +566684,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261123",
       "regDate": "2026-11-23",
       "isNew": false
+    },
+    {
+      "id": "123223-jeonse-2666687450",
+      "articleNo": "2666687450",
+      "tradeType": "jeonse",
+      "dong": "105동",
+      "floor": "저/20",
+      "price": 53000,
+      "priceText": "5억 3,000만원",
+      "pyeong": 34,
+      "supplyArea": 112,
+      "exclusiveArea": 84,
+      "type": "112㎡ (전용 84㎡)",
+      "direction": "남향",
+      "desc": "34A. 주차여유로운 평지동. 높은저층의 완전 뻥뷰. 옵션다양. 절충",
+      "tags": [
+        "10년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "비젼래미안공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "123223-jeonse-2666637520",
@@ -567871,8 +567958,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "123223-jeonse-2666552070",
@@ -568159,33 +568245,6 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261130",
       "regDate": "2026-11-30",
       "isNew": false
-    },
-    {
-      "id": "123223-jeonse-2664562640",
-      "articleNo": "2664562640",
-      "tradeType": "jeonse",
-      "dong": "104동",
-      "floor": "저/25",
-      "price": 55000,
-      "priceText": "5억 5,000만원",
-      "pyeong": 34,
-      "supplyArea": 112,
-      "exclusiveArea": 84,
-      "type": "112㎡ (전용 84㎡)",
-      "direction": "남향",
-      "desc": "84A,판상형,안정감있는저층.공원뷰,주차편리",
-      "tags": [
-        "10년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "114단지내공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261128",
-      "regDate": "2026-11-28",
-      "isNew": false,
-      "isBrandNew": true
     },
     {
       "id": "123223-sale-2666621178",
@@ -569537,8 +569596,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "123223-sale-2664649289",
@@ -570815,6 +570873,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "123223-sale-2666677331",
+      "articleNo": "2666677331",
+      "tradeType": "sale",
+      "dong": "208동",
+      "floor": "16/35",
+      "price": 163000,
+      "priceText": "16억 3,000만원",
+      "pyeong": 44,
+      "supplyArea": 145,
+      "exclusiveArea": 114,
+      "type": "145㎡ (전용 114㎡)",
+      "direction": "남향",
+      "desc": "未來眼 44형. 개 방 감 좋 은. 정 원 뷰 .주차편리. 온 샘 초",
+      "tags": [
+        "10년이내",
+        "대단지",
+        "대형평수",
+        "방네개이상"
+      ],
+      "agency": "미래안부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "123223-sale-2666542656",
       "articleNo": "2666542656",
       "tradeType": "sale",
@@ -571644,8 +571729,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "123223-sale-2666581502",
@@ -571802,32 +571886,6 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261201",
       "regDate": "2026-12-01",
       "isNew": false
-    },
-    {
-      "id": "123223-sale-2665029223",
-      "articleNo": "2665029223",
-      "tradeType": "sale",
-      "dong": "208동",
-      "floor": "35/35",
-      "price": 177000,
-      "priceText": "17억 7,000만원",
-      "pyeong": 44,
-      "supplyArea": 145,
-      "exclusiveArea": 114,
-      "type": "145㎡ (전용 114㎡)",
-      "direction": "남향",
-      "desc": "44 판상형 구조. 시원한 고층 조망. 4베이 구조 수납공간 多. 풀옵션",
-      "tags": [
-        "10년이내",
-        "대단지",
-        "대형평수",
-        "탑층"
-      ],
-      "agency": "복드림부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261130",
-      "regDate": "2026-11-30",
-      "isNew": false
     }
   ],
   "123443": [
@@ -571962,6 +572020,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "123443-jeonse-2666662197",
+      "articleNo": "2666662197",
+      "tradeType": "jeonse",
+      "dong": "103동",
+      "floor": "3/49",
+      "price": 44000,
+      "priceText": "4억 4,000만원",
+      "pyeong": 36,
+      "supplyArea": 118,
+      "exclusiveArea": 84,
+      "type": "118㎡ (전용 84㎡)",
+      "direction": "남동향",
+      "desc": "귀한전세  역세권 명륜역 편리한생활권 에어컨설치예정",
+      "tags": [
+        "4년이내",
+        "방세개",
+        "화장실두개",
+        "세대당1대"
+      ],
+      "agency": "대원하나부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "123443-jeonse-2666656688",
       "articleNo": "2666656688",
       "tradeType": "jeonse",
@@ -571985,8 +572070,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "123443-jeonse-2666128083",
@@ -572194,8 +572278,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "123443-jeonse-2666401839",
@@ -572692,6 +572775,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "123443-sale-2666676718",
+      "articleNo": "2666676718",
+      "tradeType": "sale",
+      "dong": "103동",
+      "floor": "3/49",
+      "price": 54000,
+      "priceText": "5억 4,000만원",
+      "pyeong": 36,
+      "supplyArea": 118,
+      "exclusiveArea": 84,
+      "type": "118㎡ (전용 84㎡)",
+      "direction": "남동향",
+      "desc": "빠른입주가능, 개방감 좋은타입, 역세권 명륜역, 가격협의가능",
+      "tags": [
+        "4년이내",
+        "방세개",
+        "화장실두개",
+        "세대당1대"
+      ],
+      "agency": "더샵제일공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "123443-sale-2666631092",
       "articleNo": "2666631092",
       "tradeType": "sale",
@@ -572715,8 +572825,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "123443-sale-2665524430",
@@ -573366,8 +573475,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "123443-sale-2666546681",
@@ -574225,32 +574333,6 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": false
-    },
-    {
-      "id": "123443-sale-2665660103",
-      "articleNo": "2665660103",
-      "tradeType": "sale",
-      "dong": "103동",
-      "floor": "11/49",
-      "price": 68000,
-      "priceText": "6억 8,000만원",
-      "pyeong": 31,
-      "supplyArea": 103,
-      "exclusiveArea": 74,
-      "type": "103㎡ (전용 74㎡)",
-      "direction": "남동향",
-      "desc": "세안고 매매, 풀에어컨등 옵션 다수,  가격절충가능",
-      "tags": [
-        "4년이내",
-        "방세개",
-        "화장실두개",
-        "세대당1대"
-      ],
-      "agency": "동래더샵부동산중개사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261203",
-      "regDate": "2026-12-03",
       "isNew": false
     }
   ],
@@ -600563,8 +600645,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "127894-jeonse-2664683044",
@@ -601890,8 +601971,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "127894-sale-2666594074",
@@ -617025,8 +617105,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666625785",
@@ -617913,6 +617992,60 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "136343-jeonse-2666699352",
+      "articleNo": "2666699352",
+      "tradeType": "jeonse",
+      "dong": "402동",
+      "floor": "고/29",
+      "price": 40000,
+      "priceText": "4억원",
+      "pyeong": 25,
+      "supplyArea": 81,
+      "exclusiveArea": 59,
+      "type": "81㎡ (전용 59㎡)",
+      "direction": "남서향",
+      "desc": "24A. 화지산 초록뷰가 매력적인 세대간섭 없는 힐링 가득한 집.",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "부동산이음공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
+      "id": "136343-jeonse-2666679984",
+      "articleNo": "2666679984",
+      "tradeType": "jeonse",
+      "dong": "402동",
+      "floor": "고/29",
+      "price": 40000,
+      "priceText": "4억원",
+      "pyeong": 25,
+      "supplyArea": 81,
+      "exclusiveArea": 59,
+      "type": "81㎡ (전용 59㎡)",
+      "direction": "남동향",
+      "desc": "802.신혼부부추천 개방감좋은 시원한거실뷰 에어컨4대등 풀옵션",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "레이802공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "136343-jeonse-2666669110",
       "articleNo": "2666669110",
       "tradeType": "jeonse",
@@ -617936,8 +618069,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666634107",
@@ -617960,58 +618092,6 @@ const REAL_BUSAN_ARTICLES = {
         "화장실두개"
       ],
       "agency": "래미안카운티공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261208",
-      "regDate": "2026-12-08",
-      "isNew": true
-    },
-    {
-      "id": "136343-jeonse-2666623683",
-      "articleNo": "2666623683",
-      "tradeType": "jeonse",
-      "dong": "402동",
-      "floor": "고/29",
-      "price": 40000,
-      "priceText": "4억원",
-      "pyeong": 25,
-      "supplyArea": 81,
-      "exclusiveArea": 59,
-      "type": "81㎡ (전용 59㎡)",
-      "direction": "남서향",
-      "desc": "귀한전세 신혼부부추천 확트인뷰 햇살가득 에어컨4대 중문 식세기  인덕션",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "중앙부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261208",
-      "regDate": "2026-12-08",
-      "isNew": true
-    },
-    {
-      "id": "136343-jeonse-2666613562",
-      "articleNo": "2666613562",
-      "tradeType": "jeonse",
-      "dong": "402동",
-      "floor": "고/29",
-      "price": 40000,
-      "priceText": "4억원",
-      "pyeong": 25,
-      "supplyArea": 81,
-      "exclusiveArea": 59,
-      "type": "81㎡ (전용 59㎡)",
-      "direction": "남동향",
-      "desc": "탁 트인 산 조망 뻥뷰 귀한 전세, 풀에어컨 인덕션 식기세척기 중문",
-      "tags": [
-        "4년이내",
-        "융자금없는",
-        "대단지",
-        "방세개"
-      ],
-      "agency": "레이조아공인중개사",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
@@ -618041,8 +618121,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666672977",
@@ -618068,8 +618147,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666635323",
@@ -618462,6 +618540,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "136343-jeonse-2666719790",
+      "articleNo": "2666719790",
+      "tradeType": "jeonse",
+      "dong": "403동",
+      "floor": "중/29",
+      "price": 58000,
+      "priceText": "5억 8,000만원",
+      "pyeong": 34,
+      "supplyArea": 113,
+      "exclusiveArea": 84,
+      "type": "113㎡ (전용 84㎡)",
+      "direction": "남서향",
+      "desc": "34전세.화지산뷰.풀옵션.빠른입주가",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "명당(明堂)공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "136343-jeonse-2666671478",
       "articleNo": "2666671478",
       "tradeType": "jeonse",
@@ -618485,8 +618590,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666669042",
@@ -618512,8 +618616,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666626332",
@@ -619556,30 +619659,31 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "136343-jeonse-2662942579",
-      "articleNo": "2662942579",
+      "id": "136343-jeonse-2666715860",
+      "articleNo": "2666715860",
       "tradeType": "jeonse",
-      "dong": "403동",
-      "floor": "중/29",
-      "price": 58000,
-      "priceText": "5억 8,000만원",
-      "pyeong": 34,
-      "supplyArea": 113,
-      "exclusiveArea": 84,
-      "type": "113㎡ (전용 84㎡)",
-      "direction": "남서향",
-      "desc": "탁트인 조망,풀에어컨,붙박이장,중문등  주인거주로 깨끗하게 관리된집.협의",
+      "dong": "202동",
+      "floor": "고/35",
+      "price": 88000,
+      "priceText": "8억 8,000만원",
+      "pyeong": 41,
+      "supplyArea": 136,
+      "exclusiveArea": 101,
+      "type": "136㎡ (전용 101㎡)",
+      "direction": "남동향",
+      "desc": "101B 초역세권 막힘 없는 고층 시티뷰 AC6대 중문 인덕션 완벽풀옵션",
       "tags": [
         "4년이내",
+        "융자금없는",
         "대단지",
-        "방세개",
-        "화장실두개"
+        "대형평수"
       ],
-      "agency": "썬공인중개사사무소",
+      "agency": "안심부동산중개사무소",
       "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261119",
-      "regDate": "2026-11-19",
-      "isNew": false
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "136343-jeonse-2666682364",
@@ -619602,6 +619706,32 @@ const REAL_BUSAN_ARTICLES = {
         "방네개이상"
       ],
       "agency": "레이조아공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true
+    },
+    {
+      "id": "136343-jeonse-2666670988",
+      "articleNo": "2666670988",
+      "tradeType": "jeonse",
+      "dong": "202동",
+      "floor": "고/35",
+      "price": 88000,
+      "priceText": "8억 8,000만원",
+      "pyeong": 41,
+      "supplyArea": 136,
+      "exclusiveArea": 101,
+      "type": "136㎡ (전용 101㎡)",
+      "direction": "남동향",
+      "desc": "입구 로얄동 탁트인 고층뷰 방4 에6 중문 등 조합풀옵션 절충가능",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "대형평수",
+        "방네개이상"
+      ],
+      "agency": "베스트공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
@@ -619632,8 +619762,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666651887",
@@ -619659,8 +619788,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666626625",
@@ -620261,30 +620389,31 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "136343-jeonse-2661547834",
-      "articleNo": "2661547834",
+      "id": "136343-jeonse-2666702100",
+      "articleNo": "2666702100",
       "tradeType": "jeonse",
-      "dong": "202동",
-      "floor": "고/35",
-      "price": 88000,
-      "priceText": "8억 8,000만원",
+      "dong": "203동",
+      "floor": "중/35",
+      "price": 90000,
+      "priceText": "9억원",
       "pyeong": 41,
       "supplyArea": 136,
       "exclusiveArea": 101,
       "type": "136㎡ (전용 101㎡)",
       "direction": "남동향",
-      "desc": "101B 초역세권 막힘 없는 고층 시티뷰 AC6대 중문 인덕션 완벽풀옵션",
+      "desc": "조합 풀옵션,대면형 주방구조,개방감과 일조 만족,역세권,생활동선 편리",
       "tags": [
         "4년이내",
         "융자금없는",
         "대단지",
         "대형평수"
       ],
-      "agency": "안심부동산중개사무소",
+      "agency": "래미안카운티공인중개사사무소",
       "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261113",
-      "regDate": "2026-11-13",
-      "isNew": false
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "136343-jeonse-2666666233",
@@ -620310,8 +620439,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666651739",
@@ -620337,8 +620465,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666645078",
@@ -620364,8 +620491,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-jeonse-2666596312",
@@ -620570,60 +620696,6 @@ const REAL_BUSAN_ARTICLES = {
         "방네개이상"
       ],
       "agency": "레이802공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261208",
-      "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
-    },
-    {
-      "id": "136343-jeonse-2666669130",
-      "articleNo": "2666669130",
-      "tradeType": "jeonse",
-      "dong": "204동",
-      "floor": "고/35",
-      "price": 105000,
-      "priceText": "10억 5,000만원",
-      "pyeong": 46,
-      "supplyArea": 153,
-      "exclusiveArea": 114,
-      "type": "153㎡ (전용 114㎡)",
-      "direction": "남동향",
-      "desc": "방4 환상시티뷰 특급매물 풀시스템에어컨 특급풀옵션 입주협의 창신초학군",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "급매",
-        "대형평수"
-      ],
-      "agency": "양지공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261208",
-      "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
-    },
-    {
-      "id": "136343-jeonse-2666636706",
-      "articleNo": "2666636706",
-      "tradeType": "jeonse",
-      "dong": "204동",
-      "floor": "고/35",
-      "price": 105000,
-      "priceText": "10억 5,000만원",
-      "pyeong": 46,
-      "supplyArea": 153,
-      "exclusiveArea": 114,
-      "type": "153㎡ (전용 114㎡)",
-      "direction": "남동향",
-      "desc": "46, 찾기 힘든 대형평형 고층 전세, 압도적인 뻥뷰 영구 조망권",
-      "tags": [
-        "4년이내",
-        "융자금없는",
-        "대단지",
-        "대형평수"
-      ],
-      "agency": "레이조아공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
@@ -620965,8 +621037,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-sale-2666656733",
@@ -620992,8 +621063,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-sale-2666655248",
@@ -621019,8 +621089,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-sale-2666611330",
@@ -621696,8 +621765,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-sale-2666610749",
@@ -622870,6 +622938,33 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "136343-sale-2666680996",
+      "articleNo": "2666680996",
+      "tradeType": "sale",
+      "dong": "404동",
+      "floor": "저/28",
+      "price": 79000,
+      "priceText": "7억 9,000만원",
+      "pyeong": 34,
+      "supplyArea": 113,
+      "exclusiveArea": 84,
+      "type": "113㎡ (전용 84㎡)",
+      "direction": "남동향",
+      "desc": "최저가매물 가성비최고매물 확 트인뷰 에어컨4대",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "중앙부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "136343-sale-2666667446",
       "articleNo": "2666667446",
       "tradeType": "sale",
@@ -622893,8 +622988,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-sale-2666666785",
@@ -622920,8 +623014,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "136343-sale-2666630075",
@@ -623204,32 +623297,6 @@ const REAL_BUSAN_ARTICLES = {
         "방세개"
       ],
       "agency": "래미안카운티공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261205",
-      "regDate": "2026-12-05",
-      "isNew": false
-    },
-    {
-      "id": "136343-sale-2666107626",
-      "articleNo": "2666107626",
-      "tradeType": "sale",
-      "dong": "404동",
-      "floor": "저/28",
-      "price": 79000,
-      "priceText": "7억 9,000만원",
-      "pyeong": 34,
-      "supplyArea": 113,
-      "exclusiveArea": 84,
-      "type": "113㎡ (전용 84㎡)",
-      "direction": "남동향",
-      "desc": "현싯점 동일 평형 최저가 매물, 갭투자와 실거주 모두   최고 가성비",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "레이조아공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261205",
       "regDate": "2026-12-05",
@@ -631641,8 +631708,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2666652906",
@@ -631668,8 +631734,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2665205295",
@@ -632241,8 +632306,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261112",
       "regDate": "2026-11-12",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2664766174",
@@ -632268,8 +632332,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261130",
       "regDate": "2026-11-30",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2663792226",
@@ -632321,8 +632384,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2666687539",
@@ -632348,8 +632410,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2666681107",
@@ -632375,8 +632436,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2666679380",
@@ -632402,8 +632462,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2666667985",
@@ -632429,8 +632488,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2666664465",
@@ -632456,8 +632514,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2666658297",
@@ -632483,8 +632540,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2666653968",
@@ -632510,8 +632566,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-jeonse-2666639424",
@@ -632953,8 +633008,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261207",
       "regDate": "2026-12-07",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2666351382",
@@ -633500,8 +633554,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261204",
       "regDate": "2026-12-04",
-      "isNew": false,
-      "isBrandNew": true
+      "isNew": false
     },
     {
       "id": "146548-jeonse-2665951649",
@@ -635139,8 +635192,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-sale-2666672064",
@@ -635166,8 +635218,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-sale-2666513721",
@@ -635453,8 +635504,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-sale-2665163867",
@@ -636263,6 +636313,60 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
+      "id": "146548-sale-2666698496",
+      "articleNo": "2666698496",
+      "tradeType": "sale",
+      "dong": "101동",
+      "floor": "3/27",
+      "price": 89000,
+      "priceText": "8억 9,000만원",
+      "pyeong": 31,
+      "supplyArea": 102,
+      "exclusiveArea": 72,
+      "type": "102㎡ (전용 72㎡)",
+      "direction": "남동향",
+      "desc": "30,수납좋은판상,예쁜정원뷰,진출입편리동,AC4대,통풍,채광좋은집",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "래미안꿀단지공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
+      "id": "146548-sale-2666687302",
+      "articleNo": "2666687302",
+      "tradeType": "sale",
+      "dong": "101동",
+      "floor": "3/27",
+      "price": 89000,
+      "priceText": "8억 9,000만원",
+      "pyeong": 31,
+      "supplyArea": 102,
+      "exclusiveArea": 72,
+      "type": "102㎡ (전용 72㎡)",
+      "direction": "남동향",
+      "desc": "1.아늑한 단지 조망 2.막힘없어 햇살 가득한 집 3.입구동 편리",
+      "tags": [
+        "4년이내",
+        "대단지",
+        "방세개",
+        "화장실두개"
+      ],
+      "agency": "래미안포레공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
+    },
+    {
       "id": "146548-sale-2666669799",
       "articleNo": "2666669799",
       "tradeType": "sale",
@@ -636286,8 +636390,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-sale-2666630141",
@@ -636394,58 +636497,6 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "146548-sale-2666181340",
-      "articleNo": "2666181340",
-      "tradeType": "sale",
-      "dong": "101동",
-      "floor": "3/27",
-      "price": 89000,
-      "priceText": "8억 9,000만원",
-      "pyeong": 31,
-      "supplyArea": 102,
-      "exclusiveArea": 72,
-      "type": "102㎡ (전용 72㎡)",
-      "direction": "남동향",
-      "desc": "밝고 햇빛 짱짱함, 정원뷰가 아주 예쁜집, 선호하는 판상형",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "금손래미안(010-9287-4502)공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261205",
-      "regDate": "2026-12-05",
-      "isNew": false
-    },
-    {
-      "id": "146548-sale-2666141205",
-      "articleNo": "2666141205",
-      "tradeType": "sale",
-      "dong": "101동",
-      "floor": "3/27",
-      "price": 89000,
-      "priceText": "8억 9,000만원",
-      "pyeong": 31,
-      "supplyArea": 102,
-      "exclusiveArea": 72,
-      "type": "102㎡ (전용 72㎡)",
-      "direction": "남동향",
-      "desc": "30신축래미안. AC4 I 젤 앞동 I 실거주투자 모두 추천 I",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "방세개",
-        "화장실두개"
-      ],
-      "agency": "뉴화림T555-9982부동산공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261205",
-      "regDate": "2026-12-05",
-      "isNew": false
-    },
-    {
       "id": "146548-sale-2666685994",
       "articleNo": "2666685994",
       "tradeType": "sale",
@@ -636469,8 +636520,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-sale-2666513795",
@@ -636601,6 +636651,33 @@ const REAL_BUSAN_ARTICLES = {
       "confirmYmd": "20261202",
       "regDate": "2026-12-02",
       "isNew": false
+    },
+    {
+      "id": "146548-sale-2666711113",
+      "articleNo": "2666711113",
+      "tradeType": "sale",
+      "dong": "110동",
+      "floor": "저/30",
+      "price": 148000,
+      "priceText": "14억 8,000만원",
+      "pyeong": 46,
+      "supplyArea": 151,
+      "exclusiveArea": 115,
+      "type": "151㎡ (전용 115㎡)",
+      "direction": "남서향",
+      "desc": "I 46 나의 정원같은 금정산 숲뷰 I 개방감 굿 I 입주협의 가능",
+      "tags": [
+        "4년이내",
+        "마당",
+        "대단지",
+        "대형평수"
+      ],
+      "agency": "온천장부동산공인중개사사무소",
+      "agencyPhone": "051-555-8949",
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "146548-sale-2665280258",
@@ -636941,30 +637018,31 @@ const REAL_BUSAN_ARTICLES = {
       "isNew": false
     },
     {
-      "id": "146548-sale-2660744023",
-      "articleNo": "2660744023",
+      "id": "146548-sale-2666701459",
+      "articleNo": "2666701459",
       "tradeType": "sale",
-      "dong": "110동",
-      "floor": "저/30",
-      "price": 148000,
-      "priceText": "14억 8,000만원",
+      "dong": "214동",
+      "floor": "12/32",
+      "price": 149500,
+      "priceText": "14억 9,500만원",
       "pyeong": 46,
       "supplyArea": 151,
       "exclusiveArea": 115,
       "type": "151㎡ (전용 115㎡)",
       "direction": "남서향",
-      "desc": "I 46 나의 정원같은 금정산 숲뷰 I 개방감 굿 I 입주협의 가능",
+      "desc": "S세인 46매매 엘베2대라인 안방확장 조합원풀옵션 커뮤니티 수영장",
       "tags": [
         "4년이내",
-        "마당",
         "대단지",
-        "대형평수"
+        "대형평수",
+        "방네개이상"
       ],
-      "agency": "온천장부동산공인중개사사무소",
+      "agency": "세인공인중개사사무소",
       "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261109",
-      "regDate": "2026-11-09",
-      "isNew": false
+      "confirmYmd": "20261208",
+      "regDate": "2026-12-08",
+      "isNew": true,
+      "isBrandNew": true
     },
     {
       "id": "146548-sale-2666384453",
@@ -637380,8 +637458,7 @@ const REAL_BUSAN_ARTICLES = {
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261208",
       "regDate": "2026-12-08",
-      "isNew": true,
-      "isBrandNew": true
+      "isNew": true
     },
     {
       "id": "146548-sale-2665225216",
@@ -637456,32 +637533,6 @@ const REAL_BUSAN_ARTICLES = {
         "방네개이상"
       ],
       "agency": "뉴화림(555-3777)공인중개사사무소",
-      "agencyPhone": "051-555-8949",
-      "confirmYmd": "20261127",
-      "regDate": "2026-11-27",
-      "isNew": false
-    },
-    {
-      "id": "146548-sale-2664504477",
-      "articleNo": "2664504477",
-      "tradeType": "sale",
-      "dong": "214동",
-      "floor": "12/32",
-      "price": 149500,
-      "priceText": "14억 9,500만원",
-      "pyeong": 46,
-      "supplyArea": 151,
-      "exclusiveArea": 115,
-      "type": "151㎡ (전용 115㎡)",
-      "direction": "남서향",
-      "desc": "이사날짜 협의, 에어컨 6개, 안방확장, 햇빛 좋은 집",
-      "tags": [
-        "4년이내",
-        "대단지",
-        "대형평수",
-        "방네개이상"
-      ],
-      "agency": "래미안24시부동산공인중개사사무소",
       "agencyPhone": "051-555-8949",
       "confirmYmd": "20261127",
       "regDate": "2026-11-27",
@@ -698423,58 +698474,6 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "123223-jeonse-2665831177",
-        "articleNo": "2665831177",
-        "tradeType": "jeonse",
-        "dong": "201동",
-        "floor": "고/35",
-        "price": 43000,
-        "priceText": "4억 3,000만원",
-        "pyeong": 26,
-        "supplyArea": 85,
-        "exclusiveArea": 59,
-        "type": "85㎡ (전용 59㎡)",
-        "direction": "남향",
-        "desc": "모든.  59A   풀옵션   트임좋은 고층뷰  주차좋음   진출입편리",
-        "tags": [
-          "10년이내",
-          "대단지",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "래미안모든부동산공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261203",
-        "regDate": "2026-12-03",
-        "isNew": false
-      },
-      {
-        "id": "123223-jeonse-2665768198",
-        "articleNo": "2665768198",
-        "tradeType": "jeonse",
-        "dong": "201동",
-        "floor": "고/35",
-        "price": 43000,
-        "priceText": "4억 3,000만원",
-        "pyeong": 26,
-        "supplyArea": 85,
-        "exclusiveArea": 59,
-        "type": "85㎡ (전용 59㎡)",
-        "direction": "남향",
-        "desc": "모든59A 조율가 1월이사협의  풀옵션 뻥뚫린스카이뷰 신혼부부강추 깨끗",
-        "tags": [
-          "10년이내",
-          "대단지",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "모든래미안부동산공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261203",
-        "regDate": "2026-12-03",
-        "isNew": false
-      },
-      {
         "id": "123223-jeonse-2665527183",
         "articleNo": "2665527183",
         "tradeType": "jeonse",
@@ -698863,6 +698862,33 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261123",
         "regDate": "2026-11-23",
         "isNew": false
+      },
+      {
+        "id": "123223-jeonse-2666687450",
+        "articleNo": "2666687450",
+        "tradeType": "jeonse",
+        "dong": "105동",
+        "floor": "저/20",
+        "price": 53000,
+        "priceText": "5억 3,000만원",
+        "pyeong": 34,
+        "supplyArea": 112,
+        "exclusiveArea": 84,
+        "type": "112㎡ (전용 84㎡)",
+        "direction": "남향",
+        "desc": "34A. 주차여유로운 평지동. 높은저층의 완전 뻥뷰. 옵션다양. 절충",
+        "tags": [
+          "10년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "비젼래미안공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
       },
       {
         "id": "123223-jeonse-2666637520",
@@ -700110,8 +700136,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "123223-jeonse-2666552070",
@@ -700398,33 +700423,6 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261130",
         "regDate": "2026-11-30",
         "isNew": false
-      },
-      {
-        "id": "123223-jeonse-2664562640",
-        "articleNo": "2664562640",
-        "tradeType": "jeonse",
-        "dong": "104동",
-        "floor": "저/25",
-        "price": 55000,
-        "priceText": "5억 5,000만원",
-        "pyeong": 34,
-        "supplyArea": 112,
-        "exclusiveArea": 84,
-        "type": "112㎡ (전용 84㎡)",
-        "direction": "남향",
-        "desc": "84A,판상형,안정감있는저층.공원뷰,주차편리",
-        "tags": [
-          "10년이내",
-          "대단지",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "114단지내공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261128",
-        "regDate": "2026-11-28",
-        "isNew": false,
-        "isBrandNew": true
       },
       {
         "id": "123223-sale-2666621178",
@@ -701776,8 +701774,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "123223-sale-2664649289",
@@ -703054,6 +703051,33 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
+        "id": "123223-sale-2666677331",
+        "articleNo": "2666677331",
+        "tradeType": "sale",
+        "dong": "208동",
+        "floor": "16/35",
+        "price": 163000,
+        "priceText": "16억 3,000만원",
+        "pyeong": 44,
+        "supplyArea": 145,
+        "exclusiveArea": 114,
+        "type": "145㎡ (전용 114㎡)",
+        "direction": "남향",
+        "desc": "未來眼 44형. 개 방 감 좋 은. 정 원 뷰 .주차편리. 온 샘 초",
+        "tags": [
+          "10년이내",
+          "대단지",
+          "대형평수",
+          "방네개이상"
+        ],
+        "agency": "미래안부동산공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
         "id": "123223-sale-2666542656",
         "articleNo": "2666542656",
         "tradeType": "sale",
@@ -703883,8 +703907,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "123223-sale-2666581502",
@@ -704041,32 +704064,6 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261201",
         "regDate": "2026-12-01",
         "isNew": false
-      },
-      {
-        "id": "123223-sale-2665029223",
-        "articleNo": "2665029223",
-        "tradeType": "sale",
-        "dong": "208동",
-        "floor": "35/35",
-        "price": 177000,
-        "priceText": "17억 7,000만원",
-        "pyeong": 44,
-        "supplyArea": 145,
-        "exclusiveArea": 114,
-        "type": "145㎡ (전용 114㎡)",
-        "direction": "남향",
-        "desc": "44 판상형 구조. 시원한 고층 조망. 4베이 구조 수납공간 多. 풀옵션",
-        "tags": [
-          "10년이내",
-          "대단지",
-          "대형평수",
-          "탑층"
-        ],
-        "agency": "복드림부동산공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261130",
-        "regDate": "2026-11-30",
-        "isNew": false
       }
     ]
   },
@@ -704137,8 +704134,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666625785",
@@ -705025,6 +705021,60 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
+        "id": "136343-jeonse-2666699352",
+        "articleNo": "2666699352",
+        "tradeType": "jeonse",
+        "dong": "402동",
+        "floor": "고/29",
+        "price": 40000,
+        "priceText": "4억원",
+        "pyeong": 25,
+        "supplyArea": 81,
+        "exclusiveArea": 59,
+        "type": "81㎡ (전용 59㎡)",
+        "direction": "남서향",
+        "desc": "24A. 화지산 초록뷰가 매력적인 세대간섭 없는 힐링 가득한 집.",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "부동산이음공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
+        "id": "136343-jeonse-2666679984",
+        "articleNo": "2666679984",
+        "tradeType": "jeonse",
+        "dong": "402동",
+        "floor": "고/29",
+        "price": 40000,
+        "priceText": "4억원",
+        "pyeong": 25,
+        "supplyArea": 81,
+        "exclusiveArea": 59,
+        "type": "81㎡ (전용 59㎡)",
+        "direction": "남동향",
+        "desc": "802.신혼부부추천 개방감좋은 시원한거실뷰 에어컨4대등 풀옵션",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "레이802공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
         "id": "136343-jeonse-2666669110",
         "articleNo": "2666669110",
         "tradeType": "jeonse",
@@ -705048,8 +705098,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666634107",
@@ -705072,58 +705121,6 @@ const DEFAULT_COMPLEXES = [
           "화장실두개"
         ],
         "agency": "래미안카운티공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261208",
-        "regDate": "2026-12-08",
-        "isNew": true
-      },
-      {
-        "id": "136343-jeonse-2666623683",
-        "articleNo": "2666623683",
-        "tradeType": "jeonse",
-        "dong": "402동",
-        "floor": "고/29",
-        "price": 40000,
-        "priceText": "4억원",
-        "pyeong": 25,
-        "supplyArea": 81,
-        "exclusiveArea": 59,
-        "type": "81㎡ (전용 59㎡)",
-        "direction": "남서향",
-        "desc": "귀한전세 신혼부부추천 확트인뷰 햇살가득 에어컨4대 중문 식세기  인덕션",
-        "tags": [
-          "4년이내",
-          "대단지",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "중앙부동산공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261208",
-        "regDate": "2026-12-08",
-        "isNew": true
-      },
-      {
-        "id": "136343-jeonse-2666613562",
-        "articleNo": "2666613562",
-        "tradeType": "jeonse",
-        "dong": "402동",
-        "floor": "고/29",
-        "price": 40000,
-        "priceText": "4억원",
-        "pyeong": 25,
-        "supplyArea": 81,
-        "exclusiveArea": 59,
-        "type": "81㎡ (전용 59㎡)",
-        "direction": "남동향",
-        "desc": "탁 트인 산 조망 뻥뷰 귀한 전세, 풀에어컨 인덕션 식기세척기 중문",
-        "tags": [
-          "4년이내",
-          "융자금없는",
-          "대단지",
-          "방세개"
-        ],
-        "agency": "레이조아공인중개사",
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
@@ -705153,8 +705150,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666672977",
@@ -705180,8 +705176,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666635323",
@@ -705574,6 +705569,33 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
+        "id": "136343-jeonse-2666719790",
+        "articleNo": "2666719790",
+        "tradeType": "jeonse",
+        "dong": "403동",
+        "floor": "중/29",
+        "price": 58000,
+        "priceText": "5억 8,000만원",
+        "pyeong": 34,
+        "supplyArea": 113,
+        "exclusiveArea": 84,
+        "type": "113㎡ (전용 84㎡)",
+        "direction": "남서향",
+        "desc": "34전세.화지산뷰.풀옵션.빠른입주가",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "명당(明堂)공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
         "id": "136343-jeonse-2666671478",
         "articleNo": "2666671478",
         "tradeType": "jeonse",
@@ -705597,8 +705619,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666669042",
@@ -705624,8 +705645,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666626332",
@@ -706668,30 +706688,31 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "136343-jeonse-2662942579",
-        "articleNo": "2662942579",
+        "id": "136343-jeonse-2666715860",
+        "articleNo": "2666715860",
         "tradeType": "jeonse",
-        "dong": "403동",
-        "floor": "중/29",
-        "price": 58000,
-        "priceText": "5억 8,000만원",
-        "pyeong": 34,
-        "supplyArea": 113,
-        "exclusiveArea": 84,
-        "type": "113㎡ (전용 84㎡)",
-        "direction": "남서향",
-        "desc": "탁트인 조망,풀에어컨,붙박이장,중문등  주인거주로 깨끗하게 관리된집.협의",
+        "dong": "202동",
+        "floor": "고/35",
+        "price": 88000,
+        "priceText": "8억 8,000만원",
+        "pyeong": 41,
+        "supplyArea": 136,
+        "exclusiveArea": 101,
+        "type": "136㎡ (전용 101㎡)",
+        "direction": "남동향",
+        "desc": "101B 초역세권 막힘 없는 고층 시티뷰 AC6대 중문 인덕션 완벽풀옵션",
         "tags": [
           "4년이내",
+          "융자금없는",
           "대단지",
-          "방세개",
-          "화장실두개"
+          "대형평수"
         ],
-        "agency": "썬공인중개사사무소",
+        "agency": "안심부동산중개사무소",
         "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261119",
-        "regDate": "2026-11-19",
-        "isNew": false
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
       },
       {
         "id": "136343-jeonse-2666682364",
@@ -706714,6 +706735,32 @@ const DEFAULT_COMPLEXES = [
           "방네개이상"
         ],
         "agency": "레이조아공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true
+      },
+      {
+        "id": "136343-jeonse-2666670988",
+        "articleNo": "2666670988",
+        "tradeType": "jeonse",
+        "dong": "202동",
+        "floor": "고/35",
+        "price": 88000,
+        "priceText": "8억 8,000만원",
+        "pyeong": 41,
+        "supplyArea": 136,
+        "exclusiveArea": 101,
+        "type": "136㎡ (전용 101㎡)",
+        "direction": "남동향",
+        "desc": "입구 로얄동 탁트인 고층뷰 방4 에6 중문 등 조합풀옵션 절충가능",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "대형평수",
+          "방네개이상"
+        ],
+        "agency": "베스트공인중개사사무소",
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
@@ -706744,8 +706791,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666651887",
@@ -706771,8 +706817,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666626625",
@@ -707373,30 +707418,31 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "136343-jeonse-2661547834",
-        "articleNo": "2661547834",
+        "id": "136343-jeonse-2666702100",
+        "articleNo": "2666702100",
         "tradeType": "jeonse",
-        "dong": "202동",
-        "floor": "고/35",
-        "price": 88000,
-        "priceText": "8억 8,000만원",
+        "dong": "203동",
+        "floor": "중/35",
+        "price": 90000,
+        "priceText": "9억원",
         "pyeong": 41,
         "supplyArea": 136,
         "exclusiveArea": 101,
         "type": "136㎡ (전용 101㎡)",
         "direction": "남동향",
-        "desc": "101B 초역세권 막힘 없는 고층 시티뷰 AC6대 중문 인덕션 완벽풀옵션",
+        "desc": "조합 풀옵션,대면형 주방구조,개방감과 일조 만족,역세권,생활동선 편리",
         "tags": [
           "4년이내",
           "융자금없는",
           "대단지",
           "대형평수"
         ],
-        "agency": "안심부동산중개사무소",
+        "agency": "래미안카운티공인중개사사무소",
         "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261113",
-        "regDate": "2026-11-13",
-        "isNew": false
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
       },
       {
         "id": "136343-jeonse-2666666233",
@@ -707422,8 +707468,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666651739",
@@ -707449,8 +707494,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666645078",
@@ -707476,8 +707520,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-jeonse-2666596312",
@@ -707682,60 +707725,6 @@ const DEFAULT_COMPLEXES = [
           "방네개이상"
         ],
         "agency": "레이802공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261208",
-        "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
-      },
-      {
-        "id": "136343-jeonse-2666669130",
-        "articleNo": "2666669130",
-        "tradeType": "jeonse",
-        "dong": "204동",
-        "floor": "고/35",
-        "price": 105000,
-        "priceText": "10억 5,000만원",
-        "pyeong": 46,
-        "supplyArea": 153,
-        "exclusiveArea": 114,
-        "type": "153㎡ (전용 114㎡)",
-        "direction": "남동향",
-        "desc": "방4 환상시티뷰 특급매물 풀시스템에어컨 특급풀옵션 입주협의 창신초학군",
-        "tags": [
-          "4년이내",
-          "대단지",
-          "급매",
-          "대형평수"
-        ],
-        "agency": "양지공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261208",
-        "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
-      },
-      {
-        "id": "136343-jeonse-2666636706",
-        "articleNo": "2666636706",
-        "tradeType": "jeonse",
-        "dong": "204동",
-        "floor": "고/35",
-        "price": 105000,
-        "priceText": "10억 5,000만원",
-        "pyeong": 46,
-        "supplyArea": 153,
-        "exclusiveArea": 114,
-        "type": "153㎡ (전용 114㎡)",
-        "direction": "남동향",
-        "desc": "46, 찾기 힘든 대형평형 고층 전세, 압도적인 뻥뷰 영구 조망권",
-        "tags": [
-          "4년이내",
-          "융자금없는",
-          "대단지",
-          "대형평수"
-        ],
-        "agency": "레이조아공인중개사사무소",
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
@@ -708077,8 +708066,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-sale-2666656733",
@@ -708104,8 +708092,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-sale-2666655248",
@@ -708131,8 +708118,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-sale-2666611330",
@@ -708808,8 +708794,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-sale-2666610749",
@@ -709982,6 +709967,33 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
+        "id": "136343-sale-2666680996",
+        "articleNo": "2666680996",
+        "tradeType": "sale",
+        "dong": "404동",
+        "floor": "저/28",
+        "price": 79000,
+        "priceText": "7억 9,000만원",
+        "pyeong": 34,
+        "supplyArea": 113,
+        "exclusiveArea": 84,
+        "type": "113㎡ (전용 84㎡)",
+        "direction": "남동향",
+        "desc": "최저가매물 가성비최고매물 확 트인뷰 에어컨4대",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "중앙부동산공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
         "id": "136343-sale-2666667446",
         "articleNo": "2666667446",
         "tradeType": "sale",
@@ -710005,8 +710017,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-sale-2666666785",
@@ -710032,8 +710043,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "136343-sale-2666630075",
@@ -710316,32 +710326,6 @@ const DEFAULT_COMPLEXES = [
           "방세개"
         ],
         "agency": "래미안카운티공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261205",
-        "regDate": "2026-12-05",
-        "isNew": false
-      },
-      {
-        "id": "136343-sale-2666107626",
-        "articleNo": "2666107626",
-        "tradeType": "sale",
-        "dong": "404동",
-        "floor": "저/28",
-        "price": 79000,
-        "priceText": "7억 9,000만원",
-        "pyeong": 34,
-        "supplyArea": 113,
-        "exclusiveArea": 84,
-        "type": "113㎡ (전용 84㎡)",
-        "direction": "남동향",
-        "desc": "현싯점 동일 평형 최저가 매물, 갭투자와 실거주 모두   최고 가성비",
-        "tags": [
-          "4년이내",
-          "대단지",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "레이조아공인중개사사무소",
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261205",
         "regDate": "2026-12-05",
@@ -711560,8 +711544,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2666652906",
@@ -711587,8 +711570,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2665205295",
@@ -712160,8 +712142,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261112",
         "regDate": "2026-11-12",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2664766174",
@@ -712187,8 +712168,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261130",
         "regDate": "2026-11-30",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2663792226",
@@ -712240,8 +712220,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2666687539",
@@ -712267,8 +712246,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2666681107",
@@ -712294,8 +712272,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2666679380",
@@ -712321,8 +712298,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2666667985",
@@ -712348,8 +712324,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2666664465",
@@ -712375,8 +712350,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2666658297",
@@ -712402,8 +712376,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2666653968",
@@ -712429,8 +712402,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-jeonse-2666639424",
@@ -712872,8 +712844,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261207",
         "regDate": "2026-12-07",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2666351382",
@@ -713419,8 +713390,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": false,
-        "isBrandNew": true
+        "isNew": false
       },
       {
         "id": "146548-jeonse-2665951649",
@@ -715058,8 +715028,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-sale-2666672064",
@@ -715085,8 +715054,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-sale-2666513721",
@@ -715372,8 +715340,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-sale-2665163867",
@@ -716182,6 +716149,60 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
+        "id": "146548-sale-2666698496",
+        "articleNo": "2666698496",
+        "tradeType": "sale",
+        "dong": "101동",
+        "floor": "3/27",
+        "price": 89000,
+        "priceText": "8억 9,000만원",
+        "pyeong": 31,
+        "supplyArea": 102,
+        "exclusiveArea": 72,
+        "type": "102㎡ (전용 72㎡)",
+        "direction": "남동향",
+        "desc": "30,수납좋은판상,예쁜정원뷰,진출입편리동,AC4대,통풍,채광좋은집",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "래미안꿀단지공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
+        "id": "146548-sale-2666687302",
+        "articleNo": "2666687302",
+        "tradeType": "sale",
+        "dong": "101동",
+        "floor": "3/27",
+        "price": 89000,
+        "priceText": "8억 9,000만원",
+        "pyeong": 31,
+        "supplyArea": 102,
+        "exclusiveArea": 72,
+        "type": "102㎡ (전용 72㎡)",
+        "direction": "남동향",
+        "desc": "1.아늑한 단지 조망 2.막힘없어 햇살 가득한 집 3.입구동 편리",
+        "tags": [
+          "4년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "래미안포레공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
         "id": "146548-sale-2666669799",
         "articleNo": "2666669799",
         "tradeType": "sale",
@@ -716205,8 +716226,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-sale-2666630141",
@@ -716313,58 +716333,6 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "146548-sale-2666181340",
-        "articleNo": "2666181340",
-        "tradeType": "sale",
-        "dong": "101동",
-        "floor": "3/27",
-        "price": 89000,
-        "priceText": "8억 9,000만원",
-        "pyeong": 31,
-        "supplyArea": 102,
-        "exclusiveArea": 72,
-        "type": "102㎡ (전용 72㎡)",
-        "direction": "남동향",
-        "desc": "밝고 햇빛 짱짱함, 정원뷰가 아주 예쁜집, 선호하는 판상형",
-        "tags": [
-          "4년이내",
-          "대단지",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "금손래미안(010-9287-4502)공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261205",
-        "regDate": "2026-12-05",
-        "isNew": false
-      },
-      {
-        "id": "146548-sale-2666141205",
-        "articleNo": "2666141205",
-        "tradeType": "sale",
-        "dong": "101동",
-        "floor": "3/27",
-        "price": 89000,
-        "priceText": "8억 9,000만원",
-        "pyeong": 31,
-        "supplyArea": 102,
-        "exclusiveArea": 72,
-        "type": "102㎡ (전용 72㎡)",
-        "direction": "남동향",
-        "desc": "30신축래미안. AC4 I 젤 앞동 I 실거주투자 모두 추천 I",
-        "tags": [
-          "4년이내",
-          "대단지",
-          "방세개",
-          "화장실두개"
-        ],
-        "agency": "뉴화림T555-9982부동산공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261205",
-        "regDate": "2026-12-05",
-        "isNew": false
-      },
-      {
         "id": "146548-sale-2666685994",
         "articleNo": "2666685994",
         "tradeType": "sale",
@@ -716388,8 +716356,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-sale-2666513795",
@@ -716520,6 +716487,33 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261202",
         "regDate": "2026-12-02",
         "isNew": false
+      },
+      {
+        "id": "146548-sale-2666711113",
+        "articleNo": "2666711113",
+        "tradeType": "sale",
+        "dong": "110동",
+        "floor": "저/30",
+        "price": 148000,
+        "priceText": "14억 8,000만원",
+        "pyeong": 46,
+        "supplyArea": 151,
+        "exclusiveArea": 115,
+        "type": "151㎡ (전용 115㎡)",
+        "direction": "남서향",
+        "desc": "I 46 나의 정원같은 금정산 숲뷰 I 개방감 굿 I 입주협의 가능",
+        "tags": [
+          "4년이내",
+          "마당",
+          "대단지",
+          "대형평수"
+        ],
+        "agency": "온천장부동산공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
       },
       {
         "id": "146548-sale-2665280258",
@@ -716860,30 +716854,31 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
-        "id": "146548-sale-2660744023",
-        "articleNo": "2660744023",
+        "id": "146548-sale-2666701459",
+        "articleNo": "2666701459",
         "tradeType": "sale",
-        "dong": "110동",
-        "floor": "저/30",
-        "price": 148000,
-        "priceText": "14억 8,000만원",
+        "dong": "214동",
+        "floor": "12/32",
+        "price": 149500,
+        "priceText": "14억 9,500만원",
         "pyeong": 46,
         "supplyArea": 151,
         "exclusiveArea": 115,
         "type": "151㎡ (전용 115㎡)",
         "direction": "남서향",
-        "desc": "I 46 나의 정원같은 금정산 숲뷰 I 개방감 굿 I 입주협의 가능",
+        "desc": "S세인 46매매 엘베2대라인 안방확장 조합원풀옵션 커뮤니티 수영장",
         "tags": [
           "4년이내",
-          "마당",
           "대단지",
-          "대형평수"
+          "대형평수",
+          "방네개이상"
         ],
-        "agency": "온천장부동산공인중개사사무소",
+        "agency": "세인공인중개사사무소",
         "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261109",
-        "regDate": "2026-11-09",
-        "isNew": false
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
       },
       {
         "id": "146548-sale-2666384453",
@@ -717299,8 +717294,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "146548-sale-2665225216",
@@ -717375,32 +717369,6 @@ const DEFAULT_COMPLEXES = [
           "방네개이상"
         ],
         "agency": "뉴화림(555-3777)공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261127",
-        "regDate": "2026-11-27",
-        "isNew": false
-      },
-      {
-        "id": "146548-sale-2664504477",
-        "articleNo": "2664504477",
-        "tradeType": "sale",
-        "dong": "214동",
-        "floor": "12/32",
-        "price": 149500,
-        "priceText": "14억 9,500만원",
-        "pyeong": 46,
-        "supplyArea": 151,
-        "exclusiveArea": 115,
-        "type": "151㎡ (전용 115㎡)",
-        "direction": "남서향",
-        "desc": "이사날짜 협의, 에어컨 6개, 안방확장, 햇빛 좋은 집",
-        "tags": [
-          "4년이내",
-          "대단지",
-          "대형평수",
-          "방네개이상"
-        ],
-        "agency": "래미안24시부동산공인중개사사무소",
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261127",
         "regDate": "2026-11-27",
@@ -719191,8 +719159,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "110276-sale-2666415093",
@@ -720755,6 +720722,33 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
+        "id": "110276-sale-2666715221",
+        "articleNo": "2666715221",
+        "tradeType": "sale",
+        "dong": "101동",
+        "floor": "중/49",
+        "price": 83000,
+        "priceText": "8억 3,000만원",
+        "pyeong": 44,
+        "supplyArea": 144,
+        "exclusiveArea": 105,
+        "type": "144㎡ (전용 105㎡)",
+        "direction": "남향",
+        "desc": "개방감 좋음.비트고간 ,중문 등 인테리어. 잘 관리된 집.",
+        "tags": [
+          "10년이내",
+          "대형평수",
+          "방네개이상",
+          "화장실두개"
+        ],
+        "agency": "효성해링턴대한공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
         "id": "110276-sale-2666423436",
         "articleNo": "2666423436",
         "tradeType": "sale",
@@ -720830,32 +720824,6 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261207",
         "regDate": "2026-12-07",
-        "isNew": false
-      },
-      {
-        "id": "110276-sale-2665744262",
-        "articleNo": "2665744262",
-        "tradeType": "sale",
-        "dong": "101동",
-        "floor": "중/49",
-        "price": 83000,
-        "priceText": "8억 3,000만원",
-        "pyeong": 44,
-        "supplyArea": 144,
-        "exclusiveArea": 105,
-        "type": "144㎡ (전용 105㎡)",
-        "direction": "남향",
-        "desc": "깨끗하게 잘 관리된 매물, 미남역 역세권, 이사협의 가능함, 채광 좋음",
-        "tags": [
-          "10년이내",
-          "대형평수",
-          "방네개이상",
-          "화장실두개"
-        ],
-        "agency": "효성하나부동산중개사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261203",
-        "regDate": "2026-12-03",
         "isNew": false
       }
     ]
@@ -721474,6 +721442,33 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261203",
         "regDate": "2026-12-03",
         "isNew": false
+      },
+      {
+        "id": "103343-jeonse-2666721883",
+        "articleNo": "2666721883",
+        "tradeType": "jeonse",
+        "dong": "111동",
+        "floor": "14/22",
+        "price": 55000,
+        "priceText": "5억 5,000만원",
+        "pyeong": 35,
+        "supplyArea": 115,
+        "exclusiveArea": 84,
+        "type": "115㎡ (전용 84㎡)",
+        "direction": "동향",
+        "desc": "명륜초가까운동 접근성 좋아 이동 편리 3월입주협의",
+        "tags": [
+          "15년이내",
+          "대단지",
+          "방세개",
+          "화장실두개"
+        ],
+        "agency": "동방IPARK공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
       },
       {
         "id": "103343-sale-2665425457",
@@ -722747,8 +722742,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "103343-sale-2664258870",
@@ -724048,8 +724042,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "103343-sale-2662120542",
@@ -724494,6 +724487,33 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
+        "id": "103343-sale-2666684993",
+        "articleNo": "2666684993",
+        "tradeType": "sale",
+        "dong": "106동",
+        "floor": "12/23",
+        "price": 96000,
+        "priceText": "9억 6,000만원",
+        "pyeong": 43,
+        "supplyArea": 143,
+        "exclusiveArea": 110,
+        "type": "143㎡ (전용 110㎡)",
+        "direction": "남향",
+        "desc": "남향 가족실 있어 사용 용이하며  중앙동으로 생활편리한곳",
+        "tags": [
+          "15년이내",
+          "대단지",
+          "대형평수",
+          "방세개"
+        ],
+        "agency": "현대I`PARK공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
         "id": "103343-sale-2664096990",
         "articleNo": "2664096990",
         "tradeType": "sale",
@@ -724569,8 +724589,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "103343-sale-2666588216",
@@ -724961,32 +724980,6 @@ const DEFAULT_COMPLEXES = [
         "confirmYmd": "20261112",
         "regDate": "2026-11-12",
         "isNew": false
-      },
-      {
-        "id": "103343-sale-2661357415",
-        "articleNo": "2661357415",
-        "tradeType": "sale",
-        "dong": "107동",
-        "floor": "7/18",
-        "price": 100000,
-        "priceText": "10억원",
-        "pyeong": 43,
-        "supplyArea": 143,
-        "exclusiveArea": 109,
-        "type": "143㎡ (전용 109㎡)",
-        "direction": "남동향",
-        "desc": "구조예쁜 방4 타워형, 출입편리한 선호동, 이사협의가능",
-        "tags": [
-          "15년이내",
-          "대단지",
-          "대형평수",
-          "방네개이상"
-        ],
-        "agency": "에이스공인중개사사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261112",
-        "regDate": "2026-11-12",
-        "isNew": false
       }
     ]
   },
@@ -725138,6 +725131,33 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
+        "id": "123443-jeonse-2666662197",
+        "articleNo": "2666662197",
+        "tradeType": "jeonse",
+        "dong": "103동",
+        "floor": "3/49",
+        "price": 44000,
+        "priceText": "4억 4,000만원",
+        "pyeong": 36,
+        "supplyArea": 118,
+        "exclusiveArea": 84,
+        "type": "118㎡ (전용 84㎡)",
+        "direction": "남동향",
+        "desc": "귀한전세  역세권 명륜역 편리한생활권 에어컨설치예정",
+        "tags": [
+          "4년이내",
+          "방세개",
+          "화장실두개",
+          "세대당1대"
+        ],
+        "agency": "대원하나부동산공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
         "id": "123443-jeonse-2666656688",
         "articleNo": "2666656688",
         "tradeType": "jeonse",
@@ -725161,8 +725181,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "123443-jeonse-2666128083",
@@ -725370,8 +725389,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "123443-jeonse-2666401839",
@@ -725868,6 +725886,33 @@ const DEFAULT_COMPLEXES = [
         "isNew": false
       },
       {
+        "id": "123443-sale-2666676718",
+        "articleNo": "2666676718",
+        "tradeType": "sale",
+        "dong": "103동",
+        "floor": "3/49",
+        "price": 54000,
+        "priceText": "5억 4,000만원",
+        "pyeong": 36,
+        "supplyArea": 118,
+        "exclusiveArea": 84,
+        "type": "118㎡ (전용 84㎡)",
+        "direction": "남동향",
+        "desc": "빠른입주가능, 개방감 좋은타입, 역세권 명륜역, 가격협의가능",
+        "tags": [
+          "4년이내",
+          "방세개",
+          "화장실두개",
+          "세대당1대"
+        ],
+        "agency": "더샵제일공인중개사사무소",
+        "agencyPhone": "051-555-8949",
+        "confirmYmd": "20261208",
+        "regDate": "2026-12-08",
+        "isNew": true,
+        "isBrandNew": true
+      },
+      {
         "id": "123443-sale-2666631092",
         "articleNo": "2666631092",
         "tradeType": "sale",
@@ -725891,8 +725936,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "123443-sale-2665524430",
@@ -726542,8 +726586,7 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261208",
         "regDate": "2026-12-08",
-        "isNew": true,
-        "isBrandNew": true
+        "isNew": true
       },
       {
         "id": "123443-sale-2666546681",
@@ -727401,32 +727444,6 @@ const DEFAULT_COMPLEXES = [
         "agencyPhone": "051-555-8949",
         "confirmYmd": "20261204",
         "regDate": "2026-12-04",
-        "isNew": false
-      },
-      {
-        "id": "123443-sale-2665660103",
-        "articleNo": "2665660103",
-        "tradeType": "sale",
-        "dong": "103동",
-        "floor": "11/49",
-        "price": 68000,
-        "priceText": "6억 8,000만원",
-        "pyeong": 31,
-        "supplyArea": 103,
-        "exclusiveArea": 74,
-        "type": "103㎡ (전용 74㎡)",
-        "direction": "남동향",
-        "desc": "세안고 매매, 풀에어컨등 옵션 다수,  가격절충가능",
-        "tags": [
-          "4년이내",
-          "방세개",
-          "화장실두개",
-          "세대당1대"
-        ],
-        "agency": "동래더샵부동산중개사무소",
-        "agencyPhone": "051-555-8949",
-        "confirmYmd": "20261203",
-        "regDate": "2026-12-03",
         "isNew": false
       }
     ]
